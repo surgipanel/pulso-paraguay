@@ -1,5 +1,37 @@
 [
   {
+    "startedAt": "2026-11-30T12:07:11.025Z",
+    "finishedAt": "2026-11-30T12:08:48.868Z",
+    "edition": "2026-11-30",
+    "slot": "manana",
+    "ok": true,
+    "error": null,
+    "aiMode": "ia",
+    "model": "claude-haiku-5-5",
+    "articles": 291,
+    "clusters": 217,
+    "candidates": 12,
+    "added": 0,
+    "updated": 11,
+    "eventsTotal": 50,
+    "sourcesOk": 9,
+    "sourcesTotal": 11,
+    "ai": {
+      "mode": "ia",
+      "aiCalls": 0,
+      "aiErrors": [
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZ5zJwk27qDGRqfo1Ch3\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZ5zKMZ6BrXQr3cPx7CE\"}"
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "fallbacks": 12
+    },
+    "forced": false
+  },
+  {
     "startedAt": "2026-11-30T08:07:14.434Z",
     "finishedAt": "2026-11-30T08:08:52.490Z",
     "edition": "2026-11-30",
@@ -2611,38 +2643,6 @@
       "aiErrors": [
         "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch94ntQMDKhYXW3tiUKDS\"}",
         "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch94ntvrNxyg9CGoPXbV1\"}"
-      ],
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheReadTokens": 0,
-      "cacheWriteTokens": 0,
-      "fallbacks": 12
-    },
-    "forced": false
-  },
-  {
-    "startedAt": "2026-11-17T16:07:12.870Z",
-    "finishedAt": "2026-11-17T16:08:52.224Z",
-    "edition": "2026-11-17",
-    "slot": "tarde",
-    "ok": true,
-    "error": null,
-    "aiMode": "ia",
-    "model": "claude-haiku-5-5",
-    "articles": 300,
-    "clusters": 218,
-    "candidates": 12,
-    "added": 0,
-    "updated": 7,
-    "eventsTotal": 50,
-    "sourcesOk": 10,
-    "sourcesTotal": 11,
-    "ai": {
-      "mode": "ia",
-      "aiCalls": 0,
-      "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch8nn9522bS4SUqpWBZKJ\"}",
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch8nn9ejw9zJiTu4A4KCr\"}"
       ],
       "inputTokens": 0,
       "outputTokens": 0,
