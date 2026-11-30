@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-11-30T04:07:29.711Z",
+  "generatedAt": "2026-11-30T08:07:14.434Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -96,7 +96,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 20.91
+      "score": 20.58
     },
     {
       "id": "ev-1ss2k12",
@@ -114,6 +114,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Se espera luz verde para transferir depósitos a ahorristas y mipymes pendientes esta semana",
+          "url": "https://www.abc.com.py/economia/2026/11/30/se-espera-luz-verde-para-transferir-depositos-a-ahorristas-y-mipymes-pendientes-esta-semana",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "image": "https://www.abc.com.py/resizer/EsHDOqGCy_JTXCJNQ4DJqLeyioE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/OABN3PZEING2JMUJHJDQXPF7WY.jpg"
+        },
         {
           "sourceId": "5dias",
           "sourceName": "5Días",
@@ -154,9 +162,9 @@
       },
       "firstSeenAt": "2026-11-30T04:07:29.711Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-11-30T04:07:29.711Z",
+      "updatedAt": "2026-11-30T08:07:14.434Z",
       "updatedSlot": "manana",
-      "score": 14.91
+      "score": 17.99
     },
     {
       "id": "ev-06q2zdr",
@@ -224,7 +232,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 14.91
+      "score": 14.58
     },
     {
       "id": "ev-1essasm",
@@ -283,7 +291,57 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 14.91
+      "score": 14.58
+    },
+    {
+      "id": "ev-1tbkh34",
+      "title": "Ricardo Estigarribia y Fernando Lugo conversan sobre un proyecto de gobierno para 2028",
+      "summary": "Con la mirada puesta en las elecciones generales del 2028, el precandidato presidencial Ricardo Estigarribia recibió en su domicilio al expresidente de la República y exsenador, Fernando Lugo, para conversar sobre la construcción de un plan de gobierno que plantee a la ciudadanía una alternativa real frente a los principales problemas del país.",
+      "keyPoints": [
+        "Con la mirada puesta en las elecciones generales del 2028, el precandidato presidencial Ricardo Estigarribia recibió en su domicilio al expresidente de la República y exsenador, Fernando Lugo, para conversar sobre la construcción de un plan…",
+        "El gobernador de Central y precandidato presidencial recibió al exmandatario en su domicilio."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Rumbo al 2028, Estigarribia dialoga con Lugo para articular una alianza opositora",
+          "url": "https://elnacional.com.py/politica/rumbo-2028-estigarribia-dialoga-lugo-articular-una-alianza-opositora-n116048",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b0caa92d25ad.webp"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Ricardo Estigarribia y Fernando Lugo se reúnen para hablar del proyecto opositor con miras al 2028",
+          "url": "https://www.ultimahora.com/ricardo-estigarribia-y-fernando-lugo-se-reunen-hablar-proyecto-opositor-con-miras-al-2028",
+          "publishedAt": "2026-11-29T21:51:29.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ricardo Estigarribia y Fernando Lugo conversan sobre un proyecto de gobierno para 2028",
+          "url": "https://www.lanacion.com.py/politica/2026/11/29/ricardo-estigarribia-y-fernando-lugo-conversan-sobre-un-proyecto-de-gobierno-para-2028",
+          "publishedAt": "2026-11-29T18:52:35.000Z",
+          "image": "https://www.lanacion.com.py/resizer/A5IwPfS0lkfaSr4gU1EBl54_SeY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/HOY3LFSSRRCDTHZS2UOKZWBOBA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/HOY3LFSSRRCDTHZS2UOKZWBOBA.jpg?auth=3b2e98db32f83a0607f8da8136f663821629a94916df0e87bdd182d494f35efe&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/11/29/ricardo-estigarribia-y-fernando-lugo-conversan-sobre-un-proyecto-de-gobierno-para-2028"
+      },
+      "firstSeenAt": "2026-11-30T04:07:29.711Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-11-30T08:07:14.434Z",
+      "updatedSlot": "manana",
+      "score": 13.99
     },
     {
       "id": "ev-194vxay",
@@ -291,9 +349,9 @@
       "summary": "“Felicito a Núñez Feijóo por el triunfo en las elecciones. España ha vivido una nueva jornada de participación popular y en democracia”, expresó Mulino en un mensaje publicado en su cuenta de la red social X. El conservador PP ganó las elecciones de este domingo y podrá gobernar con la ultraderecha de Vox, que logró el mejor resultado de su trayectoria política, poniendo fin así a ocho de años de Gobierno del socialista Pedro Sánchez.",
       "keyPoints": [
         "“Felicito a Núñez Feijóo por el triunfo en las elecciones.",
-        "\"Felicidades a Alberto Núñez Feijóo por su victoria.",
         "\"Felicitaciones al pueblo español y a Alberto Núñez Feijóo por el resultado de las elecciones generales.",
-        "\"Felicito a @NunezFeijoo y a mis queridos amigos del @ppopular, así como a @Santi_ABASCAL y a su partido @vox_es, por la contundente victoria y el gran cambio por el que hoy han apostado los españoles, en…"
+        "\"Felicito a @NunezFeijoo y a mis queridos amigos del @ppopular, así como a @Santi_ABASCAL y a su partido @vox_es, por la contundente victoria y el gran cambio por el que hoy han apostado los españoles, en…",
+        "\"En nombre de República Dominicana, le deseo a Alberto Núñez Feijóo los mayores éxitos en el gobierno a formarse."
       ],
       "category": "internacional",
       "scope": "internacional",
@@ -301,6 +359,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Merz felicita a Núñez Feijóo por su victoria electoral",
+          "url": "https://www.abc.com.py/internacionales/2026/11/30/merz-felicita-a-nunez-feijoo-por-su-victoria-electoral",
+          "publishedAt": "2026-11-30T07:35:11.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -324,6 +390,22 @@
           "url": "https://www.hoy.com.py/politica/2026/11/29/alliana-felicita-a-la-derecha-espanola-por-triunfo-electoral",
           "publishedAt": "2026-11-30T00:52:37.082Z",
           "image": "https://www.lanacion.com.py/resizer/v2/VL5YMC5UEVEX3PNMAYL6G7KLR4.jpg?auth=09d1fcf3b48386c6e6744516bca2ac711b5cb86558667ea81d1b473adc41dc11&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Las claves de las elecciones en España: de la mayoría absoluta al récord de participación",
+          "url": "https://www.abc.com.py/internacionales/2026/11/29/las-claves-de-las-elecciones-en-espana-de-la-mayoria-absoluta-al-record-de-participacion",
+          "publishedAt": "2026-11-30T00:45:13.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El PP gana las elecciones en España y podrá gobernar con ultraderecha con amplia mayoría",
+          "url": "https://www.abc.com.py/internacionales/2026/11/29/el-pp-gana-las-elecciones-en-espana-y-podra-gobernar-con-ultraderecha-con-amplia-mayoria",
+          "publishedAt": "2026-11-30T00:35:06.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
         },
         {
           "sourceId": "abc",
@@ -360,6 +442,22 @@
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
+          "title": "Kast felicita a Núñez Feijóo y Abascal, dice que \"los españoles han pedido un cambio\"",
+          "url": "https://www.abc.com.py/internacionales/2026/11/29/kast-felicita-a-nunez-feijoo-y-abascal-dice-que-los-espanoles-han-pedido-un-cambio",
+          "publishedAt": "2026-11-29T23:45:07.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "La ultraderecha, a punto de llegar al Gobierno en España, empieza un año clave en Europa",
+          "url": "https://www.abc.com.py/internacionales/2026/11/29/la-ultraderecha-a-punto-de-llegar-al-gobierno-en-espana-empieza-un-ano-clave-en-europa",
+          "publishedAt": "2026-11-29T23:45:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
           "title": "El líder del conservador PP asegura que España ha pedido \"un cambio contundente\"",
           "url": "https://www.abc.com.py/internacionales/2026/11/29/el-lider-del-conservador-pp-asegura-que-espana-ha-pedido-un-cambio-contundente",
           "publishedAt": "2026-11-29T23:35:09.000Z",
@@ -389,9 +487,9 @@
       },
       "firstSeenAt": "2026-11-30T04:07:29.711Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-11-30T04:07:29.711Z",
+      "updatedAt": "2026-11-30T08:07:14.434Z",
       "updatedSlot": "manana",
-      "score": 12.39
+      "score": 12.46
     },
     {
       "id": "ev-0295byl",
@@ -442,7 +540,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 10.91
+      "score": 10.58
     },
     {
       "id": "ev-1g5tqoe",
@@ -493,7 +591,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 10.91
+      "score": 10.58
     },
     {
       "id": "ev-0xrou81",
@@ -544,7 +642,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 10.87
+      "score": 10.53
     },
     {
       "id": "ev-1tvxv0d",
@@ -586,7 +684,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.91
+      "score": 9.58
     },
     {
       "id": "ev-0cpkipn",
@@ -628,7 +726,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.63
+      "score": 9.3
     },
     {
       "id": "ev-1081gz8",
@@ -670,7 +768,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.56
+      "score": 9.23
     },
     {
       "id": "ev-0j3nk0a",
@@ -712,49 +810,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.48
-    },
-    {
-      "id": "ev-1tbkh34",
-      "title": "Ricardo Estigarribia y Fernando Lugo conversan sobre un proyecto de gobierno para 2028",
-      "summary": "Con la mirada puesta en las elecciones generales del 2028, el precandidato presidencial Ricardo Estigarribia recibió en su domicilio al expresidente de la República y exsenador, Fernando Lugo, para conversar sobre la construcción de un plan de gobierno que plantee a la ciudadanía una alternativa real frente a los principales problemas del país.",
-      "keyPoints": [
-        "Con la mirada puesta en las elecciones generales del 2028, el precandidato presidencial Ricardo Estigarribia recibió en su domicilio al expresidente de la República y exsenador, Fernando Lugo, para conversar sobre la construcción de un plan…",
-        "El gobernador de Central y precandidato presidencial recibió al ex mandatario en su domicilio."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Ricardo Estigarribia y Fernando Lugo se reúnen para hablar del proyecto opositor con miras al 2028",
-          "url": "https://www.ultimahora.com/ricardo-estigarribia-y-fernando-lugo-se-reunen-hablar-proyecto-opositor-con-miras-al-2028",
-          "publishedAt": "2026-11-29T21:51:29.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ricardo Estigarribia y Fernando Lugo conversan sobre un proyecto de gobierno para 2028",
-          "url": "https://www.lanacion.com.py/politica/2026/11/29/ricardo-estigarribia-y-fernando-lugo-conversan-sobre-un-proyecto-de-gobierno-para-2028",
-          "publishedAt": "2026-11-29T18:52:35.000Z",
-          "image": "https://www.lanacion.com.py/resizer/A5IwPfS0lkfaSr4gU1EBl54_SeY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/HOY3LFSSRRCDTHZS2UOKZWBOBA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/HOY3LFSSRRCDTHZS2UOKZWBOBA.jpg?auth=3b2e98db32f83a0607f8da8136f663821629a94916df0e87bdd182d494f35efe&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/11/29/ricardo-estigarribia-y-fernando-lugo-conversan-sobre-un-proyecto-de-gobierno-para-2028"
-      },
-      "firstSeenAt": "2026-11-30T04:07:29.711Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-11-30T04:07:29.711Z",
-      "updatedSlot": "manana",
-      "score": 9.48
+      "score": 9.15
     },
     {
       "id": "ev-1xyfop9",
@@ -809,7 +865,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.41
+      "score": 9.08
     },
     {
       "id": "ev-0fw8env",
@@ -851,7 +907,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 9.28
+      "score": 8.95
     },
     {
       "id": "ev-1832h7y",
@@ -893,7 +949,54 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 8.93
+      "score": 8.6
+    },
+    {
+      "id": "ev-02sl00p",
+      "title": "Giannis domina desde el banquillo, Doncic, Wemby y Barnes arrasan",
+      "summary": "Luka Doncic firmó 38 puntos con 13 de 27 en tiros, 6 de 12 en triples y 6 de 6 en libres, además de siete rebotes y seis asistencias, y lideró el 103-95 de los Lakers ante los Memphis Grizzlies.",
+      "keyPoints": [
+        "Luka Doncic firmó 38 puntos con 13 de 27 en tiros, 6 de 12 en triples y 6 de 6 en libres, además de siete rebotes y seis asistencias, y lideró el 103-95 de los Lakers…",
+        "El balance de 16-4 es el mejor arranque de los Lakers en sus primeros 20 partidos desde la temporada 2019-20, cuando fue de 17-3, según datos oficiales del equipo.",
+        "Wembanyama jugó 31 minutos y conectó 13 de 23 tiros de campo y 13 de 15 libres, además de repartir 3 asistencias y robar 2 balones."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Giannis domina desde el banquillo, Doncic, Wemby y Barnes arrasan",
+          "url": "https://www.abc.com.py/deportes/basquetbol/2026/11/30/giannis-domina-desde-el-banquillo-doncic-wemby-y-barnes-arrasan",
+          "publishedAt": "2026-11-30T04:25:12.000Z",
+          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "126-105. Wembanyama firma 40 puntos y 7 tapones ante los Celtics",
+          "url": "https://www.abc.com.py/deportes/basquetbol/2026/11/29/126-105-wembanyama-firma-40-puntos-y-7-tapones-ante-los-celtics",
+          "publishedAt": "2026-11-30T00:10:10.000Z",
+          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "95-103. Doncic y Reaves destrozan a los Grizzlies",
+          "url": "https://www.abc.com.py/deportes/basquetbol/2026/11/29/95-103-doncic-y-reaves-destrozan-a-los-grizzlies",
+          "publishedAt": "2026-11-30T00:00:14.000Z",
+          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-11-30T04:07:29.711Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-11-30T08:07:14.434Z",
+      "updatedSlot": "manana",
+      "score": 7.69
     },
     {
       "id": "ev-161cjmy",
@@ -935,7 +1038,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 7.18
+      "score": 6.84
     },
     {
       "id": "ev-19kz500",
@@ -973,7 +1076,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 7.06
+      "score": 6.73
     },
     {
       "id": "ev-0mvec3q",
@@ -1015,7 +1118,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.91
+      "score": 6.58
     },
     {
       "id": "ev-0s0m9wy",
@@ -1057,7 +1160,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.91
+      "score": 6.58
     },
     {
       "id": "ev-0qnj066",
@@ -1099,7 +1202,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.91
+      "score": 6.58
     },
     {
       "id": "ev-09ar4h2",
@@ -1141,45 +1244,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.68
-    },
-    {
-      "id": "ev-02sl00p",
-      "title": "126-105. Wembanyama firma 40 puntos y 7 tapones ante los Celtics",
-      "summary": "Wembanyama jugó 31 minutos y conectó 13 de 23 tiros de campo y 13 de 15 libres, además de repartir 3 asistencias y robar 2 balones. El español Hugo González, titular con Boston, tuvo el desafío de frenar al pívot francés.",
-      "keyPoints": [
-        "Wembanyama jugó 31 minutos y conectó 13 de 23 tiros de campo y 13 de 15 libres, además de repartir 3 asistencias y robar 2 balones.",
-        "El balance de 16-4 es el mejor arranque de los Lakers en sus primeros 20 partidos desde la temporada 2019-20, cuando fue de 17-3, según datos oficiales del equipo."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "126-105. Wembanyama firma 40 puntos y 7 tapones ante los Celtics",
-          "url": "https://www.abc.com.py/deportes/basquetbol/2026/11/29/126-105-wembanyama-firma-40-puntos-y-7-tapones-ante-los-celtics",
-          "publishedAt": "2026-11-30T00:10:10.000Z",
-          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "95-103. Doncic y Reaves destrozan a los Grizzlies",
-          "url": "https://www.abc.com.py/deportes/basquetbol/2026/11/29/95-103-doncic-y-reaves-destrozan-a-los-grizzlies",
-          "publishedAt": "2026-11-30T00:00:14.000Z",
-          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-11-30T04:07:29.711Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-11-30T04:07:29.711Z",
-      "updatedSlot": "manana",
-      "score": 6.67
+      "score": 6.34
     },
     {
       "id": "ev-1twzhl9",
@@ -1221,7 +1286,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.44
+      "score": 6.1
     },
     {
       "id": "ev-09nr3w5",
@@ -1263,7 +1328,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.27
+      "score": 5.94
     },
     {
       "id": "ev-0xh38ov",
@@ -1367,7 +1432,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 6.22
+      "score": 5.89
     },
     {
       "id": "ev-1l5sgpr",
@@ -1400,7 +1465,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-1sgy0ma",
@@ -1429,7 +1494,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-1mb29o5",
@@ -1458,7 +1523,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-17n2oea",
@@ -1491,7 +1556,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-0peh659",
@@ -1524,7 +1589,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-17i6kv5",
@@ -1557,7 +1622,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-1jd80qb",
@@ -1590,7 +1655,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-0jqf5bx",
@@ -1623,7 +1688,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-0h8d00n",
@@ -1656,7 +1721,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-1cxcmka",
@@ -1689,7 +1754,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-030smyg",
@@ -1718,7 +1783,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-008rcrh",
@@ -1751,7 +1816,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.58
     },
     {
       "id": "ev-12guxuk",
@@ -1784,7 +1849,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.76
+      "score": 5.43
     },
     {
       "id": "ev-1dzxi2i",
@@ -1817,7 +1882,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.75
+      "score": 5.42
     },
     {
       "id": "ev-1ywyyvk",
@@ -1846,7 +1911,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.73
+      "score": 5.4
     },
     {
       "id": "ev-0vm1dux",
@@ -1879,7 +1944,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.72
+      "score": 5.38
     },
     {
       "id": "ev-1e7owvx",
@@ -1912,7 +1977,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.69
+      "score": 5.36
     },
     {
       "id": "ev-06dds9u",
@@ -1945,7 +2010,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.65
+      "score": 5.32
     },
     {
       "id": "ev-0bqpapf",
@@ -1978,7 +2043,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.64
+      "score": 5.31
     },
     {
       "id": "ev-0vpgc32",
@@ -2011,7 +2076,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.64
+      "score": 5.3
     },
     {
       "id": "ev-0kskiki",
@@ -2040,7 +2105,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.64
+      "score": 5.3
     },
     {
       "id": "ev-0c8y5tq",
@@ -2073,7 +2138,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.54
+      "score": 5.21
     },
     {
       "id": "ev-1tgstey",
@@ -2102,7 +2167,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.35
+      "score": 5.02
     },
     {
       "id": "ev-1pxw03m",
@@ -2135,7 +2200,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-11-30T04:07:29.711Z",
       "updatedSlot": "manana",
-      "score": 5.31
+      "score": 4.97
     }
   ],
   "runs": [
@@ -2145,6 +2210,13 @@
       "added": 50,
       "updated": 0,
       "candidates": 60
+    },
+    {
+      "slot": "manana",
+      "at": "2026-11-30T08:07:14.434Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 7
     }
   ]
 }
