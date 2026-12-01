@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-01T19:37:22.533Z",
+  "generatedAt": "2026-12-01T23:07:11.739Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -152,7 +152,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T19:37:22.533Z",
       "updatedSlot": "tarde",
-      "score": 32.87
+      "score": 32.58
     },
     {
       "id": "ev-1ldzf3o",
@@ -160,9 +160,9 @@
       "summary": "Una estructura empresarial montada para captar recursos de Ueno Bank mediante sociedades aparentemente independientes, desembolsos por montos siderales, sobregiros irregulares y triangulaciones de dinero para financiar al propio conglomerado económico. El expresidente de la entidad bancaria, Juan Manuel Gustale Cardoni, situó a Miguel Vázquez en la cúspide de este presunto esquema financiero y señaló a Julio Rey y Mariana Torres como los responsables de diseñar y ejecutar las operaciones.",
       "keyPoints": [
         "Una estructura empresarial montada para captar recursos de Ueno Bank mediante sociedades aparentemente independientes, desembolsos por montos siderales, sobregiros irregulares y triangulaciones de dinero para financiar al propio conglomerado económico.",
-        "Juan Manuel Gustale atribuyó a Julio Rey y Mariana Torres la ejecución de un presunto esquema financiero irregular bajo instrucciones de Miguel Vázquez.",
         "El expresidente de Ueno Bank, Juan Manuel Gustále, declaró ante la Fiscalía y señaló a Miguel Vázquez y Julio Rey como protagonistas de las operaciones que habrían manipulado los indicadores financieros de la entidad.",
-        "Juan Manuel Gustale fue imputado por presunta lesión de confianza, conducta indebida en crisis, tentativa de estafa y violación de la obligación de llevar libros de comercio, en el caso de Ueno Bank , considerando que…"
+        "Juan Manuel Gustale reveló que Ueno Bank aplicó un aumento de G. 8.000 en el mantenimiento de tarjetas de crédito sin notificar previamente a los clientes.",
+        "El expresidente de Ueno Bank, Juan Manuel Gustale Cardoni, prestó declaración ante la Fiscalía y detalló operaciones, nombró responsables y explicó sobre las medidas tomadas para intentar regularizar la situación del banco, todo bajo conocimiento del…"
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -171,12 +171,44 @@
       "model": null,
       "sources": [
         {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Miguel Vázquez, el “instigador” en el esquema Ueno: así habría sido la trama financiera",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/01/miguel-vazquez-el-instigador-en-el-esquema-ueno-asi-habria-sido-la-trama-financiera",
+          "publishedAt": "2026-12-01T20:27:21.442Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/RXHJTLXXK5BSXL34KECSXZ3BHQ.jpg?auth=caf269c477f26ad3651fc9fe0ad8c18f94ec3b34794c64dc3c1fd84b00708a68&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Directivos de Ueno Bank aumentaron el costo de las TC por presión de Miguel Vázquez, según Gustale",
+          "url": "https://5dias.com.py/article/directivos-de-ueno-bank-aumentaron-el-costo-de-las-tc-por-presin-de-miguel-vzquez-segn-gustale",
+          "publishedAt": "2026-12-01T20:15:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/ueno_as_20261201_171848.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Gustale afirma que pidió que se realicen reportes de operaciones sospechosas a Seprelad",
+          "url": "https://5dias.com.py/article/gustale-afirma-que-pidi-que-se-realicen-reportes-de-operaciones-sospechosas-a-seprelad",
+          "publishedAt": "2026-12-01T19:18:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/2._Juan_Manuel_Gustale_20261201_171311.jpeg"
+        },
+        {
           "sourceId": "telefuturo",
           "sourceName": "Telefuturo",
           "title": "Exclusivo: Gustale reveló cómo funcionaba el esquema fraudulento de Ueno Bank",
           "url": "https://www.telefuturo.com.py/exclusivo-gustale-revelo-como-funcionaba-el-esquema-fraudulento-de-ueno-bank",
           "publishedAt": "2026-12-01T18:04:34.000Z",
           "image": null
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Lea la declaración completa de Juan Manuel Gustale sobre la caída de Ueno Bank",
+          "url": "https://5dias.com.py/article/lea-la-declaracin-completa-de-juan-manuel-gustale-sobre-la-cada-de-ueno-bank",
+          "publishedAt": "2026-12-01T17:38:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp_Image_2026-12-01_at_5.53.20_PM_20261201_175603.jpeg"
         },
         {
           "sourceId": "elnacional",
@@ -193,6 +225,14 @@
           "url": "https://www.abc.com.py/nacionales/2026/12/01/esto-revelo-juan-manuel-gustale-sobre-como-operaba-ueno-y-el-grupo-vazquez",
           "publishedAt": "2026-12-01T17:25:24.000Z",
           "image": "https://www.abc.com.py/resizer/VZjPaRgbccQQu9JTQrV2JUYc5Zo=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/4XSD4GDHZRGHVNQ2QBN4UUUJ7E.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "¿Un banco dentro de otro banco? Gustale apuntó a una estructura paralela en Ueno",
+          "url": "https://elnacional.com.py/politica/un-banco-dentro-otro-banco-gustale-apunto-una-estructura-paralela-ueno-n116136",
+          "publishedAt": "2026-12-01T16:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b0eef875500a.jpg"
         },
         {
           "sourceId": "ultimahora",
@@ -314,19 +354,19 @@
       },
       "firstSeenAt": "2026-12-01T03:07:13.706Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-01T19:37:22.533Z",
+      "updatedAt": "2026-12-01T23:07:11.739Z",
       "updatedSlot": "tarde",
-      "score": 29.87
+      "score": 29.78
     },
     {
       "id": "ev-0kbonsy",
-      "title": "Alerta por tormentas eléctricas para el sur de la Región Oriental",
-      "summary": "Meteorología emitió este martes un aviso meteorológico por lluvias con tormentas eléctricas de moderadas a fuertes, ráfagas de vientos de moderadas a fuertes y ocasional caída de granizo. Según el reporte no se descarta la ocurrencia de fenómenos de tiempo severo de manera puntual durante las próximas horas de hoy martes.",
+      "title": "Los 11 departamentos que están bajo alerta de tormentas y granizo esta noche",
+      "summary": "La Dirección de Meteorología e Hidrología (DMH) emitió a las 18:24 de este martes un aviso meteorológico en el que se anuncia lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de viento moderadas a fuertes y la ocasional caída de granizo para las próximas horas de esta tarde y noche.",
       "keyPoints": [
-        "Meteorología emitió este martes un aviso meteorológico por lluvias con tormentas eléctricas de moderadas a fuertes, ráfagas de vientos de moderadas a fuertes y ocasional caída de granizo.",
-        "La Dirección de Meteorología e Hidrología (DMH), emitió a las 16:24 un aviso meteorológico ante la probabilidad de fenómenos de tiempo severo.",
-        "El último mes del 2026 comienza con una jornada cálida a calurosa y húmeda, acompañada de lluvias y probables tormentas eléctricas que empezarán en el sur de la región Oriental y luego se extenderán al resto…",
-        "Meteorología anuncia un martes caluroso, con máximas de hasta 38 °C, lluvias y tormentas eléctricas que podrían generar ráfagas de 90 km/h, granizadas y acumulados de hasta 90 mm."
+        "La Dirección de Meteorología e Hidrología (DMH) emitió a las 18:24 de este martes un aviso meteorológico en el que se anuncia lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de viento moderadas a fuertes…",
+        "La Dirección de Meteorología e Hidrología (DMH) advirtió sobre la alta probabilidad de lluvias intensas con tormentas eléctricas, moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos en las próximas…",
+        "Se esperan fuertes ráfagas de viento y la posible caída de granizos, que sería de corta duración.",
+        "El último mes del 2026 comienza con una jornada cálida a calurosa y húmeda, acompañada de lluvias y probables tormentas eléctricas que empezarán en el sur de la región Oriental y luego se extenderán al resto…"
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -334,6 +374,30 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Sigue vigente alerta de tormentas que afectará a 12 departamentos, incluyendo a Asunción",
+          "url": "https://www.lanacion.com.py/pais/2026/12/01/sigue-vigente-alerta-de-tormentas-que-afectara-a-12-departamentos-incluyendo-a-asuncion",
+          "publishedAt": "2026-12-01T22:15:36.000Z",
+          "image": "https://www.lanacion.com.py/resizer/-7ScJwhlUeSnhLJ5AcxR4vXM0yU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/GF3DXWC6E5EBBLJKZZG5R4OEUA.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Los 11 departamentos que están bajo alerta de tormentas y granizo esta noche",
+          "url": "https://www.abc.com.py/clima/2026/12/01/los-11-departamentos-que-estan-bajo-alerta-de-tormentas-y-granizo-esta-noche",
+          "publishedAt": "2026-12-01T22:04:18.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Alerta meteorológica: Lluvias intensas y tormentas para capital y 10 departamentos",
+          "url": "https://www.ultimahora.com/alerta-meteorologica-lluvias-intensas-y-tormentas-para-capital-y-10-departamentos",
+          "publishedAt": "2026-12-01T22:02:19.000Z",
+          "image": null
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -432,15 +496,15 @@
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/VE4YNKSPMZFUZIFE36I42MCJUQ.jpg?auth=92349a9bd2bd5c19c2f28b16f18203444ba1d1b3ea5097ab1823cfe6ff658a3a&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/01/meteorologia-anuncia-tormentas-y-rafagas-en-misiones-y-neembucu"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/GF3DXWC6E5EBBLJKZZG5R4OEUA.jpeg?auth=1bbaf2fe59f519c741c0c69975a05d8715962c5ee634eabdec0a942f4be463ea&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/01/sigue-vigente-alerta-de-tormentas-que-afectara-a-12-departamentos-incluyendo-a-asuncion"
       },
       "firstSeenAt": "2026-12-01T03:07:13.706Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-01T19:37:22.533Z",
+      "updatedAt": "2026-12-01T23:07:11.739Z",
       "updatedSlot": "tarde",
-      "score": 27
+      "score": 26.93
     },
     {
       "id": "ev-1k1pvks",
@@ -522,17 +586,17 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T19:37:22.533Z",
       "updatedSlot": "tarde",
-      "score": 23.78
+      "score": 23.49
     },
     {
       "id": "ev-1da4svs",
-      "title": "Tras reencuentro con Cartes, Latorre rechaza mote de \"diputados arrepentidos\"",
-      "summary": "El titular de Cámara de Diputados Raúl Latorre sostuvo que el encuentro con Horacio Cartes, Pedro Alliana, y legisladores oficialistas tuvo como eje la unidad partidaria y descartó que se haya hablado de Santiago Peña. Además, rechazó el mote de “diputados arrepentidos” y aseguró que mantienen una…",
+      "title": "Barrios revela respuesta de Peña a Cartes sobre Ueno: \"Si tiene problema, que Vázquez vaya preso\"",
+      "summary": "El vicepresidente de la República, Antonio Barrios, afirmó que Santiago Peña negó ante Horacio Cartes estar involucrado en el caso Ueno y sostuvo que el entonces mandatario actuaba por cuenta propia, sin seguir instrucciones del líder de Honor Colorado. El líder del Partido Colorado se reunió ayer con Pedro Alliana, Antonio Barrios y la bancada oficialista de Diputados.",
       "keyPoints": [
-        "El titular de Cámara de Diputados Raúl Latorre sostuvo que el encuentro con Horacio Cartes, Pedro Alliana, y legisladores oficialistas tuvo como eje la unidad partidaria y descartó que se haya hablado de Santiago Peña.",
-        "El presidente de la Cámara de Diputados, Raúl Latorre habló hoy antes del inicio de la sesión sobre el encuentro que mantuvo la bancada oficialista “A ”, de la Cámara Baja, hasta hace poco peñistas, que…",
-        "El titular de la Cámara de Diputados, Raúl Latorre, anunció que el presidente de la Asociación Nacional Republicana (ANR) Horacio Cartes y las altas autoridades del Poder Ejecutivo, Pedro Alliana y Antonio Barrios, impulsarán un gran…",
-        "El líder del Partido Colorado se reunió ayer con Pedro Alliana, Antonio Barrios y la bancada oficialista de Diputados."
+        "El vicepresidente de la República, Antonio Barrios, afirmó que Santiago Peña negó ante Horacio Cartes estar involucrado en el caso Ueno y sostuvo que el entonces mandatario actuaba por cuenta propia, sin seguir instrucciones del líder…",
+        "El líder del Partido Colorado se reunió ayer con Pedro Alliana, Antonio Barrios y la bancada oficialista de Diputados.",
+        "El vicepresidente de la República, Antonio Barrios, manifestó que el Poder Ejecutivo se encuentra alistando una serie de proyectos de leyes que serán remitidos próximamente al Congreso Nacional, con la finalidad de zanjar la deuda pública…",
+        "El titular de la Cámara de Diputados, Raúl Latorre, anunció que el presidente de la Asociación Nacional Republicana (ANR) Horacio Cartes y las altas autoridades del Poder Ejecutivo, Pedro Alliana y Antonio Barrios, impulsarán un gran…"
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -540,6 +604,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Barrios revela respuesta de Peña a Cartes sobre Ueno: \"Si tiene problema, que Vázquez vaya preso\"",
+          "url": "https://elnacional.com.py/politica/barrios-revela-respuesta-pena-cartes-sobre-ueno-si-tiene-problema-vazquez-vaya-preso-n116137",
+          "publishedAt": "2026-12-01T19:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/04/69d6629e80530.jpg"
+        },
         {
           "sourceId": "ultimahora",
           "sourceName": "Última Hora",
@@ -563,6 +635,14 @@
           "url": "https://www.abc.com.py/politica/2026/12/01/tras-recular-con-el-penismo-latorre-no-se-reconoce-traidor-de-cartes-y-siguen-sin-definir-candidaturas",
           "publishedAt": "2026-12-01T14:41:28.000Z",
           "image": "https://www.abc.com.py/resizer/Jh7yO1pAqmuoh6icZ9XVJysZjrU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/T4TZZGA6X5BHPPGCHW56VGDUMU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Barrios anuncia proyectos de ley para afrontar la deuda pública heredada del gobierno de Peña",
+          "url": "https://www.lanacion.com.py/politica/2026/12/01/barrios-anuncia-proyectos-de-ley-para-afrontar-la-deuda-publica-heredada-del-gobierno-de-pena",
+          "publishedAt": "2026-12-01T13:10:48.000Z",
+          "image": "https://www.lanacion.com.py/resizer/NJIHIf6z56myDcUAYwAdHw-nnNQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LVXEUIEEDVET7NC5YR7IC26JLU.jpg"
         },
         {
           "sourceId": "lanacion",
@@ -606,15 +686,15 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/L4DHCCZWDBASVMCCJ7S4CQ5GXM.jpeg?auth=683d638323754023bca84e3e4c0672caf68b3ce20a840d1647bdb681e75c0dbc&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/01/latorre-anuncia-encuentro-colorado-para-buscar-unidad-y-recomponer-confianza-institucional"
+        "url": "https://statics.elnacional.com.py/2026/04/69d6629e80530.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/barrios-revela-respuesta-pena-cartes-sobre-ueno-si-tiene-problema-vazquez-vaya-preso-n116137"
       },
       "firstSeenAt": "2026-12-01T03:07:13.706Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-01T16:07:13.756Z",
+      "updatedAt": "2026-12-01T23:07:11.739Z",
       "updatedSlot": "tarde",
-      "score": 17.68
+      "score": 20.7
     },
     {
       "id": "ev-0nohwe4",
@@ -673,7 +753,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T11:42:39.859Z",
       "updatedSlot": "manana",
-      "score": 17.26
+      "score": 16.97
     },
     {
       "id": "ev-0g4mr6m",
@@ -733,7 +813,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 16.23
+      "score": 16
     },
     {
       "id": "ev-0mt8wna",
@@ -860,7 +940,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T11:42:39.859Z",
       "updatedSlot": "manana",
-      "score": 14.28
+      "score": 13.99
     },
     {
       "id": "ev-0ffv86p",
@@ -1022,7 +1102,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T11:42:39.859Z",
       "updatedSlot": "manana",
-      "score": 14.09
+      "score": 13.8
     },
     {
       "id": "ev-0zphcje",
@@ -1082,7 +1162,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 13.5
+      "score": 13.2
     },
     {
       "id": "ev-1d1qdfr",
@@ -1133,7 +1213,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T06:43:02.979Z",
       "updatedSlot": "manana",
-      "score": 12.68
+      "score": 12.39
     },
     {
       "id": "ev-0hw2ija",
@@ -1184,7 +1264,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 12.62
+      "score": 12.33
     },
     {
       "id": "ev-12hxjkw",
@@ -1233,7 +1313,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T19:37:22.533Z",
       "updatedSlot": "tarde",
-      "score": 10.83
+      "score": 10.53
     },
     {
       "id": "ev-0lue7kn",
@@ -1301,7 +1381,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 10.62
+      "score": 10.33
     },
     {
       "id": "ev-1hgjkst",
@@ -1352,7 +1432,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.89
+      "score": 9.59
     },
     {
       "id": "ev-09wrw6s",
@@ -1403,7 +1483,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T06:43:02.979Z",
       "updatedSlot": "manana",
-      "score": 9.63
+      "score": 9.34
     },
     {
       "id": "ev-1efslzv",
@@ -1454,7 +1534,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-0gfq6dy",
@@ -1505,7 +1585,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.34
+      "score": 9.05
     },
     {
       "id": "ev-07ds795",
@@ -1596,7 +1676,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.41
+      "score": 8.12
     },
     {
       "id": "ev-0dvds8m",
@@ -1638,7 +1718,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.2
+      "score": 8
     },
     {
       "id": "ev-1pe0pyq",
@@ -1680,7 +1760,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.07
+      "score": 8
     },
     {
       "id": "ev-0edizg9",
@@ -1722,7 +1802,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.05
+      "score": 8
     },
     {
       "id": "ev-1ub0vkn",
@@ -1764,7 +1844,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.03
+      "score": 8
     },
     {
       "id": "ev-1smjif7",
@@ -1806,7 +1886,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.02
+      "score": 8
     },
     {
       "id": "ev-0b7k6lr",
@@ -1977,6 +2057,56 @@
       "score": 8
     },
     {
+      "id": "ev-14lid2d",
+      "title": "Presupuesto 2027: sector comercio advierte sobre el déficit y la falta de ajustes al gasto",
+      "summary": "La Cncsp cuestionó el déficit fiscal del 3,9% del PIB, las proyecciones de ingresos y el endeudamiento previsto en el PGN 2027. Advirtió que la falta de respaldo en las cifras podría comprometer la estabilidad y la confianza del país.",
+      "keyPoints": [
+        "La Cncsp cuestionó el déficit fiscal del 3,9% del PIB, las proyecciones de ingresos y el endeudamiento previsto en el PGN 2027.",
+        "Cuestionaron que se recorten recursos de un sector para aumentarlos en otro, sin reducir el gasto total."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Presupuesto 2027: sector comercio advierte sobre el déficit y la falta de ajustes al gasto",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/01/presupuesto-2027-sector-comercio-advierte-sobre-el-deficit-y-la-falta-de-ajustes-al-gasto",
+          "publishedAt": "2026-12-01T17:24:15.000Z",
+          "image": "https://www.lanacion.com.py/resizer/oflZ6XhWrueJ5_V2qbX_Vxd3_uw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QPXSPGV4WJHG5MDHN74UXUSHMY.jfif"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Empresarios, preocupados por gasto público y PGN 2027",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/01/empresarios-preocupados-por-gasto-publico-y-pgn-2027",
+          "publishedAt": "2026-12-01T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hcwMI2faYfgCpx3NwIenUI47fd0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/WFDQCGBBCZG6ZJWCDYM7CNE3M4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gremios empresariales expresan preocupación por el gasto público y el PGN 2027",
+          "url": "https://www.lanacion.com.py/negocios/2026/11/30/gremios-empresariales-expresan-preocupacion-por-el-gasto-publico-y-el-pgn-2027",
+          "publishedAt": "2026-11-30T18:28:19.000Z",
+          "image": "https://www.lanacion.com.py/resizer/yJ_FBDzdgh5dsdVakY9T5IUStsw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YES5KI35ORGXXIXJDIUFLBK4IY.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/WFDQCGBBCZG6ZJWCDYM7CNE3M4.jpg?auth=4ab3c56e4c95e173a244c0908aadccdb5e82fa16560028e198455b1de19b3c7a&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/01/empresarios-preocupados-por-gasto-publico-y-pgn-2027"
+      },
+      "firstSeenAt": "2026-12-01T03:07:13.706Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-01T23:07:11.739Z",
+      "updatedSlot": "tarde",
+      "score": 7.52
+    },
+    {
       "id": "ev-13f54w4",
       "title": "EE.UU. destaca avances en su plan para Gaza y sitúa el desarme de Hamás como próximo paso",
       "summary": "El balance fue presentado por Jared Kushner, yerno y asesor del presidente Donald Trump, tras una reunión con el mandatario en la que participaron también el exprimer ministro británico Tony Blair, el representante de la Junta de Paz para Gaza, Nickolay Mladenov, y otros integrantes del equipo encargado de implementar el acuerdo.",
@@ -2016,7 +2146,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 6.12
+      "score": 5.83
     },
     {
       "id": "ev-15hurrz",
@@ -2054,7 +2184,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.87
+      "score": 5.58
     },
     {
       "id": "ev-09eqfdb",
@@ -2096,49 +2226,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.79
-    },
-    {
-      "id": "ev-14lid2d",
-      "title": "Gremios empresariales expresan preocupación por el gasto público y el PGN 2027",
-      "summary": "Cabe y Adec alertaron sobre el crecimiento del gasto público y reclamaron mayor responsabilidad fiscal, transparencia y austeridad en el PGN 2027, cuyo tratamiento continuará mañana en Diputados. Cuestionaron que se recorten recursos de un sector para aumentarlos en otro, sin reducir el gasto total.",
-      "keyPoints": [
-        "Cabe y Adec alertaron sobre el crecimiento del gasto público y reclamaron mayor responsabilidad fiscal, transparencia y austeridad en el PGN 2027, cuyo tratamiento continuará mañana en Diputados.",
-        "Cuestionaron que se recorten recursos de un sector para aumentarlos en otro, sin reducir el gasto total."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Empresarios, preocupados por gasto público y PGN 2027",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/01/empresarios-preocupados-por-gasto-publico-y-pgn-2027",
-          "publishedAt": "2026-12-01T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/hcwMI2faYfgCpx3NwIenUI47fd0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/WFDQCGBBCZG6ZJWCDYM7CNE3M4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Gremios empresariales expresan preocupación por el gasto público y el PGN 2027",
-          "url": "https://www.lanacion.com.py/negocios/2026/11/30/gremios-empresariales-expresan-preocupacion-por-el-gasto-publico-y-el-pgn-2027",
-          "publishedAt": "2026-11-30T18:28:19.000Z",
-          "image": "https://www.lanacion.com.py/resizer/yJ_FBDzdgh5dsdVakY9T5IUStsw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YES5KI35ORGXXIXJDIUFLBK4IY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YES5KI35ORGXXIXJDIUFLBK4IY.jpg?auth=9482cb83b30770b85fa4d7ffd520959a28d06a20d206970e2cb13b0682290be5&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/11/30/gremios-empresariales-expresan-preocupacion-por-el-gasto-publico-y-el-pgn-2027"
-      },
-      "firstSeenAt": "2026-12-01T03:07:13.706Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-01T03:07:13.706Z",
-      "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.5
     },
     {
       "id": "ev-1hspx8t",
@@ -2180,7 +2268,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-1vjiq0u",
@@ -2222,7 +2310,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-13fuqtc",
@@ -2267,7 +2355,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T16:07:13.756Z",
       "updatedSlot": "tarde",
-      "score": 5.06
+      "score": 4.77
     },
     {
       "id": "ev-1lea5pv",
@@ -2300,7 +2388,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1h12gyg",
@@ -2333,7 +2421,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1ae4bqy",
@@ -2362,7 +2450,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.52
+      "score": 4.23
     },
     {
       "id": "ev-1dkawsu",
@@ -2395,7 +2483,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.29
+      "score": 4
     },
     {
       "id": "ev-0tluf2g",
@@ -2428,7 +2516,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.17
+      "score": 4
     },
     {
       "id": "ev-10gwqkg",
@@ -2461,7 +2549,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.13
+      "score": 4
     },
     {
       "id": "ev-1msznvx",
@@ -2494,7 +2582,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-12oinzn",
@@ -2527,7 +2615,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-00j7reo",
@@ -2560,7 +2648,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.07
+      "score": 4
     },
     {
       "id": "ev-0btj156",
@@ -2688,7 +2776,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 2.03
+      "score": 1.74
     }
   ],
   "runs": [
@@ -2725,6 +2813,13 @@
       "at": "2026-12-01T19:37:22.533Z",
       "added": 0,
       "updated": 5,
+      "candidates": 12
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-01T23:07:11.739Z",
+      "added": 0,
+      "updated": 4,
       "candidates": 12
     }
   ]
