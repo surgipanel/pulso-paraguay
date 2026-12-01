@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-01T03:07:13.706Z",
+  "generatedAt": "2026-12-01T06:43:02.979Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -64,7 +64,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 17.61
+      "score": 17.31
     },
     {
       "id": "ev-0bxjb4k",
@@ -124,7 +124,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 17.56
+      "score": 17.26
     },
     {
       "id": "ev-0mt8wna",
@@ -192,24 +192,32 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 17.31
+      "score": 17.01
     },
     {
       "id": "ev-0ffv86p",
-      "title": "Comisarías de Oro: juez eleva a juicio oral la causa contra Rafael Filizzola",
-      "summary": "El juez Penal de Garantías N.º 7, Miguel Palacios resolvió elevar a juicio oral y público la causa contra el senador y exministro del Interior Rafael Filizzola, procesado por presunta lesión de confianza por el caso conocido como “Comisarías de Oro”, en el marco de una licitación para la refacción de 24 comisarías del área metropolitana, donde existiria un perjuicio de casi G. 1.200 millones.",
+      "title": "Caso Ueno: el BCP planea devolver hasta G. 1.000 millones entre el miércoles y jueves",
+      "summary": "El miembro del Directorio del Banco Central del Paraguay (BCP), Fernando Rivarola, informó que está previsto que se den las primeras transferencias de activos de Ueno Bank, por lo que entre el miércoles y jueves los clientes podrían tener la totalidad de su dinero, hasta los 75 salarios mínimos e incluso llegando a los G. 1.000 millones.",
       "keyPoints": [
-        "El juez Penal de Garantías N.º 7, Miguel Palacios resolvió elevar a juicio oral y público la causa contra el senador y exministro del Interior Rafael Filizzola, procesado por presunta lesión de confianza por el caso…",
-        "La resolución judicial rechazó los planteamientos de nulidad y prescripción de la acusación y admitió la acusación fiscal.",
-        "El juez penal de Garantías Miguel Palacios resolvió este lunes elevar a juicio oral y público la causa que enfrenta el senador y exministro del Interior Rafael Filizzola, acusado por lesión de confianza en el marco…",
-        "El senador y exministro del Interior Rafael Filizzola enfrentará juicio oral y público por el caso conocido como Comisarías de Oro, luego de que el juez penal de Garantías Miguel Palacios admitiera la acusación fiscal y…"
+        "El miembro del Directorio del Banco Central del Paraguay (BCP), Fernando Rivarola, informó que está previsto que se den las primeras transferencias de activos de Ueno Bank, por lo que entre el miércoles y jueves los…",
+        "Entes financieros concursan u ofrecen posturas para llevar activos y a cambio ellos asumen el depósito.",
+        "El actual miembro del Directorio del Banco Central sostuvo que la intervención de Ueno Bank debió concretarse el 6 de julio, cuando ya existían advertencias técnicas sobre las irregularidades.",
+        "La Comisión de Asuntos Económicos y Financieros de la Cámara de Diputados, presidida por el legislador colorado Carlos Núñez Salinas, recibió al ministro de Economía y Finanzas, Óscar Lovera, y al miembro del Directorio del Banco…"
       ],
-      "category": "politica",
+      "category": "economia",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay y Argentina reactivan proyectos para construir represas",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/01/paraguay-y-argentina-reactivan-proyectos-para-construir-represas",
+          "publishedAt": "2026-12-01T03:54:25.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Qm5NIFycZgXXTdQByY9W5YnRjzc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/J673NLDPZRBTTATJTBNLMHWB64.jpg"
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -225,6 +233,14 @@
           "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/01/comisarias-de-oro-elevan-a-juicio-oral-causa-contra-rafael-filizzola",
           "publishedAt": "2026-12-01T03:02:00.000Z",
           "image": "https://www.lanacion.com.py/resizer/9fMGn-kojFMD9WOjtNM2KtI0yTE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6ADM6JAW7FC4NN3HR7KYFGYXBA.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "BCP planea devolver hasta G. 1.000 millones entre el miércoles y jueves",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/01/bcp-planea-devolver-hasta-g-1000-millones-entre-el-miercoles-y-jueves",
+          "publishedAt": "2026-12-01T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/x_IvRz_I5Y9w8oIHfmMcLLH_acU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/37BUZV55IVFT5PB4HUQ7VQ4VDI.jpg"
         },
         {
           "sourceId": "lanacion",
@@ -253,10 +269,42 @@
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
+          "title": "Diputados analiza situación de Ueno Bank y mecanismos de recuperación de depósitos",
+          "url": "https://www.lanacion.com.py/politica/2026/11/30/diputados-analiza-situacion-de-ueno-bank-y-mecanismos-de-recuperacion-de-depositos",
+          "publishedAt": "2026-11-30T19:58:45.000Z",
+          "image": "https://www.lanacion.com.py/resizer/e5UNbfB6wT5mnITTOc1A9Jm3W0g=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NMX6TPUVTZBDTBYZLBFDK25HDY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Regularización en julio de Ueno Bank podría haber evitado mayor fraude, dice Rivarola",
+          "url": "https://www.lanacion.com.py/negocios/2026/11/30/regularizacion-en-julio-de-ueno-bank-podria-haber-evitado-mayor-fraude-dice-rivarola",
+          "publishedAt": "2026-11-30T18:11:29.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7slH1bIFa9SFwpb453_qkkfkGe8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PUZGLIXVINE6JGNPR5UAMIEELM.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
           "title": "LN PM: edición del 30 de noviembre",
           "url": "https://www.lanacion.com.py/tapa-lnpm/2026/11/30/ln-pm-edicion-del-30-de-noviembre",
           "publishedAt": "2026-11-30T15:11:09.000Z",
           "image": "https://www.lanacion.com.py/resizer/8c60kacjdTObVVJgvmHOL7nWNeU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2JZJLXZZMFBXVDJ7YLGX3GDM3U.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Rivarola afirma que el BCP debió intervenir Ueno bank en julio y denuncia amenazas",
+          "url": "https://elnacional.com.py/politica/rivarola-afirma-bcp-debio-intervenir-ueno-bank-julio-denuncia-amenazas-n116072",
+          "publishedAt": "2026-11-30T15:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b0c4502d009f.webp"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Ueno: el BCP planea devolver hasta G. 1.000 millones entre el miércoles y jueves",
+          "url": "https://www.lanacion.com.py/negocios/2026/11/30/caso-ueno-el-bcp-planea-devolver-hasta-g-1000-millones-entre-el-miercoles-y-jueves",
+          "publishedAt": "2026-11-30T14:09:56.000Z",
+          "image": "https://www.lanacion.com.py/resizer/eBbzbi-_TgGR5RsYaXbTGaWbOGk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FXO2SSWW3FGKRHD3B6JIN3LHII.jpeg"
         },
         {
           "sourceId": "lanacion",
@@ -292,15 +340,15 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/H4QES4Y3WRAQPM7F4VOBJV4X3E.jpeg?auth=1261af2758e3244474a6619a40d97765aba0d476440f7a43f29a7e3c81510430&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/FXO2SSWW3FGKRHD3B6JIN3LHII.jpeg?auth=b77063c544f7d15cd4d7e6dd05ae4b7c210afa2e37c71f81c1016b88dbb64838&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/11/30/comisarias-de-oro-juez-eleva-a-juicio-oral-la-causa-contra-rafael-filizzola"
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/11/30/caso-ueno-el-bcp-planea-devolver-hasta-g-1000-millones-entre-el-miercoles-y-jueves"
       },
       "firstSeenAt": "2026-12-01T03:07:13.706Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-01T03:07:13.706Z",
+      "updatedAt": "2026-12-01T06:43:02.979Z",
       "updatedSlot": "manana",
-      "score": 14.99
+      "score": 14.77
     },
     {
       "id": "ev-0zphcje",
@@ -360,7 +408,58 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 14.87
+      "score": 14.57
+    },
+    {
+      "id": "ev-1d1qdfr",
+      "title": "Minna alerta sobre riesgos de juguetes \"Squeezy Dumplings\" para niños y niñas",
+      "summary": "El Ministerio acompaña la difusión de esta disposición e insta a las familias y a la ciudadanía a informarse y adoptar las precauciones necesarias para resguardar los derechos y la integridad de niños, niñas y adolescentes. La medida obedece a reportes internacionales sobre posibles daños a la salud infantil.",
+      "keyPoints": [
+        "El Ministerio acompaña la difusión de esta disposición e insta a las familias y a la ciudadanía a informarse y adoptar las precauciones necesarias para resguardar los derechos y la integridad de niños, niñas y adolescentes.",
+        "La medida obedece a reportes internacionales sobre posibles daños a la salud infantil.",
+        "El Ministerio de la Niñez y la Adolescencia (MINNA) , las Codeni de Asunción y Lambaré y la Municipalidad de Asunción realizaron una nueva intervención en la Estación de Buses de Asunción y sus alrededores ."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Estación de Buses de Asunción: MINNA, Codeni y Municipalidad hicieron una verificación nocturna",
+          "url": "https://www.abc.com.py/nacionales/2026/12/01/estacion-de-buses-de-asuncion-minna-codeni-y-municipalidad-hicieron-una-verificacion-nocturna",
+          "publishedAt": "2026-12-01T03:45:58.000Z",
+          "image": "https://www.abc.com.py/resizer/GGFoB50bjHo-9DT8YF96oqaAe2g=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2AHDN73DQFDL5MKKXJDBVYEGNY.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Minna alerta sobre riesgos de juguetes \"Squeezy Dumplings\" para niños y niñas",
+          "url": "https://elnacional.com.py/nacionales/minna-alerta-sobre-riesgos-juguetes-squeezy-dumplings-ninos-ninas-n116096",
+          "publishedAt": "2026-11-30T22:10:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b0df3cbaad4d.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alerta Paraguay: prohíben venta de juguetes “Squeezy Dumplings” por riesgos a la salud infantil",
+          "url": "https://www.lanacion.com.py/pais/2026/11/30/alerta-paraguay-prohiben-venta-de-juguetes-squeezy-dumplings-por-riesgos-a-la-salud-infantil",
+          "publishedAt": "2026-11-30T20:06:18.000Z",
+          "image": "https://www.lanacion.com.py/resizer/raSjfSYWB2WEuAlJOxLkLVVKlRs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G2OMFWPVBAIDKGIHQVIZMN3IA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/11/6b0df3cbaad4d.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/minna-alerta-sobre-riesgos-juguetes-squeezy-dumplings-ninos-ninas-n116096"
+      },
+      "firstSeenAt": "2026-12-01T03:07:13.706Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-01T06:43:02.979Z",
+      "updatedSlot": "manana",
+      "score": 13.75
     },
     {
       "id": "ev-0hw2ija",
@@ -411,7 +510,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 13.99
+      "score": 13.69
     },
     {
       "id": "ev-1k1pvks",
@@ -462,7 +561,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 13.69
+      "score": 13.39
     },
     {
       "id": "ev-0kbonsy",
@@ -513,7 +612,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 13.63
+      "score": 13.33
     },
     {
       "id": "ev-1ldzf3o",
@@ -564,7 +663,74 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 13.23
+      "score": 12.93
+    },
+    {
+      "id": "ev-1da4svs",
+      "title": "Latorre destaca clima de unidad tras almuerzo entre Cartes, el Ejecutivo y diputados",
+      "summary": "El presidente de la Cámara de Diputados, Raúl Latorre, destacó el clima de confraternidad registrado durante un almuerzo en la residencia del titular del Partido Colorado, Horacio Cartes, del que también participaron el presidente y el vicepresidente de la República, y sostuvo que la prioridad actual es recomponer el escenario y trabajar con la ciudadanía.",
+      "keyPoints": [
+        "El presidente de la Cámara de Diputados, Raúl Latorre, destacó el clima de confraternidad registrado durante un almuerzo en la residencia del titular del Partido Colorado, Horacio Cartes, del que también participaron el presidente y el…",
+        "El líder del Partido Colorado se reunió ayer con Pedro Alliana, Antonio Barrios y la bancada oficialista de Diputados.",
+        "El presidente de la Asociación Nacional Republicana y líder del movimiento Honor Colorado, Horacio Cartes, recibió este medio día a los miembros de la bancada A oficialista de la Cámara de Diputados, encabezado por el presidente…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Unidad partidaria y trabajo en bases, recomienda Cartes",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/01/unidad-partidaria-y-trabajo-en-bases-recomienda-cartes",
+          "publishedAt": "2026-12-01T03:38:55.000Z",
+          "image": "https://www.lanacion.com.py/resizer/HQjaOIRTnSrg6cg9V5ARZwTbhoY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AELBUGGOSJHC3CJMHJHLFL2EUU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Latorre destaca clima de diálogo y llama a dejar de lado las diferencias internas",
+          "url": "https://www.lanacion.com.py/politica/2026/11/30/latorre-destaca-clima-de-dialogo-y-llama-a-dejar-de-lado-las-diferencias-internas",
+          "publishedAt": "2026-11-30T21:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/B98zXH6m_0D4WVfOi-OSs8SWlvI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VTPT2GVMYNHJBCZB4AUHJ65XVQ.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Latorre destaca clima de unidad tras almuerzo entre Cartes, el Ejecutivo y diputados",
+          "url": "https://www.hoy.com.py/politica/2026/11/30/latorre-destaca-clima-de-unidad-tras-almuerzo-entre-cartes-el-ejecutivo-y-diputados",
+          "publishedAt": "2026-11-30T19:18:20.741Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg?auth=f0e75695c8fc6bf98ef8a8080cd72555c68c71a13a462b46dd68bfe4e47e5d3f&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Cohesión partidaria y trabajo territorial: Cartes se reúne con Alliana, Barrios y diputados",
+          "url": "https://www.lanacion.com.py/politica/2026/11/30/cohesion-partidaria-y-trabajo-territorial-cartes-se-reune-con-alliana-barrios-y-diputados",
+          "publishedAt": "2026-11-30T17:18:18.000Z",
+          "image": "https://www.lanacion.com.py/resizer/moWZc90wmhQNSYOC-0MHtia9-x4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Cartes pide unidad y atender las necesidades en todo el país",
+          "url": "https://www.hoy.com.py/politica/2026/11/30/cartes-pide-atender-las-necesidades-en-todo-el-pais",
+          "publishedAt": "2026-11-30T17:10:10.752Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/RIM7VIAHHRDHJGZYG6SF75E37Y.jpg?auth=86464c919326f1ac1e53ff792a0dbaf4a359d6073cf8f28948c4b29cdccbb692&width=1200&height=630&smart=true"
+        }
+      ],
+      "image": {
+        "url": "https://www.lanacion.com.py/resizer/v2/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg?auth=f0e75695c8fc6bf98ef8a8080cd72555c68c71a13a462b46dd68bfe4e47e5d3f&width=1200&height=630&smart=true",
+        "credit": "HOY",
+        "articleUrl": "https://www.hoy.com.py/politica/2026/11/30/latorre-destaca-clima-de-unidad-tras-almuerzo-entre-cartes-el-ejecutivo-y-diputados"
+      },
+      "firstSeenAt": "2026-12-01T03:07:13.706Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-01T06:43:02.979Z",
+      "updatedSlot": "manana",
+      "score": 11.74
     },
     {
       "id": "ev-0lue7kn",
@@ -632,66 +798,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 11.99
-    },
-    {
-      "id": "ev-1da4svs",
-      "title": "Latorre destaca clima de unidad tras almuerzo entre Cartes, el Ejecutivo y diputados",
-      "summary": "El presidente de la Cámara de Diputados, Raúl Latorre, destacó el clima de confraternidad registrado durante un almuerzo en la residencia del titular del Partido Colorado, Horacio Cartes, del que también participaron el presidente y el vicepresidente de la República, y sostuvo que la prioridad actual es recomponer el escenario y trabajar con la ciudadanía.",
-      "keyPoints": [
-        "El presidente de la Cámara de Diputados, Raúl Latorre, destacó el clima de confraternidad registrado durante un almuerzo en la residencia del titular del Partido Colorado, Horacio Cartes, del que también participaron el presidente y el…",
-        "El presidente de la ANR, Horacio Cartes, lideró una reunión en su domicilio, donde pidió la unidad y solicitó al Ejecutivo y a los diputados que se ocuparan de las necesidades de la gente en todos…",
-        "El presidente de la Asociación Nacional Republicana y líder del movimiento Honor Colorado, Horacio Cartes, recibió este medio día a los miembros de la bancada A oficialista de la Cámara de Diputados, encabezado por el presidente…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Latorre destaca clima de diálogo y llama a dejar de lado las diferencias internas",
-          "url": "https://www.lanacion.com.py/politica/2026/11/30/latorre-destaca-clima-de-dialogo-y-llama-a-dejar-de-lado-las-diferencias-internas",
-          "publishedAt": "2026-11-30T21:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/B98zXH6m_0D4WVfOi-OSs8SWlvI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VTPT2GVMYNHJBCZB4AUHJ65XVQ.jpeg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Latorre destaca clima de unidad tras almuerzo entre Cartes, el Ejecutivo y diputados",
-          "url": "https://www.hoy.com.py/politica/2026/11/30/latorre-destaca-clima-de-unidad-tras-almuerzo-entre-cartes-el-ejecutivo-y-diputados",
-          "publishedAt": "2026-11-30T19:18:20.741Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg?auth=f0e75695c8fc6bf98ef8a8080cd72555c68c71a13a462b46dd68bfe4e47e5d3f&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Cohesión partidaria y trabajo territorial: Cartes se reúne con Alliana, Barrios y diputados",
-          "url": "https://www.lanacion.com.py/politica/2026/11/30/cohesion-partidaria-y-trabajo-territorial-cartes-se-reune-con-alliana-barrios-y-diputados",
-          "publishedAt": "2026-11-30T17:18:18.000Z",
-          "image": "https://www.lanacion.com.py/resizer/moWZc90wmhQNSYOC-0MHtia9-x4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Cartes pide unidad y atender las necesidades en todo el país",
-          "url": "https://www.hoy.com.py/politica/2026/11/30/cartes-pide-atender-las-necesidades-en-todo-el-pais",
-          "publishedAt": "2026-11-30T17:10:10.752Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/RIM7VIAHHRDHJGZYG6SF75E37Y.jpg?auth=86464c919326f1ac1e53ff792a0dbaf4a359d6073cf8f28948c4b29cdccbb692&width=1200&height=630&smart=true"
-        }
-      ],
-      "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/KGZIYDRKI5DQDGWLQG63YGGYJU.jpeg?auth=f0e75695c8fc6bf98ef8a8080cd72555c68c71a13a462b46dd68bfe4e47e5d3f&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/politica/2026/11/30/latorre-destaca-clima-de-unidad-tras-almuerzo-entre-cartes-el-ejecutivo-y-diputados"
-      },
-      "firstSeenAt": "2026-12-01T03:07:13.706Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-01T03:07:13.706Z",
-      "updatedSlot": "manana",
-      "score": 11.53
+      "score": 11.69
     },
     {
       "id": "ev-1hgjkst",
@@ -742,7 +849,58 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 11.26
+      "score": 10.96
+    },
+    {
+      "id": "ev-09wrw6s",
+      "title": "Alfaro busca ampliar universo de convocables a la Albirroja con futbolistas locales",
+      "summary": "\"La idea es trabajar con jugadores de entre 17 y 23 años que son, cuando uno los proyecta para adelante, de donde tiene que venir el recambio generacional\", dijo Alfaro a periodistas antes de dirigir una sesión con 24 jugadores de la liga local en el Centro de Alto Rendimiento Deportivo (Carde) de la ciudad de Ypané, cercana a la capital Asunción.",
+      "keyPoints": [
+        "\"La idea es trabajar con jugadores de entre 17 y 23 años que son, cuando uno los proyecta para adelante, de donde tiene que venir el recambio generacional\", dijo Alfaro a periodistas antes de dirigir una…",
+        "El DT Gustavo Alfaro habló con la prensa sobre sus planes con la Albirroja.",
+        "La presencia de Eduardo Delmás , futbolista de Olimpia, fue uno de los puntos que llamó la atención en el inicio del nuevo microciclo de la selección paraguaya."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "“Trabajar con futbolistas de entre 17 y 23 años”",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/01/trabajar-con-futbolistas-de-entre-17-y-23-anos",
+          "publishedAt": "2026-12-01T03:14:09.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hDHChov_eRJwuK47eC0usIyYTr4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YA3CIIUYVZFPZBMH4XOZ3DU3HY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Microciclo en Ypané: Alfaro no quiere perder de vista a Delmás",
+          "url": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/11/30/microciclo-en-ypane-alfaro-no-quiere-perder-de-vista-a-delmas",
+          "publishedAt": "2026-11-30T23:38:13.000Z",
+          "image": "https://www.abc.com.py/resizer/7LwyqeSYRpvla7U_niHtL0MVylk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QZDLZME26JHOVK24DN7OXB26FI.jfif"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alfaro busca ampliar universo de convocables a la Albirroja con futbolistas locales",
+          "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/11/30/alfaro-busca-ampliar-universo-de-convocables-a-la-albirroja-con-futbolistas-locales",
+          "publishedAt": "2026-11-30T23:30:18.000Z",
+          "image": "https://www.abc.com.py/resizer/tgmz7gnN-fCjb2eM7P42SsYW1Rc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QMLZMUL7NBG2HLRTAYYC5WVAQA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YA3CIIUYVZFPZBMH4XOZ3DU3HY.jpg?auth=6f12441d2ae9d5a69f7cbc8e3a01e595d643595cd6d95982bb26704ebfc28493&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/01/trabajar-con-futbolistas-de-entre-17-y-23-anos"
+      },
+      "firstSeenAt": "2026-12-01T03:07:13.706Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-01T06:43:02.979Z",
+      "updatedSlot": "manana",
+      "score": 10.71
     },
     {
       "id": "ev-1efslzv",
@@ -793,7 +951,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 10.99
+      "score": 10.69
     },
     {
       "id": "ev-0hlwo6p",
@@ -844,7 +1002,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 10.72
+      "score": 10.42
     },
     {
       "id": "ev-0gfq6dy",
@@ -895,7 +1053,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 10.72
+      "score": 10.42
     },
     {
       "id": "ev-0odt8aw",
@@ -937,49 +1095,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.79
-    },
-    {
-      "id": "ev-1d1qdfr",
-      "title": "Minna alerta sobre riesgos de juguetes \"Squeezy Dumplings\" para niños y niñas",
-      "summary": "El Ministerio acompaña la difusión de esta disposición e insta a las familias y a la ciudadanía a informarse y adoptar las precauciones necesarias para resguardar los derechos y la integridad de niños, niñas y adolescentes. La medida obedece a reportes internacionales sobre posibles daños a la salud infantil.",
-      "keyPoints": [
-        "El Ministerio acompaña la difusión de esta disposición e insta a las familias y a la ciudadanía a informarse y adoptar las precauciones necesarias para resguardar los derechos y la integridad de niños, niñas y adolescentes.",
-        "La medida obedece a reportes internacionales sobre posibles daños a la salud infantil."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Minna alerta sobre riesgos de juguetes \"Squeezy Dumplings\" para niños y niñas",
-          "url": "https://elnacional.com.py/nacionales/minna-alerta-sobre-riesgos-juguetes-squeezy-dumplings-ninos-ninas-n116096",
-          "publishedAt": "2026-11-30T22:10:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6b0df3cbaad4d.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alerta Paraguay: prohíben venta de juguetes “Squeezy Dumplings” por riesgos a la salud infantil",
-          "url": "https://www.lanacion.com.py/pais/2026/11/30/alerta-paraguay-prohiben-venta-de-juguetes-squeezy-dumplings-por-riesgos-a-la-salud-infantil",
-          "publishedAt": "2026-11-30T20:06:18.000Z",
-          "image": "https://www.lanacion.com.py/resizer/raSjfSYWB2WEuAlJOxLkLVVKlRs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G2OMFWPVBAIDKGIHQVIZMN3IA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/11/6b0df3cbaad4d.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/minna-alerta-sobre-riesgos-juguetes-squeezy-dumplings-ninos-ninas-n116096"
-      },
-      "firstSeenAt": "2026-12-01T03:07:13.706Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-01T03:07:13.706Z",
-      "updatedSlot": "manana",
-      "score": 9.59
+      "score": 9.49
     },
     {
       "id": "ev-0dvds8m",
@@ -1021,7 +1137,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.58
+      "score": 9.28
     },
     {
       "id": "ev-1pe0pyq",
@@ -1063,7 +1179,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.45
+      "score": 9.15
     },
     {
       "id": "ev-0edizg9",
@@ -1105,7 +1221,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.42
+      "score": 9.12
     },
     {
       "id": "ev-1ub0vkn",
@@ -1147,7 +1263,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.4
+      "score": 9.11
     },
     {
       "id": "ev-1smjif7",
@@ -1189,7 +1305,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.39
+      "score": 9.09
     },
     {
       "id": "ev-0b7k6lr",
@@ -1231,7 +1347,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.38
+      "score": 9.08
     },
     {
       "id": "ev-07ds795",
@@ -1273,7 +1389,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.38
+      "score": 9.08
     },
     {
       "id": "ev-0joy5i6",
@@ -1315,7 +1431,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.16
+      "score": 8.87
     },
     {
       "id": "ev-09lrkq4",
@@ -1357,7 +1473,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 9.07
+      "score": 8.77
     },
     {
       "id": "ev-0nohwe4",
@@ -1399,7 +1515,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.98
+      "score": 8.68
     },
     {
       "id": "ev-1pfxkpm",
@@ -1441,7 +1557,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 8.89
+      "score": 8.59
     },
     {
       "id": "ev-13f54w4",
@@ -1483,7 +1599,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 7.49
+      "score": 7.19
     },
     {
       "id": "ev-15hurrz",
@@ -1521,7 +1637,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 7.25
+      "score": 6.95
     },
     {
       "id": "ev-09eqfdb",
@@ -1563,7 +1679,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 7.16
+      "score": 6.86
     },
     {
       "id": "ev-14lid2d",
@@ -1605,7 +1721,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 6.99
+      "score": 6.69
     },
     {
       "id": "ev-1hspx8t",
@@ -1647,7 +1763,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 6.99
+      "score": 6.69
     },
     {
       "id": "ev-1vjiq0u",
@@ -1689,49 +1805,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 6.99
-    },
-    {
-      "id": "ev-09wrw6s",
-      "title": "Microciclo en Ypané: Alfaro no quiere perder de vista a Delmás",
-      "summary": "La presencia de Eduardo Delmás , futbolista de Olimpia, fue uno de los puntos que llamó la atención en el inicio del nuevo microciclo de la selección paraguaya. El juvenil figuraba en la lista de convocados de Gustavo Alfaro, aunque existían dudas sobre su incorporación debido a que se encontraba de vacaciones tras una exigente temporada.",
-      "keyPoints": [
-        "La presencia de Eduardo Delmás , futbolista de Olimpia, fue uno de los puntos que llamó la atención en el inicio del nuevo microciclo de la selección paraguaya.",
-        "\"La idea es trabajar con jugadores de entre 17 y 23 años que son, cuando uno los proyecta para adelante, de donde tiene que venir el recambio generacional\", dijo Alfaro a periodistas antes de dirigir una…"
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Microciclo en Ypané: Alfaro no quiere perder de vista a Delmás",
-          "url": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/11/30/microciclo-en-ypane-alfaro-no-quiere-perder-de-vista-a-delmas",
-          "publishedAt": "2026-11-30T23:38:13.000Z",
-          "image": "https://www.abc.com.py/resizer/7LwyqeSYRpvla7U_niHtL0MVylk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QZDLZME26JHOVK24DN7OXB26FI.jfif"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Alfaro busca ampliar universo de convocables a la Albirroja con futbolistas locales",
-          "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/11/30/alfaro-busca-ampliar-universo-de-convocables-a-la-albirroja-con-futbolistas-locales",
-          "publishedAt": "2026-11-30T23:30:18.000Z",
-          "image": "https://www.abc.com.py/resizer/tgmz7gnN-fCjb2eM7P42SsYW1Rc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QMLZMUL7NBG2HLRTAYYC5WVAQA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/QZDLZME26JHOVK24DN7OXB26FI.jfif?auth=bc9ee13fc9da3e5d742505b23e1cbc63e0a4798a185f8b634a3e035fd4510cbd&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/11/30/microciclo-en-ypane-alfaro-no-quiere-perder-de-vista-a-delmas"
-      },
-      "firstSeenAt": "2026-12-01T03:07:13.706Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-01T03:07:13.706Z",
-      "updatedSlot": "manana",
-      "score": 6.71
+      "score": 6.69
     },
     {
       "id": "ev-12hxjkw",
@@ -1773,7 +1847,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 6.63
+      "score": 6.33
     },
     {
       "id": "ev-1lea5pv",
@@ -1806,7 +1880,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.99
+      "score": 5.69
     },
     {
       "id": "ev-1h12gyg",
@@ -1839,7 +1913,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.99
+      "score": 5.69
     },
     {
       "id": "ev-1ae4bqy",
@@ -1868,7 +1942,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.9
+      "score": 5.6
     },
     {
       "id": "ev-1dkawsu",
@@ -1901,7 +1975,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.67
+      "score": 5.37
     },
     {
       "id": "ev-0tluf2g",
@@ -1934,7 +2008,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.55
+      "score": 5.25
     },
     {
       "id": "ev-10gwqkg",
@@ -1967,7 +2041,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 5.21
     },
     {
       "id": "ev-1msznvx",
@@ -2000,7 +2074,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.48
+      "score": 5.18
     },
     {
       "id": "ev-12oinzn",
@@ -2033,7 +2107,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.48
+      "score": 5.18
     },
     {
       "id": "ev-00j7reo",
@@ -2066,7 +2140,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.44
+      "score": 5.14
     },
     {
       "id": "ev-0btj156",
@@ -2099,7 +2173,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.35
+      "score": 5.06
     },
     {
       "id": "ev-0l137jf",
@@ -2132,7 +2206,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.33
+      "score": 5.03
     },
     {
       "id": "ev-0ovn0wz",
@@ -2165,7 +2239,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 5.23
+      "score": 4.93
     },
     {
       "id": "ev-13fuqtc",
@@ -2203,7 +2277,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 4.32
+      "score": 4.02
     },
     {
       "id": "ev-1mkaboe",
@@ -2232,7 +2306,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-01T03:07:13.706Z",
       "updatedSlot": "manana",
-      "score": 3.41
+      "score": 3.11
     }
   ],
   "runs": [
@@ -2242,6 +2316,13 @@
       "added": 50,
       "updated": 0,
       "candidates": 60
+    },
+    {
+      "slot": "manana",
+      "at": "2026-12-01T06:43:02.979Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 5
     }
   ]
 }
