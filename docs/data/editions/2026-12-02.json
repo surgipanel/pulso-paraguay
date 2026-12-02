@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-02T15:44:33.050Z",
+  "generatedAt": "2026-12-02T19:37:14.757Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -216,16 +216,255 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T15:44:33.050Z",
       "updatedSlot": "tarde",
-      "score": 32.87
+      "score": 32.54
+    },
+    {
+      "id": "ev-0gr8j20",
+      "title": "Diputados sancionan el PGN 2027 y remiten el proyecto al Ejecutivo",
+      "summary": "La Cámara de Diputados dio luz verde este miércoles al Presupuesto General de Gastos de la Nación (PGN) correspondiente al ejercicio fiscal 2027, con lo que concluyó su tratamiento en el Congreso. La propuesta legislativa queda ahora a consideración del Poder Ejecutivo, que deberá decidir si la promulga o la veta.",
+      "keyPoints": [
+        "La Cámara de Diputados dio luz verde este miércoles al Presupuesto General de Gastos de la Nación (PGN) correspondiente al ejercicio fiscal 2027, con lo que concluyó su tratamiento en el Congreso.",
+        "La Cámara de Diputados este miércoles aprobó el proyecto de ley del Presupuesto General de Gastos de la Nación (PGN 2027).",
+        "La Cámara de Diputados aceptó las modificaciones introducidas al proyecto de ley del Presupuesto General de la Nación (PGN) para el Ejercicio Fiscal 2027, con 54 votos a favor, durante la sesión de este miércoles.",
+        "Al proyecto del Ejecutivo se introdujeron modificaciones para la reposición de G. 45.000 millones a la Policía Nacional en concepto de combustible y otras partidas y de G. 159.000 millones para alquiler de máquinas de votación."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Diputados sancionan el PGN 2027 y remiten el proyecto al Ejecutivo",
+          "url": "https://www.adndigital.com.py/diputados-sancionan-el-pgn-2027-y-remiten-el-proyecto-al-ejecutivo",
+          "publishedAt": "2026-12-02T19:20:30.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Congreso sanciona PGN 2027: proyecto pasa al Ejecutivo",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/02/congreso-sanciona-pgn-2027-proyecto-pasa-al-ejecutivo",
+          "publishedAt": "2026-12-02T17:43:31.497Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/Q5XDPPQNVZGG5DOQ6NBLGCURRE.jpeg?auth=f228eb620894a241dba59fea76135fe6f84d598e2e8c1fe43a861b97c145a365&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Congreso sanciona proyecto de ley de PGN 2027 con recortes y reasignaciones del Ejecutivo",
+          "url": "https://elnacional.com.py/economia/congreso-sanciona-proyecto-ley-pgn-2027-recortes-reasignaciones-ejecutivo-n116196",
+          "publishedAt": "2026-12-02T16:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/08/6a76e191e1c3b.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Aprueban proyecto de anticipo de liquidaciones para extrabajadores del Grupo Vázquez",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/02/aprueban-proyecto-de-anticipo-de-liquidaciones-para-extrabajadores-del-grupo-vazquez",
+          "publishedAt": "2026-12-02T15:59:09.054Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/M2GR2YGQ5VHMTAKTXMNZC5MGTU.jpg?auth=0809fdfb5dfb0bd1f0edf1c8770695cebd4f4fce1ee41f78393dead7922a939d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Diputados sanciona ley de anticipos de hasta G. 15 millones para trabajadores del Grupo Vázquez",
+          "url": "https://elnacional.com.py/politica/diputados-sanciona-ley-anticipos-g-15-millones-trabajadores-grupo-vazquez-n116189",
+          "publishedAt": "2026-12-02T15:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6af5e35fac43c.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Diputados sancionan el PGN 2027 y remiten al Ejecutivo",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/02/diputados-sancionan-el-pgn-2027-y-remiten-al-ejecutivo",
+          "publishedAt": "2026-12-02T15:29:22.000Z",
+          "image": "https://www.lanacion.com.py/resizer/n1UyjsVlYHGBvPKdwWnRL9k6J6Y=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KNVBNIK4MVC27FU7EYXSPBZ2PY.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Diputados sancionan PGN 2027 con déficit fiscal de 3,9% y más deudas",
+          "url": "https://www.ultimahora.com/diputados-sancionan-pgn-2027-con-deficit-fiscal-de-3-9-y-mas-deudas",
+          "publishedAt": "2026-12-02T15:09:41.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Diputados aprobó el PGN 2027 con 54 votos a favor y aceptó los cambios del Senado",
+          "url": "https://www.abc.com.py/economia/2026/12/02/diputados-aprobo-el-pgn-2027-con-54-votos-a-favor-y-acepto-los-cambios-del-senado",
+          "publishedAt": "2026-12-02T15:01:42.000Z",
+          "image": "https://www.abc.com.py/resizer/iwkMaCV8KFAQRWlM-NmKQk7TjYk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/A4EYBEBKWNCKDNV27YCD2TIEUE.jfif"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "PGN 2027 podría aprobarse este miércoles en Diputados: qué cambios se votarán",
+          "url": "https://www.abc.com.py/economia/2026/12/02/pgn-2027-podria-aprobarse-este-miercoles-en-diputados-que-cambios-se-votaran",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "image": "https://www.abc.com.py/resizer/nVH17hommQr1GRRSnf_fyxWByO4=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NAIPZPN3YFFY5IFMW6LB5YQAKU.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Aprueban anticipo de liquidaciones de extrabajadores del Grupo Vázquez",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/02/aprueban-anticipo-de-liquidaciones-de-extrabajadores-del-grupo-vazquez",
+          "publishedAt": "2026-12-02T04:18:58.000Z",
+          "image": "https://www.lanacion.com.py/resizer/D6Ej8kROPIjFmRcNkiBNAOy9hzY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XJLBRGMDA5GHJE4LYYTLZSROH4.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Senado aprueba proyecto para resarcir a víctimas de Ueno con bienes del Grupo Vázquez",
+          "url": "https://elnacional.com.py/politica/senado-aprueba-proyecto-resarcir-victimas-ueno-bienes-grupo-vazquez-n116155",
+          "publishedAt": "2026-12-01T22:57:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b0f510965e38.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Diputados adelanta sesión para definir el Presupuesto 2027",
+          "url": "https://www.adndigital.com.py/diputados-adelanta-sesion-para-definir-el-presupuesto-2027",
+          "publishedAt": "2026-12-01T22:03:12.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Titular de Diputados convoca a sesión extraordinaria para estudio del PGN 2027",
+          "url": "https://www.lanacion.com.py/politica/2026/12/01/titular-de-diputados-convoca-a-sesion-extraordinaria-para-estudio-del-pgn-2027",
+          "publishedAt": "2026-12-01T21:11:49.000Z",
+          "image": "https://www.lanacion.com.py/resizer/pCIlNVOmEFnDCKtmiUAIcwGdMhc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XFY3DEFZRZBOVC5EAPHXMN7FXE.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "PGN 2027: Diputados adelantará su tratamiento para mañana",
+          "url": "https://elnacional.com.py/politica/pgn-2027-diputados-adelantara-su-tratamiento-manana-n116138",
+          "publishedAt": "2026-12-01T17:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6af5e35fac43c.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://www.lanacion.com.py/resizer/v2/Q5XDPPQNVZGG5DOQ6NBLGCURRE.jpeg?auth=f228eb620894a241dba59fea76135fe6f84d598e2e8c1fe43a861b97c145a365&width=1200&height=630&smart=true",
+        "credit": "HOY",
+        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/02/congreso-sanciona-pgn-2027-proyecto-pasa-al-ejecutivo"
+      },
+      "firstSeenAt": "2026-12-02T05:40:24.760Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-02T19:37:14.757Z",
+      "updatedSlot": "tarde",
+      "score": 23.98
+    },
+    {
+      "id": "ev-16ezk67",
+      "title": "Paraguay mantiene el grado de inversión",
+      "summary": "Standard & Poor’s (S&P) ratifica la calificación soberana BBB- con perspectiva estable. S&P Global Ratings ratificó la nota de Paraguay en BBB- con perspectiva estable. La continuidad de las políticas económicas, el crecimiento y la resiliencia externa sostienen la evaluación, aunque las presiones fiscales, las debilidades institucionales y la incertidumbre política marcan los desafíos para consolidar la confianza y atraer inversiones.",
+      "keyPoints": [
+        "Standard & Poor’s (S&P) ratifica la calificación soberana BBB- con perspectiva estable.",
+        "S&P Global Ratings ratificó la nota de Paraguay en BBB- con perspectiva estable.",
+        "En medio de la incertidumbre generada por el colapso de Ueno Bank y sus consecuencias institucionales, Paraguay logró mantener su grado de inversión ante la calificadora internacional Standard & Poor's (S&P), que ratificó la nota crediticia…"
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "S&P ratifica el grado de inversión de Paraguay y alerta sobre desafíos fiscales",
+          "url": "https://www.lanacion.com.py/foco/2026/12/02/sp-ratifica-el-grado-de-inversion-de-paraguay-y-alerta-sobre-desafios-fiscales",
+          "publishedAt": "2026-12-02T18:39:55.000Z",
+          "image": "https://www.lanacion.com.py/resizer/tKYwysKVGi1RnL-INo7UnCpBT2w=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7SBH6TR3TREOTNVJGCULCPSZTE.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "S&P ratifica el grado de inversión de Paraguay y Alliana celebra la decisión",
+          "url": "https://www.adndigital.com.py/sp-ratifica-el-grado-de-inversion-de-paraguay-y-alliana-celebra-la-decision",
+          "publishedAt": "2026-12-02T09:54:19.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-02-at-064908.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay conserva el grado de inversión pese a la crisis financiera y política",
+          "url": "https://elnacional.com.py/economia/paraguay-conserva-grado-inversion-pese-crisis-financiera-politica-n116160",
+          "publishedAt": "2026-12-02T09:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2023/11/9fb2b71b5aeb45f28cc1657d7bd5dae2.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay mantiene el grado de inversión",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/02/paraguay-mantiene-el-grado-de-inversion",
+          "publishedAt": "2026-12-02T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ANbSuwQJyqDDNNv0GMLLxScjYL0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KF3SSFEJ7ND7JNV3USDTYECBTE.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Standard & Poor’s mantiene en BBB- con perspectiva estable la calificación de Paraguay",
+          "url": "https://www.abc.com.py/internacionales/2026/12/01/standard-poors-mantiene-en-bbb-con-perspectiva-estable-la-calificacion-de-paraguay",
+          "publishedAt": "2026-12-02T01:25:07.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "“¡Paraguay mantiene su grado de inversión!”: Alliana celebra la ratificación de S&P",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/01/paraguay-mantiene-su-grado-de-inversion-alliana-celebra-la-ratificacion-de-sp",
+          "publishedAt": "2026-12-02T01:04:12.650Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/4PFXTRD7QVH5DIJUETG7ULE2N4.jpg?auth=f02c15f978969aa013ab4fce35dc97a5e69694c91233326d4ed9e8760504139d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "S&P mantiene grado de inversión de Paraguay en BBB- con perspectiva estable",
+          "url": "https://www.abc.com.py/economia/2026/12/01/sp-mantiene-grado-de-inversion-de-paraguay-en-bbb-con-perspectiva-estable",
+          "publishedAt": "2026-12-01T23:55:08.000Z",
+          "image": "https://www.abc.com.py/resizer/M3Zr7KQ2PKOULfGPRUA90CbSYC4=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/AE3N4PSMOBC7DEWRZQMAZEBXWM.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Standard & Poor’s ratifica el grado de inversión de Paraguay en medio de la crisis política",
+          "url": "https://www.ultimahora.com/standard-poors-ratifica-el-grado-de-inversion-de-paraguay-en-medio-de-la-crisis-politica",
+          "publishedAt": "2026-12-01T23:38:22.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Standard & Poor’s ratifica el grado de inversión de Paraguay con perspectiva estable, destaca Alliana",
+          "url": "https://www.lanacion.com.py/politica/2026/12/01/standard-poors-ratifica-el-grado-de-inversion-de-paraguay-con-perspectiva-estable-destaca-alliana",
+          "publishedAt": "2026-12-01T23:31:28.000Z",
+          "image": "https://www.lanacion.com.py/resizer/5l2E52nJ8NLCCkXKu_HbrXH6pdM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/3KCFBJG6GVETLLW3SFKW53SLJU.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/KF3SSFEJ7ND7JNV3USDTYECBTE.jpg?auth=109732bbcfa798106b76cd96bd92ba9219835e7a9ed5feb6a330557a0a6fe799&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/02/paraguay-mantiene-el-grado-de-inversion"
+      },
+      "firstSeenAt": "2026-12-02T05:40:24.760Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-02T19:37:14.757Z",
+      "updatedSlot": "tarde",
+      "score": 23.92
     },
     {
       "id": "ev-1ts33ij",
-      "title": "Detienen a la exprimera dama Leticia Ocampos",
-      "summary": "Tras ser detenida en su domicilio, la exprimera ama, fue llevada hasta el Departamento de Crimen Organizado de la Policía Nacional, donde permanecerá hasta que sea convocada para su indagatoria. La exprimera dama Leticia Ocampos Villate fue detenida este martes en su domicilio, en el marco de la investigación del caso Ueno Bank y el Grupo Vázquez.",
+      "title": "Leticia Ocampos, la primera en ser detenida y procesada por la Justicia entre las exprimeras damas",
+      "summary": "Leticia Ocampos Villate es la primera ex primera dama en ser detenida y procesada por la justicia. Sobre la compañera de vida de Santiago Peña pesan sospechas de varios hechos punibles, sobre los cuales tendrá que responder ante la justicia.",
       "keyPoints": [
-        "Tras ser detenida en su domicilio, la exprimera ama, fue llevada hasta el Departamento de Crimen Organizado de la Policía Nacional, donde permanecerá hasta que sea convocada para su indagatoria.",
-        "La exprimera dama Leticia Ocampos Villate fue detenida este martes en su domicilio, en el marco de la investigación del caso Ueno Bank y el Grupo Vázquez.",
-        "El comisario Francisco Ávalos confirmó que existe una orden de detención contra la esposa del expresidente Santiago Peña.",
+        "Leticia Ocampos Villate es la primera ex primera dama en ser detenida y procesada por la justicia.",
+        "El Ministerio de Justicia comenzó a realizar los preparativos para un eventual ingreso de la ex primera dama Leticia Ocampos al Complejo de Mujeres Privadas de Libertad de Emboscada (Comple), tras su detención en el marco…",
+        "El historiador Claudio Velázquez recordó a través de sus redes sociales, el episodio del arresto que sufrió la exprimera Dama, Juana Pabla Carrillo, esposa de Don Carlos Antonio López, y madre del mariscal Francisco Solano López…",
         "La ex primera dama Leticia Ocampos fue detenida en la tarde de ayer en su domicilio en el marco de la investigación del caso Ueno Bank y el Grupo Vázquez."
       ],
       "category": "politica",
@@ -234,6 +473,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Leticia Ocampos, la primera en ser detenida y procesada por la Justicia entre las exprimeras damas",
+          "url": "https://www.lanacion.com.py/politica/2026/12/02/leticia-ocampos-la-primera-en-ser-detenida-y-procesada-por-la-justicia-entre-las-exprimeras-damas",
+          "publishedAt": "2026-12-02T17:42:06.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Dr23yySYCq5Ewdi8Rko1GW3cBHQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JMIK66I46JBNPJMY6WBKQSE4QM.jpeg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -265,6 +512,14 @@
           "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/02/leticia-ocampos-ex-primera-dama-investigada-y-detenida",
           "publishedAt": "2026-12-02T04:07:18.000Z",
           "image": "https://www.lanacion.com.py/resizer/HV26iZxJxlV_JHLrf9liZf2bbwA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/A3XC3XLIJBDGTCRUXOCADJFX5E.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "De Juana Pabla Carrillo a Leticia Ocampos: primeras damas que responden ante la Justicia",
+          "url": "https://www.lanacion.com.py/politica/2026/12/01/de-juana-pabla-carrillo-a-leticia-ocampos-primeras-damas-que-responden-ante-la-justicia",
+          "publishedAt": "2026-12-01T23:10:40.000Z",
+          "image": "https://www.lanacion.com.py/resizer/itMZKbQJqxBcdm4PMi8qJtek5lg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OI3YFUZBCNGN5CDVIHQSZLG4L4.jpeg"
         },
         {
           "sourceId": "abc",
@@ -356,25 +611,25 @@
         }
       ],
       "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b0f07f6d61c6.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/detienen-exprimera-dama-leticia-ocampos-n116147"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/JMIK66I46JBNPJMY6WBKQSE4QM.jpeg?auth=759238566ab9f42c484672560f96060f5d47b4549c05154a28e989f469b43fc3&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/02/leticia-ocampos-la-primera-en-ser-detenida-y-procesada-por-la-justicia-entre-las-exprimeras-damas"
       },
       "firstSeenAt": "2026-12-02T05:40:24.760Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-02T15:44:33.050Z",
+      "updatedAt": "2026-12-02T19:37:14.757Z",
       "updatedSlot": "tarde",
-      "score": 23.94
+      "score": 23.84
     },
     {
-      "id": "ev-16ezk67",
-      "title": "“¡Paraguay mantiene su grado de inversión!”: Alliana celebra la ratificación de S&P",
-      "summary": "El presidente de la República, Pedro Alliana, valoró la confirmación de la nota soberana en ASUNCIÓN- Paraguay seguirá dentro de la categoría de países con grado de inversión, luego de que la calificadora internacional S&P Global Ratings confirmara la nota soberana BBB- a largo plazo y A-3 a corto plazo, ambas con perspectiva estable.",
+      "id": "ev-08jcc5p",
+      "title": "Leticia Ocampos se sintió mal antes de su indagatoria",
+      "summary": "El médico forense Pablo Lemir informó que la exprimera dama se encuentra estable, pese a presentar una presión arterial de 140/90. Atribuyó el cuadro al estrés y los nervios y descartó la necesidad de trasladarla a un centro asistencial. La exprimera dama Leticia Ocampos llegó este miércoles a la sede del Ministerio Público para prestar declaración indagatoria ante el fiscal Cristian Benítez.",
       "keyPoints": [
-        "El presidente de la República, Pedro Alliana, valoró la confirmación de la nota soberana en",
-        "ASUNCIÓN- Paraguay seguirá dentro de la categoría de países con grado de inversión, luego de que la calificadora internacional S&P Global Ratings confirmara la nota soberana BBB- a largo plazo y A-3 a corto plazo, ambas…",
-        "Standard & Poor’s (S&P) ratifica la calificación soberana BBB- con perspectiva estable.",
-        "El presidente Pedro Alliana anunció que S&P Global ratifica la calificación BBB- con perspectiva estable de Paraguay."
+        "El médico forense Pablo Lemir informó que la exprimera dama se encuentra estable, pese a presentar una presión arterial de 140/90.",
+        "La exprimera dama Leticia Ocampos llegó este miércoles a la sede del Ministerio Público para prestar declaración indagatoria ante el fiscal Cristian Benítez.",
+        "La ex primera dama Leticia Ocampos sufrió una descompensación en la Fiscalía, antes de prestar declaración indagatoria.",
+        "El médico forense del Ministerio Público, Pablo Lemir realizó una inspección a la exprimera Dama, Leticia Ocampos, al llegar a la sede de la unidad de Delitos Económicos del Ministeri Pública, luego de que la misma…"
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -383,164 +638,80 @@
       "model": null,
       "sources": [
         {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "S&P ratifica el grado de inversión de Paraguay y Alliana celebra la decisión",
-          "url": "https://www.adndigital.com.py/sp-ratifica-el-grado-de-inversion-de-paraguay-y-alliana-celebra-la-decision",
-          "publishedAt": "2026-12-02T09:54:19.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-02-at-064908.jpeg"
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Abogado de Leticia Ocampos habla sobre pagos de la mansión: \"El origen es Santiago Peña\"",
+          "url": "https://www.ultimahora.com/abogado-de-leticia-ocampos-habla-sobre-pagos-de-la-mansion-el-origen-es-santiago-pena",
+          "publishedAt": "2026-12-02T18:28:51.000Z",
+          "image": null
         },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
-          "title": "Paraguay conserva el grado de inversión pese a la crisis financiera y política",
-          "url": "https://elnacional.com.py/economia/paraguay-conserva-grado-inversion-pese-crisis-financiera-politica-n116160",
-          "publishedAt": "2026-12-02T09:45:00.000Z",
-          "image": "https://statics.elnacional.com.py/2023/11/9fb2b71b5aeb45f28cc1657d7bd5dae2.jpg"
+          "title": "Fiscalía pide a la DNIT rastrear facturas y pagos vinculados a Leticia Ocampos",
+          "url": "https://elnacional.com.py/politica/fiscalia-pide-dnit-rastrear-facturas-pagos-vinculados-leticia-ocampos-n116182",
+          "publishedAt": "2026-12-02T17:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/10/68dea06b394fb.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Paraguay mantiene el grado de inversión",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/02/paraguay-mantiene-el-grado-de-inversion",
-          "publishedAt": "2026-12-02T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/ANbSuwQJyqDDNNv0GMLLxScjYL0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KF3SSFEJ7ND7JNV3USDTYECBTE.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Standard & Poor’s mantiene en BBB- con perspectiva estable la calificación de Paraguay",
-          "url": "https://www.abc.com.py/internacionales/2026/12/01/standard-poors-mantiene-en-bbb-con-perspectiva-estable-la-calificacion-de-paraguay",
-          "publishedAt": "2026-12-02T01:25:07.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "“¡Paraguay mantiene su grado de inversión!”: Alliana celebra la ratificación de S&P",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/01/paraguay-mantiene-su-grado-de-inversion-alliana-celebra-la-ratificacion-de-sp",
-          "publishedAt": "2026-12-02T01:04:12.650Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/4PFXTRD7QVH5DIJUETG7ULE2N4.jpg?auth=f02c15f978969aa013ab4fce35dc97a5e69694c91233326d4ed9e8760504139d&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "S&P mantiene grado de inversión de Paraguay en BBB- con perspectiva estable",
-          "url": "https://www.abc.com.py/economia/2026/12/01/sp-mantiene-grado-de-inversion-de-paraguay-en-bbb-con-perspectiva-estable",
-          "publishedAt": "2026-12-01T23:55:08.000Z",
-          "image": "https://www.abc.com.py/resizer/M3Zr7KQ2PKOULfGPRUA90CbSYC4=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/AE3N4PSMOBC7DEWRZQMAZEBXWM.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Standard & Poor’s ratifica el grado de inversión de Paraguay en medio de la crisis política",
-          "url": "https://www.ultimahora.com/standard-poors-ratifica-el-grado-de-inversion-de-paraguay-en-medio-de-la-crisis-politica",
-          "publishedAt": "2026-12-01T23:38:22.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Standard & Poor’s ratifica el grado de inversión de Paraguay con perspectiva estable, destaca Alliana",
-          "url": "https://www.lanacion.com.py/politica/2026/12/01/standard-poors-ratifica-el-grado-de-inversion-de-paraguay-con-perspectiva-estable-destaca-alliana",
-          "publishedAt": "2026-12-01T23:31:28.000Z",
-          "image": "https://www.lanacion.com.py/resizer/5l2E52nJ8NLCCkXKu_HbrXH6pdM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/3KCFBJG6GVETLLW3SFKW53SLJU.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/4PFXTRD7QVH5DIJUETG7ULE2N4.jpg?auth=f02c15f978969aa013ab4fce35dc97a5e69694c91233326d4ed9e8760504139d&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/01/paraguay-mantiene-su-grado-de-inversion-alliana-celebra-la-ratificacion-de-sp"
-      },
-      "firstSeenAt": "2026-12-02T05:40:24.760Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-02T11:16:40.111Z",
-      "updatedSlot": "manana",
-      "score": 23.51
-    },
-    {
-      "id": "ev-0gr8j20",
-      "title": "Diputados sancionan el PGN 2027 y remiten al Ejecutivo",
-      "summary": "La Cámara de Diputados aceptó las modificaciones introducidas al proyecto de ley del Presupuesto General de la Nación (PGN) para el Ejercicio Fiscal 2027, con 54 votos a favor, durante la sesión de este miércoles. La Cámara de Diputados decidió aceptar todas las modificaciones planteadas por el Senado al proyecto de PGN 2027, manteniendo un déficit fiscal de 3,9% del PIB y nuevas deudas por más de USD 2.000 millones.",
-      "keyPoints": [
-        "La Cámara de Diputados aceptó las modificaciones introducidas al proyecto de ley del Presupuesto General de la Nación (PGN) para el Ejercicio Fiscal 2027, con 54 votos a favor, durante la sesión de este miércoles.",
-        "La Cámara de Diputados decidió aceptar todas las modificaciones planteadas por el Senado al proyecto de PGN 2027, manteniendo un déficit fiscal de 3,9% del PIB y nuevas deudas por más de USD 2.000 millones.",
-        "El presidente de la Cámara de Diputados, Raúl Latorre, anunció la convocatoria del plenario para una sesión extraordinaria que se realizará este miércoles 02 de diciembre, a las 09:00.",
-        "El Presupuesto General de la Nación (PGN) para 2027 prevé gastos por G. 165,3 billones , unos US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458 por dólar."
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Diputados sancionan el PGN 2027 y remiten al Ejecutivo",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/02/diputados-sancionan-el-pgn-2027-y-remiten-al-ejecutivo",
-          "publishedAt": "2026-12-02T15:29:22.000Z",
-          "image": "https://www.lanacion.com.py/resizer/n1UyjsVlYHGBvPKdwWnRL9k6J6Y=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/KNVBNIK4MVC27FU7EYXSPBZ2PY.jpeg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Diputados sancionan PGN 2027 con déficit fiscal de 3,9% y más deudas",
-          "url": "https://www.ultimahora.com/diputados-sancionan-pgn-2027-con-deficit-fiscal-de-3-9-y-mas-deudas",
-          "publishedAt": "2026-12-02T15:09:41.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Diputados aprobó el PGN 2027 con 54 votos a favor y aceptó los cambios del Senado",
-          "url": "https://www.abc.com.py/economia/2026/12/02/diputados-aprobo-el-pgn-2027-con-54-votos-a-favor-y-acepto-los-cambios-del-senado",
-          "publishedAt": "2026-12-02T15:01:42.000Z",
-          "image": "https://www.abc.com.py/resizer/iwkMaCV8KFAQRWlM-NmKQk7TjYk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/A4EYBEBKWNCKDNV27YCD2TIEUE.jfif"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "PGN 2027 podría aprobarse este miércoles en Diputados: qué cambios se votarán",
-          "url": "https://www.abc.com.py/economia/2026/12/02/pgn-2027-podria-aprobarse-este-miercoles-en-diputados-que-cambios-se-votaran",
-          "publishedAt": "2026-12-02T08:00:00.000Z",
-          "image": "https://www.abc.com.py/resizer/nVH17hommQr1GRRSnf_fyxWByO4=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NAIPZPN3YFFY5IFMW6LB5YQAKU.png"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Diputados adelanta sesión para definir el Presupuesto 2027",
-          "url": "https://www.adndigital.com.py/diputados-adelanta-sesion-para-definir-el-presupuesto-2027",
-          "publishedAt": "2026-12-01T22:03:12.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Titular de Diputados convoca a sesión extraordinaria para estudio del PGN 2027",
-          "url": "https://www.lanacion.com.py/politica/2026/12/01/titular-de-diputados-convoca-a-sesion-extraordinaria-para-estudio-del-pgn-2027",
-          "publishedAt": "2026-12-01T21:11:49.000Z",
-          "image": "https://www.lanacion.com.py/resizer/pCIlNVOmEFnDCKtmiUAIcwGdMhc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XFY3DEFZRZBOVC5EAPHXMN7FXE.jpg"
+          "title": "Leticia Ocampos presentó un cuadro de estrés, pero pudo continuar con su indagatoria",
+          "url": "https://www.lanacion.com.py/politica/2026/12/02/leticia-ocampos-presento-un-cuadro-de-estres-pero-pudo-continuar-con-su-indagatoria",
+          "publishedAt": "2026-12-02T17:11:09.000Z",
+          "image": "https://www.lanacion.com.py/resizer/5Y__K_OP6YCLBVrxaENbd2Dxck4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/F6HQYPRIRFBJ7FVIBGB7GF6W2A.jpeg"
         },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
-          "title": "PGN 2027: Diputados adelantará su tratamiento para mañana",
-          "url": "https://elnacional.com.py/politica/pgn-2027-diputados-adelantara-su-tratamiento-manana-n116138",
-          "publishedAt": "2026-12-01T17:20:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6af5e35fac43c.jpeg"
+          "title": "Leticia Ocampos se sintió mal antes de su indagatoria",
+          "url": "https://elnacional.com.py/politica/leticia-ocampos-sintio-mal-antes-su-indagatoria-n116187",
+          "publishedAt": "2026-12-02T15:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b0f5400b5cb7.jpg"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Leticia Ocampos fue asistida por Pablo Lemir tras descompensarse en la Fiscalía",
+          "url": "https://www.npy.com.py/noticias/nacionales/leticia-ocampos-fue-asistida-por-pablo-lemir-tras-descompensarse-en-la-fiscalia",
+          "publishedAt": "2026-12-02T14:56:24.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Abogado de Leticia Ocampos: \"Seguramente dará una declaración general\"",
+          "url": "https://elnacional.com.py/politica/abogado-leticia-ocampos-seguramente-dara-una-declaracion-general-n116178",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1028fa3c348.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Leticia Ocampos declarará este miércoles ante la Fiscalía",
+          "url": "https://www.adndigital.com.py/leticia-ocampos-declarara-este-miercoles-ante-la-fiscalia-leticia",
+          "publishedAt": "2026-12-01T20:04:48.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-01-at-150302.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Fiscalía sospecha de lavado de dinero y enriquecimiento ilícito en pesquisa contra Ocampos",
+          "url": "https://www.lanacion.com.py/politica/2026/12/01/fiscalia-sospecha-de-lavado-de-dinero-y-enriquecimiento-ilicito-en-pesquisa-contra-ocampos",
+          "publishedAt": "2026-12-01T19:35:17.000Z",
+          "image": "https://www.lanacion.com.py/resizer/dyp9LS8sGoMSqC1tUntNuK26t3o=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/F5R4KX2LT5CFLEQMFZO5ISMBCI.jpeg"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/KNVBNIK4MVC27FU7EYXSPBZ2PY.jpeg?auth=f2c2e22e1b693bcaa0ccd1eae70c21fe0f52a91c4ec065b047370812d9bf9b9c&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/02/diputados-sancionan-el-pgn-2027-y-remiten-al-ejecutivo"
+        "url": "https://statics.elnacional.com.py/2026/12/6b0f5400b5cb7.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/leticia-ocampos-sintio-mal-antes-su-indagatoria-n116187"
       },
       "firstSeenAt": "2026-12-02T05:40:24.760Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-02T15:44:33.050Z",
+      "updatedAt": "2026-12-02T19:37:14.757Z",
       "updatedSlot": "tarde",
-      "score": 20.98
+      "score": 20.91
     },
     {
       "id": "ev-0q84ilx",
@@ -608,7 +779,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T15:44:33.050Z",
       "updatedSlot": "tarde",
-      "score": 17.96
+      "score": 17.64
     },
     {
       "id": "ev-0xmz0fs",
@@ -668,7 +839,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 17.02
+      "score": 16.7
     },
     {
       "id": "ev-1i5wamv",
@@ -726,7 +897,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T11:16:40.111Z",
       "updatedSlot": "manana",
-      "score": 14.97
+      "score": 14.65
     },
     {
       "id": "ev-0f56vio",
@@ -786,7 +957,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 14.17
+      "score": 13.85
     },
     {
       "id": "ev-113tlk7",
@@ -854,7 +1025,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 14.05
+      "score": 13.72
     },
     {
       "id": "ev-0m3s9rx",
@@ -914,7 +1085,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 13.94
+      "score": 13.62
     },
     {
       "id": "ev-19v1fnc",
@@ -965,7 +1136,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 10.46
+      "score": 10.14
     },
     {
       "id": "ev-0btyjoj",
@@ -1016,7 +1187,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 9.97
+      "score": 9.65
     },
     {
       "id": "ev-039dg50",
@@ -1067,7 +1238,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 9.94
+      "score": 9.62
     },
     {
       "id": "ev-00n4tz2",
@@ -1118,7 +1289,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T11:16:40.111Z",
       "updatedSlot": "manana",
-      "score": 9.94
+      "score": 9.62
     },
     {
       "id": "ev-0warylr",
@@ -1160,7 +1331,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 9.07
+      "score": 8.75
     },
     {
       "id": "ev-1ka2p1x",
@@ -1202,7 +1373,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 9
+      "score": 8.68
     },
     {
       "id": "ev-03s3x02",
@@ -1244,7 +1415,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.95
+      "score": 8.62
     },
     {
       "id": "ev-1f1mgxd",
@@ -1286,7 +1457,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.94
+      "score": 8.62
     },
     {
       "id": "ev-0lh98uw",
@@ -1328,7 +1499,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.84
+      "score": 8.52
     },
     {
       "id": "ev-00waze4",
@@ -1370,7 +1541,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.75
+      "score": 8.43
     },
     {
       "id": "ev-1tkwcbn",
@@ -1412,7 +1583,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.7
+      "score": 8.38
     },
     {
       "id": "ev-1jvxrfq",
@@ -1454,7 +1625,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.3
     },
     {
       "id": "ev-03hbg3v",
@@ -1496,7 +1667,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.56
+      "score": 8.24
     },
     {
       "id": "ev-1hubove",
@@ -1538,49 +1709,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 8.54
-    },
-    {
-      "id": "ev-08jcc5p",
-      "title": "Leticia Ocampos declarará este miércoles ante la Fiscalía",
-      "summary": "Leticia Ocampos, exprimera dama y esposa del expresidente Santiago Peña, deberá comparecer este miércoles 2 de diciembre ante el Ministerio Público para prestar declaración indagatoria en el marco de la investigación por presunto enriquecimiento ilícito y lavado de dinero. La convocatoria fue confirmada por la fiscal Silvia González, luego del procedimiento que culminó con su …",
-      "keyPoints": [
-        "Leticia Ocampos, exprimera dama y esposa del expresidente Santiago Peña, deberá comparecer este miércoles 2 de diciembre ante el Ministerio Público para prestar declaración indagatoria en el marco de la investigación por presunto enriquecimiento ilícito y…",
-        "La fiscalía apunta a varios hechos punibles en contra de la exprimera dama, Leticia Ocampos, por lo que solicitó su detención."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Leticia Ocampos declarará este miércoles ante la Fiscalía",
-          "url": "https://www.adndigital.com.py/leticia-ocampos-declarara-este-miercoles-ante-la-fiscalia-leticia",
-          "publishedAt": "2026-12-01T20:04:48.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-01-at-150302.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Fiscalía sospecha de lavado de dinero y enriquecimiento ilícito en pesquisa contra Ocampos",
-          "url": "https://www.lanacion.com.py/politica/2026/12/01/fiscalia-sospecha-de-lavado-de-dinero-y-enriquecimiento-ilicito-en-pesquisa-contra-ocampos",
-          "publishedAt": "2026-12-01T19:35:17.000Z",
-          "image": "https://www.lanacion.com.py/resizer/dyp9LS8sGoMSqC1tUntNuK26t3o=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/F5R4KX2LT5CFLEQMFZO5ISMBCI.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-01-at-150302.jpeg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/leticia-ocampos-declarara-este-miercoles-ante-la-fiscalia-leticia"
-      },
-      "firstSeenAt": "2026-12-02T05:40:24.760Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-02T05:40:24.760Z",
-      "updatedSlot": "manana",
-      "score": 8.36
+      "score": 8.22
     },
     {
       "id": "ev-0v2ibvv",
@@ -1682,7 +1811,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 7.94
+      "score": 7.62
     },
     {
       "id": "ev-0ff1ruy",
@@ -1724,7 +1853,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 6.2
+      "score": 5.87
     },
     {
       "id": "ev-0fqeyfa",
@@ -1765,7 +1894,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 6.2
+      "score": 5.87
     },
     {
       "id": "ev-0xf6vaf",
@@ -1807,7 +1936,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 6.17
+      "score": 5.85
     },
     {
       "id": "ev-0hcvfua",
@@ -1849,7 +1978,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 6.02
+      "score": 5.69
     },
     {
       "id": "ev-1x9t1w6",
@@ -1891,7 +2020,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.94
+      "score": 5.62
     },
     {
       "id": "ev-0709pp7",
@@ -1933,7 +2062,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.94
+      "score": 5.62
     },
     {
       "id": "ev-16nnt3u",
@@ -1975,7 +2104,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.94
+      "score": 5.62
     },
     {
       "id": "ev-1qh22wn",
@@ -2031,65 +2160,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.6
-    },
-    {
-      "id": "ev-1gdm8dv",
-      "title": "Maldita.es denuncia que TikTok solo ha bloqueado el 27 % de las búsquedas que le señaló",
-      "summary": "\"Algunos de los términos más simples están bloqueados si los escribes en minúsculas, pero cuando los escribes en mayúsculas siguen dándote resultados de niñas pequeñas sexualizadas, y en los comentarios de esos vídeos, evidentemente, están los pederastas intercambiando contenido\", explicó este miércoles a EFE Clara Jiménez Cruz, confundadora de la Fundación Maldita.es.",
-      "keyPoints": [
-        "\"Algunos de los términos más simples están bloqueados si los escribes en minúsculas, pero cuando los escribes en mayúsculas siguen dándote resultados de niñas pequeñas sexualizadas, y en los comentarios de esos vídeos, evidentemente, están los…"
-      ],
-      "category": "tecnologia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Maldita.es denuncia que TikTok solo ha bloqueado el 27 % de las búsquedas que le señaló",
-          "url": "https://www.abc.com.py/ciencia/2026/12/02/malditaes-denuncia-que-tiktok-solo-ha-bloqueado-el-27-de-las-busquedas-que-le-senalo",
-          "publishedAt": "2026-12-02T05:10:08.000Z",
-          "image": "https://www.abc.com.py/resizer/8IhuewkPKhrHqRKSncsLKwC2f00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZKT4SWCRDFDU5ANL5QSENBRNWY.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-02T05:40:24.760Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-02T05:40:24.760Z",
-      "updatedSlot": "manana",
-      "score": 5.12
-    },
-    {
-      "id": "ev-1qmljhc",
-      "title": "Los Rockets toman el liderato del Oeste y los 76ers cumplen ante los Grizzlies",
-      "summary": "Los Rockets, liderados por Kevin Durant, tuvieron a siete hombres en dobles dígitos, entre ellos Alperen Sengun y Tari Eason, que firmaron sendos dobles-dobles. Durant terminó con 23 puntos, 6 rebotes y 9 asistencias; Sengun firmó 19 puntos y 10 rebotes; Amen Thompson sumó 18; Jabari Smith Jr., 14; Eason aportó 13 puntos y 11 rebotes; Reed Sheppard 12 puntos y Marcus Smart, 11.",
-      "keyPoints": [
-        "Los Rockets, liderados por Kevin Durant, tuvieron a siete hombres en dobles dígitos, entre ellos Alperen Sengun y Tari Eason, que firmaron sendos dobles-dobles."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Los Rockets toman el liderato del Oeste y los 76ers cumplen ante los Grizzlies",
-          "url": "https://www.abc.com.py/deportes/basquetbol/2026/12/02/los-rockets-toman-el-liderato-del-oeste-y-los-76ers-cumplen-ante-los-grizzlies",
-          "publishedAt": "2026-12-02T04:55:07.000Z",
-          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-02T05:40:24.760Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-02T05:40:24.760Z",
-      "updatedSlot": "manana",
-      "score": 5.1
+      "score": 5.27
     },
     {
       "id": "ev-0pu5m40",
@@ -2131,7 +2202,65 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.1
+      "score": 5
+    },
+    {
+      "id": "ev-1gdm8dv",
+      "title": "Maldita.es denuncia que TikTok solo ha bloqueado el 27 % de las búsquedas que le señaló",
+      "summary": "\"Algunos de los términos más simples están bloqueados si los escribes en minúsculas, pero cuando los escribes en mayúsculas siguen dándote resultados de niñas pequeñas sexualizadas, y en los comentarios de esos vídeos, evidentemente, están los pederastas intercambiando contenido\", explicó este miércoles a EFE Clara Jiménez Cruz, confundadora de la Fundación Maldita.es.",
+      "keyPoints": [
+        "\"Algunos de los términos más simples están bloqueados si los escribes en minúsculas, pero cuando los escribes en mayúsculas siguen dándote resultados de niñas pequeñas sexualizadas, y en los comentarios de esos vídeos, evidentemente, están los…"
+      ],
+      "category": "tecnologia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Maldita.es denuncia que TikTok solo ha bloqueado el 27 % de las búsquedas que le señaló",
+          "url": "https://www.abc.com.py/ciencia/2026/12/02/malditaes-denuncia-que-tiktok-solo-ha-bloqueado-el-27-de-las-busquedas-que-le-senalo",
+          "publishedAt": "2026-12-02T05:10:08.000Z",
+          "image": "https://www.abc.com.py/resizer/8IhuewkPKhrHqRKSncsLKwC2f00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZKT4SWCRDFDU5ANL5QSENBRNWY.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-02T05:40:24.760Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-02T05:40:24.760Z",
+      "updatedSlot": "manana",
+      "score": 4.8
+    },
+    {
+      "id": "ev-1qmljhc",
+      "title": "Los Rockets toman el liderato del Oeste y los 76ers cumplen ante los Grizzlies",
+      "summary": "Los Rockets, liderados por Kevin Durant, tuvieron a siete hombres en dobles dígitos, entre ellos Alperen Sengun y Tari Eason, que firmaron sendos dobles-dobles. Durant terminó con 23 puntos, 6 rebotes y 9 asistencias; Sengun firmó 19 puntos y 10 rebotes; Amen Thompson sumó 18; Jabari Smith Jr., 14; Eason aportó 13 puntos y 11 rebotes; Reed Sheppard 12 puntos y Marcus Smart, 11.",
+      "keyPoints": [
+        "Los Rockets, liderados por Kevin Durant, tuvieron a siete hombres en dobles dígitos, entre ellos Alperen Sengun y Tari Eason, que firmaron sendos dobles-dobles."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Los Rockets toman el liderato del Oeste y los 76ers cumplen ante los Grizzlies",
+          "url": "https://www.abc.com.py/deportes/basquetbol/2026/12/02/los-rockets-toman-el-liderato-del-oeste-y-los-76ers-cumplen-ante-los-grizzlies",
+          "publishedAt": "2026-12-02T04:55:07.000Z",
+          "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-02T05:40:24.760Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-02T05:40:24.760Z",
+      "updatedSlot": "manana",
+      "score": 4.77
     },
     {
       "id": "ev-0zd4x5j",
@@ -2160,7 +2289,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.04
+      "score": 4.72
     },
     {
       "id": "ev-1qdget7",
@@ -2193,7 +2322,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 4.7
     },
     {
       "id": "ev-1xtjk4v",
@@ -2226,7 +2355,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 4.7
     },
     {
       "id": "ev-0caqgi0",
@@ -2259,7 +2388,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 4.7
     },
     {
       "id": "ev-0s1k0v9",
@@ -2292,7 +2421,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.67
     },
     {
       "id": "ev-06al5fv",
@@ -2321,7 +2450,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 4.94
+      "score": 4.62
     },
     {
       "id": "ev-0epv7ej",
@@ -2354,7 +2483,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 4.39
+      "score": 4.07
     },
     {
       "id": "ev-0gd8f3a",
@@ -2387,7 +2516,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-02T05:40:24.760Z",
       "updatedSlot": "manana",
-      "score": 4.27
+      "score": 4
     },
     {
       "id": "ev-1hz5hk3",
@@ -2543,6 +2672,13 @@
       "added": 0,
       "updated": 5,
       "candidates": 10
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-02T19:37:14.757Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 8
     }
   ]
 }
