@@ -1,20 +1,20 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-04T11:29:42.609Z",
+  "generatedAt": "2026-12-04T16:07:14.550Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-1b2xskz",
-      "title": "Ueno: BCP confirma agujero de US$ 1.900 millones e inicia transferencia de activos",
-      "summary": "El Banco Central del Paraguay (BCP) confirmó un déficit patrimonial de aproximadamente US$ 1.900 millones en Ueno Bank, tras un mes del inicio del proceso de resolución de la entidad. Al mismo tiempo, aprobó el Balance de Exclusión, que permitirá avanzar con la transferencia de activos y pasivos a otras entidades financieras, con el objetivo de recuperar fondos y ampliar la cobertura de los depósitos.",
+      "title": "BCP confirma cobertura total para depositantes y entes previsionales",
+      "summary": "Hoy se firmarán contratos con diferentes bancos para el traspaso de activos sanos por USD 270 millones, como parte de un primer lote que permitirá que los exclientes de Ueno reciban hasta G. 250 millones. En la segunda licitación convocada para hoy, se prevé llegar hasta G. 5.000 millones por depositante.",
       "keyPoints": [
-        "El Banco Central del Paraguay (BCP) confirmó un déficit patrimonial de aproximadamente US$ 1.900 millones en Ueno Bank, tras un mes del inicio del proceso de resolución de la entidad.",
-        "El BCP identificó activos transferibles por USD 1.500 millones y prevé ampliar la devolución de depósitos de Ueno Bank mediante dos licitaciones.",
-        "El Banco Central transferirá hasta G. 250 millones por persona y busca ampliar la cobertura para más del 98 % de los depositantes.",
-        "La verdadera dimensión del colapso de Ueno Bank comienza a quedar al descubierto."
+        "Hoy se firmarán contratos con diferentes bancos para el traspaso de activos sanos por USD 270 millones, como parte de un primer lote que permitirá que los exclientes de Ueno reciban hasta G. 250 millones.",
+        "El BCP aprobó el balance de exclusión y avanza en la transferencia de activos.",
+        "Afectados por el fraude de Ueno Bank anunciaron movilización en la jornada de este viernes frente al Banco Central del Paraguay (BCP), reclamando respuestas concretas sobre la devolución de sus recursos.",
+        "El Banco Central transferirá hasta G. 250 millones por persona y busca ampliar la cobertura para más del 98 % de los depositantes."
       ],
       "category": "economia",
       "scope": "paraguay",
@@ -22,6 +22,22 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Depositantes reclaman respuestas concretas al BCP y anuncian movilización",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/04/depositantes-reclaman-respuestas-concretas-al-bcp-y-anuncian-movilizacion",
+          "publishedAt": "2026-12-04T13:22:37.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ArNQZS-ncHheoSrKDvFs1YaNAks=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/DTXIBFQPKVALJLIRES7DIWFKLA.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "BCP confirma cobertura total para depositantes y entes previsionales",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/04/bcp-confirma-cobertura-total-para-depositantes-y-entes-previsionales",
+          "publishedAt": "2026-12-04T12:12:33.627Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/7UQLCG7VPJCCNBCMQCFSKRUC3A.jpg?auth=e222b5b6abdbbbbbb15b43d079807d2633e5c5a2d9b8ac062bbad6869e6d98fa&width=1200&height=630&smart=true"
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -120,15 +136,15 @@
         }
       ],
       "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/RZPZII76MJGHRCK6SJQIGGZTCQ.png?auth=78844c8d95d6087287342c7fd7f5d659400691bea7dc66a2ff2d4dcf4f6a1a38&width=1200&height=630&smart=true",
+        "url": "https://www.lanacion.com.py/resizer/v2/7UQLCG7VPJCCNBCMQCFSKRUC3A.jpg?auth=e222b5b6abdbbbbbb15b43d079807d2633e5c5a2d9b8ac062bbad6869e6d98fa&width=1200&height=630&smart=true",
         "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/03/ueno-bcp-identifica-activos-por-mas-de-us-1500-millones"
+        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/04/bcp-confirma-cobertura-total-para-depositantes-y-entes-previsionales"
       },
       "firstSeenAt": "2026-12-04T08:07:28.996Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-04T11:29:42.609Z",
-      "updatedSlot": "manana",
-      "score": 23.81
+      "updatedAt": "2026-12-04T16:07:14.550Z",
+      "updatedSlot": "tarde",
+      "score": 23.77
     },
     {
       "id": "ev-0mlvole",
@@ -196,7 +212,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T11:29:42.609Z",
       "updatedSlot": "manana",
-      "score": 20.89
+      "score": 20.5
     },
     {
       "id": "ev-0mbzrwl",
@@ -288,7 +304,65 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 20.41
+      "score": 20.02
+    },
+    {
+      "id": "ev-1lc1h1n",
+      "title": "Alliana viajará al Vaticano tras Caacupé para reunirse con el papa León XIV",
+      "summary": "El mandatario partirá rumbo a Roma el 8 de diciembre, luego de participar en la misa central de Caacupé. Será su primer encuentro oficial con el Pontífice y su primera visita a Europa desde que asumió la Presidencia. El mandatario paraguayo Pedro Alliana arribó esta mañana a Montevideo (Uruguay) para reunirse con sus pares del bloque regional.",
+      "keyPoints": [
+        "El mandatario partirá rumbo a Roma el 8 de diciembre, luego de participar en la misa central de Caacupé.",
+        "El mandatario paraguayo Pedro Alliana arribó esta mañana a Montevideo (Uruguay) para reunirse con sus pares del bloque regional."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana participará de la cumbre del Mercosur, irá a Caacupé y viajará a Roma",
+          "url": "https://www.lanacion.com.py/politica/2026/12/04/alliana-participara-de-la-cumbre-del-mercosur-ira-a-caacupe-y-viajara-a-roma",
+          "publishedAt": "2026-12-04T12:21:17.000Z",
+          "image": "https://www.lanacion.com.py/resizer/lVilN3QY0D33r2a2MrMj1B4ubs4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XVKUEUFKZ5BFPBSMHFFTKJKXX4.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alliana anuncia cambios, ida a Caacupé y Vaticano",
+          "url": "https://www.abc.com.py/politica/2026/12/04/alliana-anuncia-cambios-ida-a-caacupe-y-vaticano",
+          "publishedAt": "2026-12-04T04:00:01.000Z",
+          "image": "https://www.abc.com.py/resizer/aWXtivl9iFa7xUa-i193SyNJPpE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XQJUWMOWFFBORB7GZ2U3W6VRSQ.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana irá a la misa de Caacupé y luego al Vaticano",
+          "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-ira-a-la-misa-de-caacupe-y-luego-al-vaticano",
+          "publishedAt": "2026-12-04T00:45:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/xVkJZfam23wpZcc-IOwhHlD2p5I=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ERDIC4V5NVFGDPY7QDPBSL3UCM.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Alliana viajará al Vaticano tras Caacupé para reunirse con el papa León XIV",
+          "url": "https://elnacional.com.py/politica/alliana-viajara-vaticano-tras-caacupe-reunirse-papa-leon-xiv-n116257",
+          "publishedAt": "2026-12-03T16:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6afef1ca1ac3a.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/11/6afef1ca1ac3a.jpeg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/alliana-viajara-vaticano-tras-caacupe-reunirse-papa-leon-xiv-n116257"
+      },
+      "firstSeenAt": "2026-12-04T08:07:28.996Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-04T16:07:14.550Z",
+      "updatedSlot": "tarde",
+      "score": 14.69
     },
     {
       "id": "ev-0h9cg46",
@@ -348,7 +422,57 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T11:29:42.609Z",
       "updatedSlot": "manana",
-      "score": 14.85
+      "score": 14.47
+    },
+    {
+      "id": "ev-0unmkkl",
+      "title": "Paraguay advierte sobre el riesgo de fractura del Mercosur",
+      "summary": "Las diferencias entre los países miembros del Mercosur respecto a la política comercial externa volvieron a instalarse en el centro del debate regional. Paraguay expresó su preocupación ante las iniciativas que buscan habilitar negociaciones individuales con otras potencias económicas, al considerar que podrían comprometer la estabilidad institucional y debilitar el proceso de integración.",
+      "keyPoints": [
+        "Las diferencias entre los países miembros del Mercosur respecto a la política comercial externa volvieron a instalarse en el centro del debate regional.",
+        "Ramírez Lezcano advirtió en Montevideo que las negociaciones separadas pueden debilitar la credibilidad del bloque regional hoy."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay reclama al Mercosur política comercial común ante acuerdos individuales externos",
+          "url": "https://www.lanacion.com.py/politica/2026/12/04/paraguay-reclama-al-mercosur-politica-comercial-comun-ante-acuerdos-individuales-externos",
+          "publishedAt": "2026-12-04T11:30:53.000Z",
+          "image": "https://www.lanacion.com.py/resizer/T6IrH3MTt7Vp8PA7OtyouSrKSVI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MT7PW5MFNNHPZKUMXEJLWME2E4.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay advierte sobre el riesgo de fractura del Mercosur",
+          "url": "https://elnacional.com.py/politica/paraguay-advierte-sobre-riesgo-fractura-mercosur-n116278",
+          "publishedAt": "2026-12-04T08:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/07/6a44d42b43a0b.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Paraguay advierte que acuerdos por separado pueden debilitar al Mercosur",
+          "url": "https://www.adndigital.com.py/paraguay-advierte-que-acuerdos-por-separado-pueden-debilitar-al-mercosur",
+          "publishedAt": "2026-12-03T21:24:31.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-182349.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/07/6a44d42b43a0b.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/paraguay-advierte-sobre-riesgo-fractura-mercosur-n116278"
+      },
+      "firstSeenAt": "2026-12-04T08:07:28.996Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-04T16:07:14.550Z",
+      "updatedSlot": "tarde",
+      "score": 13.62
     },
     {
       "id": "ev-0l5mhxa",
@@ -399,58 +523,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 13.43
-    },
-    {
-      "id": "ev-1lc1h1n",
-      "title": "Alliana anuncia cambios, ida a Caacupé y Vaticano",
-      "summary": "El presidente Pedro Alliana adelantó ayer que su equipo de Gobierno podría experimentar nuevos cambios, aunque aclaró que las decisiones todavía están en evaluación. “Todo estamos evaluando porque tiene su proceso”, mencionó. Dio a entender que no tiene intención de modificar nuevamente la conducción en la binacional, tras señalar que ya realizó ajustes en la institución.",
-      "keyPoints": [
-        "El presidente Pedro Alliana adelantó ayer que su equipo de Gobierno podría experimentar nuevos cambios, aunque aclaró que las decisiones todavía están en evaluación.",
-        "El presidente Pedro Alliana confirmó su participación en la mayor fiesta mariana y luego su viaje al Vaticano.",
-        "El mandatario partirá rumbo a Roma el 8 de diciembre, luego de participar en la misa central de Caacupé."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Alliana anuncia cambios, ida a Caacupé y Vaticano",
-          "url": "https://www.abc.com.py/politica/2026/12/04/alliana-anuncia-cambios-ida-a-caacupe-y-vaticano",
-          "publishedAt": "2026-12-04T04:00:01.000Z",
-          "image": "https://www.abc.com.py/resizer/aWXtivl9iFa7xUa-i193SyNJPpE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XQJUWMOWFFBORB7GZ2U3W6VRSQ.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alliana irá a la misa de Caacupé y luego al Vaticano",
-          "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-ira-a-la-misa-de-caacupe-y-luego-al-vaticano",
-          "publishedAt": "2026-12-04T00:45:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/xVkJZfam23wpZcc-IOwhHlD2p5I=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ERDIC4V5NVFGDPY7QDPBSL3UCM.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Alliana viajará al Vaticano tras Caacupé para reunirse con el papa León XIV",
-          "url": "https://elnacional.com.py/politica/alliana-viajara-vaticano-tras-caacupe-reunirse-papa-leon-xiv-n116257",
-          "publishedAt": "2026-12-03T16:40:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6afef1ca1ac3a.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/XQJUWMOWFFBORB7GZ2U3W6VRSQ.jpg?auth=491733c39a7fbfd6ca4ff691b09eb5beba9bb964570783e9da294a7f4812ab4d&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/politica/2026/12/04/alliana-anuncia-cambios-ida-a-caacupe-y-vaticano"
-      },
-      "firstSeenAt": "2026-12-04T08:07:28.996Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-04T08:07:28.996Z",
-      "updatedSlot": "manana",
-      "score": 13.38
+      "score": 13.05
     },
     {
       "id": "ev-1eyk0bt",
@@ -524,7 +597,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T11:29:42.609Z",
       "updatedSlot": "manana",
-      "score": 12.1
+      "score": 11.72
     },
     {
       "id": "ev-0n46o5y",
@@ -582,7 +655,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T11:29:42.609Z",
       "updatedSlot": "manana",
-      "score": 11.75
+      "score": 11.37
     },
     {
       "id": "ev-0syts41",
@@ -642,7 +715,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 11.36
+      "score": 10.98
     },
     {
       "id": "ev-01q2v8a",
@@ -693,49 +766,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 10.37
-    },
-    {
-      "id": "ev-0unmkkl",
-      "title": "Paraguay advierte que acuerdos por separado pueden debilitar al Mercosur",
-      "summary": "Paraguay pidió al Mercosur mantener una política comercial conjunta y evitar negociaciones individuales con terceros países, al advertir que una eventual fragmentación debilitaría la credibilidad del bloque regional. El canciller Rubén Ramírez Lezcano planteó esta postura durante una reunión ministerial en Montevideo, en medio de los acercamientos de Argentina con Estados Unidos y de Uruguay …",
-      "keyPoints": [
-        "Paraguay pidió al Mercosur mantener una política comercial conjunta y evitar negociaciones individuales con terceros países, al advertir que una eventual fragmentación debilitaría la credibilidad del bloque regional.",
-        "Las diferencias entre los países miembros del Mercosur respecto a la política comercial externa volvieron a instalarse en el centro del debate regional."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay advierte sobre el riesgo de fractura del Mercosur",
-          "url": "https://elnacional.com.py/politica/paraguay-advierte-sobre-riesgo-fractura-mercosur-n116278",
-          "publishedAt": "2026-12-04T08:45:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/07/6a44d42b43a0b.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Paraguay advierte que acuerdos por separado pueden debilitar al Mercosur",
-          "url": "https://www.adndigital.com.py/paraguay-advierte-que-acuerdos-por-separado-pueden-debilitar-al-mercosur",
-          "publishedAt": "2026-12-03T21:24:31.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-182349.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-182349.jpeg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/paraguay-advierte-que-acuerdos-por-separado-pueden-debilitar-al-mercosur"
-      },
-      "firstSeenAt": "2026-12-04T08:07:28.996Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-04T11:29:42.609Z",
-      "updatedSlot": "manana",
-      "score": 9.77
+      "score": 9.98
     },
     {
       "id": "ev-1n4xh7f",
@@ -777,7 +808,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T11:29:42.609Z",
       "updatedSlot": "manana",
-      "score": 9.75
+      "score": 9.36
     },
     {
       "id": "ev-0xc82yd",
@@ -818,7 +849,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 9.63
+      "score": 9.24
     },
     {
       "id": "ev-0r5gpog",
@@ -856,7 +887,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 9.22
+      "score": 8.83
     },
     {
       "id": "ev-06ik61h",
@@ -898,7 +929,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 9.07
+      "score": 8.68
     },
     {
       "id": "ev-1dod2by",
@@ -940,7 +971,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.9
+      "score": 8.52
     },
     {
       "id": "ev-0udlfar",
@@ -982,7 +1013,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.85
+      "score": 8.47
     },
     {
       "id": "ev-0n6wwlm",
@@ -1024,7 +1055,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.81
+      "score": 8.43
     },
     {
       "id": "ev-07gn6jc",
@@ -1066,7 +1097,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.79
+      "score": 8.41
     },
     {
       "id": "ev-0qmjo6c",
@@ -1108,7 +1139,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.76
+      "score": 8.37
     },
     {
       "id": "ev-15qzefp",
@@ -1150,7 +1181,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.75
+      "score": 8.36
     },
     {
       "id": "ev-0c1pbhf",
@@ -1192,7 +1223,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.6
+      "score": 8.22
     },
     {
       "id": "ev-1g73b5p",
@@ -1234,7 +1265,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 8.6
+      "score": 8.21
     },
     {
       "id": "ev-0vwjuqb",
@@ -1285,7 +1316,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 7.29
+      "score": 6.91
     },
     {
       "id": "ev-1hkweqz",
@@ -1327,7 +1358,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.81
+      "score": 6.42
     },
     {
       "id": "ev-1ubxjxj",
@@ -1369,7 +1400,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.7
+      "score": 6.32
     },
     {
       "id": "ev-0wvq4km",
@@ -1411,7 +1442,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.42
+      "score": 6.03
     },
     {
       "id": "ev-17r8vjg",
@@ -1453,7 +1484,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.29
+      "score": 5.91
     },
     {
       "id": "ev-0iatzr5",
@@ -1495,7 +1526,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.29
+      "score": 5.91
     },
     {
       "id": "ev-13a9iau",
@@ -1537,7 +1568,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.29
+      "score": 5.91
     },
     {
       "id": "ev-1ou12ti",
@@ -1579,7 +1610,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.29
+      "score": 5.91
     },
     {
       "id": "ev-1ywfrca",
@@ -1621,7 +1652,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 6.29
+      "score": 5.91
     },
     {
       "id": "ev-19keilt",
@@ -1650,7 +1681,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.72
+      "score": 5.33
     },
     {
       "id": "ev-1961oqi",
@@ -1683,7 +1714,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.71
+      "score": 5.32
     },
     {
       "id": "ev-1okttse",
@@ -1725,7 +1756,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.65
+      "score": 5.27
     },
     {
       "id": "ev-1a6cvb4",
@@ -1754,7 +1785,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.63
+      "score": 5.24
     },
     {
       "id": "ev-134ofax",
@@ -1783,7 +1814,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.63
+      "score": 5.24
     },
     {
       "id": "ev-0lp1hrs",
@@ -1812,7 +1843,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.63
+      "score": 5.24
     },
     {
       "id": "ev-1ndjjlt",
@@ -1854,7 +1885,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.54
+      "score": 5.16
     },
     {
       "id": "ev-19qutqy",
@@ -1887,7 +1918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.42
+      "score": 5.03
     },
     {
       "id": "ev-1yej190",
@@ -1916,7 +1947,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.4
+      "score": 5.02
     },
     {
       "id": "ev-1xznk6e",
@@ -1949,7 +1980,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.4
+      "score": 5.02
     },
     {
       "id": "ev-1j18kg7",
@@ -1978,7 +2009,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.34
+      "score": 4.96
     },
     {
       "id": "ev-0hbf9rf",
@@ -2007,7 +2038,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 5.13
+      "score": 4.75
     },
     {
       "id": "ev-1wvb7vz",
@@ -2040,7 +2071,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.53
     },
     {
       "id": "ev-19jaqw3",
@@ -2073,7 +2104,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 4.77
+      "score": 4.38
     },
     {
       "id": "ev-1lx2lzr",
@@ -2106,7 +2137,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 4.74
+      "score": 4.36
     },
     {
       "id": "ev-16k9806",
@@ -2139,7 +2170,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.24
     },
     {
       "id": "ev-08pohuz",
@@ -2177,7 +2208,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 4.15
+      "score": 3.76
     },
     {
       "id": "ev-0my92u4",
@@ -2219,7 +2250,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-04T08:07:28.996Z",
       "updatedSlot": "manana",
-      "score": 3.85
+      "score": 3.47
     }
   ],
   "runs": [
@@ -2236,6 +2267,13 @@
       "added": 0,
       "updated": 7,
       "candidates": 7
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-04T16:07:14.550Z",
+      "added": 0,
+      "updated": 3,
+      "candidates": 4
     }
   ]
 }
