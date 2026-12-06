@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T19:37:13.645Z",
+  "checkedAt": "2026-12-06T22:44:56.589Z",
   "timezone": "America/Asuncion",
   "sources": [
     {
@@ -15,10 +15,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-06T19:30:15.000Z",
-      "ms": 325,
+      "newestAt": "2026-12-06T22:41:11.000Z",
+      "ms": 418,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "lanacion",
@@ -33,10 +33,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-06T19:13:57.000Z",
-      "ms": 334,
+      "newestAt": "2026-12-06T22:19:31.000Z",
+      "ms": 361,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "ultimahora",
@@ -48,13 +48,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 196,
-      "freshItems": 74,
+      "items": 153,
+      "freshItems": 70,
       "undated": 0,
-      "newestAt": "2026-12-06T19:35:00.000Z",
-      "ms": 94940,
+      "newestAt": "2026-12-06T22:38:59.000Z",
+      "ms": 96541,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "elnacional",
@@ -67,12 +67,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 65,
-      "freshItems": 35,
+      "freshItems": 32,
       "undated": 0,
-      "newestAt": "2026-12-06T19:00:00.000Z",
-      "ms": 746,
+      "newestAt": "2026-12-06T22:17:00.000Z",
+      "ms": 780,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "adn",
@@ -88,9 +88,9 @@
       "freshItems": 10,
       "undated": 0,
       "newestAt": "2026-12-06T15:31:07.000Z",
-      "ms": 17413,
+      "ms": 18766,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "npy",
@@ -106,9 +106,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-04T17:07:31.000Z",
-      "ms": 676,
+      "ms": 1006,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "telefuturo",
@@ -117,16 +117,16 @@
       "kind": "atom",
       "url": "https://www.telefuturo.com.py/index.atom",
       "region": "nacional",
-      "note": "Conecta bien pero no publicó notas en las últimas 24 h.",
-      "status": "quiet",
+      "note": "El feed devuelve notas antiguas; no se usa como información del día.",
+      "status": "stale",
       "httpStatus": 200,
       "items": 71,
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-04T21:20:23.000Z",
-      "ms": 1161,
+      "ms": 943,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "vanguardia",
@@ -142,9 +142,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": null,
-      "ms": 5826,
+      "ms": 5922,
       "error": "HTTP 526",
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "hoy",
@@ -157,12 +157,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 12,
-      "freshItems": 11,
+      "freshItems": 12,
       "undated": 0,
-      "newestAt": "2026-12-06T18:30:55.027Z",
-      "ms": 24359,
+      "newestAt": "2026-12-06T22:42:25.314Z",
+      "ms": 26121,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "ip",
@@ -178,9 +178,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-11-02T17:15:12.000Z",
-      "ms": 2156,
+      "ms": 2188,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     },
     {
       "id": "5dias",
@@ -192,13 +192,13 @@
       "note": "Conecta bien pero no publicó notas en las últimas 24 h.",
       "status": "quiet",
       "httpStatus": 200,
-      "items": 11,
+      "items": 9,
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-05T17:49:00.000Z",
-      "ms": 1431,
+      "ms": 1874,
       "error": null,
-      "checkedAt": "2026-12-06T19:37:13.645Z"
+      "checkedAt": "2026-12-06T22:44:56.589Z"
     }
   ]
 }
