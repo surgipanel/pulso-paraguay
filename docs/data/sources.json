@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T22:40:31.116Z",
+  "checkedAt": "2026-12-06T03:52:07.461Z",
   "timezone": "America/Asuncion",
   "sources": [
     {
@@ -13,12 +13,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 100,
-      "freshItems": 100,
+      "freshItems": 98,
       "undated": 0,
-      "newestAt": "2026-12-05T22:30:08.000Z",
-      "ms": 408,
+      "newestAt": "2026-12-06T03:45:16.000Z",
+      "ms": 714,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "lanacion",
@@ -33,10 +33,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-05T21:23:32.000Z",
-      "ms": 236,
+      "newestAt": "2026-12-06T03:16:39.000Z",
+      "ms": 789,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "ultimahora",
@@ -48,13 +48,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 184,
-      "freshItems": 71,
+      "items": 166,
+      "freshItems": 67,
       "undated": 0,
       "newestAt": "2026-12-06T19:35:00.000Z",
-      "ms": 92204,
+      "ms": 94773,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "elnacional",
@@ -69,10 +69,10 @@
       "items": 65,
       "freshItems": 31,
       "undated": 0,
-      "newestAt": "2026-12-05T22:00:00.000Z",
-      "ms": 457,
+      "newestAt": "2026-12-05T22:30:00.000Z",
+      "ms": 532,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "adn",
@@ -88,9 +88,9 @@
       "freshItems": 3,
       "undated": 0,
       "newestAt": "2026-12-05T11:16:18.000Z",
-      "ms": 3745,
+      "ms": 4314,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "npy",
@@ -106,9 +106,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-04T17:07:31.000Z",
-      "ms": 1046,
+      "ms": 1061,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "telefuturo",
@@ -124,9 +124,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-04T21:20:23.000Z",
-      "ms": 1111,
+      "ms": 1066,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "vanguardia",
@@ -142,9 +142,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-04T19:22:24.000Z",
-      "ms": 10409,
+      "ms": 9248,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "hoy",
@@ -153,16 +153,16 @@
       "kind": "portada",
       "url": "https://www.hoy.com.py/",
       "region": "nacional",
-      "note": "El feed respondió pero no trae notas.",
-      "status": "error",
+      "note": "Su RSS y sus sitemaps quedaron congelados en diciembre de 2023 (cambio de sistema). Se leen los enlaces con fecha de su portada y la cabecera pública de cada nota (descripción, imagen y hora de publicación).",
+      "status": "ok",
       "httpStatus": 200,
-      "items": 0,
-      "freshItems": 0,
+      "items": 12,
+      "freshItems": 12,
       "undated": 0,
-      "newestAt": null,
-      "ms": 1493,
+      "newestAt": "2026-12-05T23:00:00.000Z",
+      "ms": 26223,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "ip",
@@ -178,9 +178,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-11-02T17:15:12.000Z",
-      "ms": 2423,
+      "ms": 2492,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     },
     {
       "id": "5dias",
@@ -196,9 +196,9 @@
       "freshItems": 9,
       "undated": 0,
       "newestAt": "2026-12-05T17:49:00.000Z",
-      "ms": 20661,
+      "ms": 22091,
       "error": null,
-      "checkedAt": "2026-12-05T22:40:31.116Z"
+      "checkedAt": "2026-12-06T03:52:07.461Z"
     }
   ]
 }
