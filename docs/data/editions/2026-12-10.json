@@ -1,20 +1,20 @@
 {
   "date": "2026-12-10",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-10T11:13:27.249Z",
+  "generatedAt": "2026-12-10T16:07:24.289Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
-      "id": "ev-1e3d4ui",
-      "title": "Clima en Paraguay: Jueves con lluvias y tormentas, Asunción y 7 departamentos en alerta",
-      "summary": "En su pronóstico de este jueves, la Dirección de Meteorología e Hidrología anuncia una jornada cálida y húmeda con cielos mayormente nublados, vientos variables, lluvias y ocasionales tormentas eléctricas en la mayor parte del país, incluyendo a Asunción , que continúa parcialmente sin energía eléctrica o agua, y con calles bloqueadas por árboles derribados por el temporal del pasado martes.",
+      "id": "ev-04wvyk9",
+      "title": "ANDE restableció el 55% del servicio eléctrico y apunta a normalizarlo entre hoy y mañana",
+      "summary": "La institución priorizó la reposición del suministro en hospitales, aguaterías y centros de seguridad, considerados servicios esenciales. Los trabajos continúan en los sectores afectados por el temporal del 8 de diciembre. Unos 290.000 clientes continúan sin energía eléctrica en todo el país tras el temporal del 8 de diciembre, según informó el presidente de la ANDE, Félix Sosa.",
       "keyPoints": [
-        "En su pronóstico de este jueves, la Dirección de Meteorología e Hidrología anuncia una jornada cálida y húmeda con cielos mayormente nublados, vientos variables, lluvias y ocasionales tormentas eléctricas en la mayor parte del país, incluyendo…",
-        "Meteorología prevé para este jueves lluvias dispersas y ocasionales tormentas eléctricas en todo el país, con riesgo de fenómenos severos puntuales durante la mañana y un ambiente cálido y húmedo.",
-        "Celdas de tormenta continúan generando condiciones de tiempo severo puntual en el departamento de Alto Paraguay durante la tarde de este miércoles, con probabilidad de lluvias intensas, actividad eléctrica, ráfagas de viento y caída ocasional de…",
-        "El ambiente cálido a caluroso y húmedo continuaría predominando en gran parte del territorio nacional."
+        "La institución priorizó la reposición del suministro en hospitales, aguaterías y centros de seguridad, considerados servicios esenciales.",
+        "Unos 290.000 clientes continúan sin energía eléctrica en todo el país tras el temporal del 8 de diciembre, según informó el presidente de la ANDE, Félix Sosa.",
+        "ASUNCIÓN- La Administración Nacional de Electricidad (ANDE) informó que reestableció el suministro eléctrico en el 55 % de Asunción y el Área Metropolitana, tras los daños ocasionados por el fuerte temporal del martes.",
+        "ASUNCIÓN- Unos 270.000 clientes de Asunción y el Área Metropolitana continúan sin energía eléctrica tras el temporal del martes 8 de diciembre."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,372 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Sin luz ni agua: la ANDE habla de 60% de reposición, pero llueven las quejas ciudadanas",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/sin-luz-ni-agua-la-ande-habla-de-60-de-reposicion-pero-llueven-las-quejas-ciudadanas",
+          "publishedAt": "2026-12-10T14:52:08.000Z",
+          "image": "https://www.abc.com.py/resizer/d7C6M2NlUMya7LaCi1QPK5bdT28=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MSITRSKNOFG2XL2QGYNYTXH7YA.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "270.000 clientes siguen sin luz y ANDE busca restablecer el servicio",
+          "url": "https://www.adndigital.com.py/270-000-clientes-siguen-sin-luz-y-ande-busca-restablecer-el-servicio",
+          "publishedAt": "2026-12-10T13:21:47.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-101330-1024x683.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ANDE restableció el 55% del servicio eléctrico y apunta a normalizarlo entre hoy y mañana",
+          "url": "https://elnacional.com.py/nacionales/ande-restablecio-55-servicio-electrico-apunta-normalizarlo-hoy-manana-n116528",
+          "publishedAt": "2026-12-10T11:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1949727458a.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ande apunta a reponer hoy el 90 % del servicio en Asunción y el 100 % en el interior del país",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/ande-apunta-a-reponer-hoy-el-90-del-servicio-en-asuncion-y-el-100-en-el-interior-del-pais",
+          "publishedAt": "2026-12-10T11:29:54.000Z",
+          "image": "https://www.lanacion.com.py/resizer/nu1hzDikcerKBgCwvXwT1SBN_pQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/TKE2D4GC35A2NO7M5FNNADYKDA.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "En Asunción y alrededores, unas 810.000 personas siguen sin electricidad",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/10/en-asuncion-y-alrededores-unas-810000-personas-siguen-sin-electricidad",
+          "publishedAt": "2026-12-10T11:25:27.456Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/FUDX7E33UJFAPFNL7FVW6OORLQ.jpeg?auth=2bcba4fcb0e28965e3ace387c28dd1e2921e5910f6c5850979e554993f8c5e81&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Unos 290.000 clientes siguen sin energía eléctrica tras el temporal, informó el titular de la ANDE",
+          "url": "https://www.npy.com.py/noticias/nacionales/unos-290-000-clientes-siguen-sin-energia-electrica-tras-el-temporal-informo-el-titular-de-la-ande",
+          "publishedAt": "2026-12-10T11:21:59.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "ANDE restableció el 55 % del servicio eléctrico en Asunción y Central",
+          "url": "https://www.adndigital.com.py/ande-restablecio-el-55-del-servicio-electrico-en-asuncion-y-central",
+          "publishedAt": "2026-12-10T10:48:42.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-073039-1-300x226.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "ANDE dice que restituyó suministro eléctrico en 55 % de Asunción y Área Metropolitana",
+          "url": "https://www.abc.com.py/economia/2026/12/10/ande-dice-que-restituyo-suministro-electrico-en-55-de-asuncion-y-area-metropolitana",
+          "publishedAt": "2026-12-10T09:39:52.000Z",
+          "image": "https://www.abc.com.py/resizer/9Rn9L2uVJt0RZdpaGSFyaTCqOKY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SWEB4LIQLBDJ7DAEJ4IRY4KBMA.jfif"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Unos 290.000 clientes siguen sin energía eléctrica en todo el país",
+          "url": "https://5dias.com.py/article/unos-290000-clientes-siguen-sin-energa-elctrica-en-todo-el-pas",
+          "publishedAt": "2026-12-10T08:12:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/HZImNIVWAAAbXeZ_20261210_081301.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "ANDE restableció el 40 % del servicio eléctrico en Asunción y área metropolitana",
+          "url": "https://www.abc.com.py/nacionales/2026/12/09/ande-restablecio-el-40-del-servicio-electrico-en-asuncion-y-area-metropolitana",
+          "publishedAt": "2026-12-10T00:01:43.000Z",
+          "image": "https://www.abc.com.py/resizer/qRqwyHZQIbMQM9dUlyXLWmWCpzQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/H7JBAJQ4ERAVTAHXBMZ3IBPGXI.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "ANDE restablece el 40% del servicio de energía en Asunción y el área metropolitana",
+          "url": "https://www.ultimahora.com/ande-restablece-el-40-del-servicio-de-energia-en-asuncion-y-el-area-metropolitana",
+          "publishedAt": "2026-12-09T23:57:24.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ande despliega 750 trabajadores para reponer el servicio eléctrico en todo el país",
+          "url": "https://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais",
+          "publishedAt": "2026-12-09T22:11:30.000Z",
+          "image": "https://www.lanacion.com.py/resizer/P4Vi0yU6eXlGU50ZXeQA07CHuIM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UHINVCONGRA5BDPK65MJ7PELPI.jpeg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "ANDE advierte que la normalización del servicio eléctrico llevará días",
+          "url": "https://www.telefuturo.com.py/ande-advierte-que-la-normalizacion-del-servicio-electrico-llevara-dias",
+          "publishedAt": "2026-12-09T18:23:03.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Presidente de la ANDE: \"Nos llevará dos días reponer la energía eléctrica\"",
+          "url": "https://elnacional.com.py/nacionales/presidente-ande-nos-llevara-dos-dias-reponer-energia-electrica-n116514",
+          "publishedAt": "2026-12-09T15:58:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b197a2f356af.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alto Paraná y Canindeyú: 30 mil usuarios de la Ande quedaron sin energía a causa de la tormenta",
+          "url": "https://www.lanacion.com.py/pais/2026/12/09/alto-parana-y-canindeyu-30-mil-usuarios-de-la-ande-quedaron-sin-energia-a-causa-de-la-tormenta",
+          "publishedAt": "2026-12-09T13:54:29.000Z",
+          "image": "https://www.lanacion.com.py/resizer/RjqueI035FSX4ixzDKzw0r1Npko=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NYPRPOVN7FA6XO6PG7F5YUY3HI.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ANDE activa Código Rojo: temporal dejó sin luz al 80% de usuarios de Asunción y Central",
+          "url": "https://elnacional.com.py/nacionales/ande-activa-codigo-rojo-temporal-dejo-luz-80-usuarios-asuncion-central-n116512",
+          "publishedAt": "2026-12-09T13:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1954597c120.jpg"
+        },
+        {
+          "sourceId": "vanguardia",
+          "sourceName": "Vanguardia",
+          "title": "Temporal dejó sin energía eléctrica a unos 30.000 clientes de la ANDE en Alto Paraná",
+          "url": "https://diariovanguardia.com.py/temporal-dejo-sin-energia-electrica-a-unos-30-000-clientes-de-la-ande-en-alto-parana",
+          "publishedAt": "2026-12-09T12:19:33.000Z",
+          "image": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/temporal-819x1024.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ande activó Código Rojo: fuertes vientos sacaron de servicio 80 % de las líneas de distribución",
+          "url": "https://www.lanacion.com.py/pais/2026/12/09/ande-activo-codigo-rojo-fuertes-vientos-sacaron-de-servicio-el-80-de-las-lineas-de-distribucion",
+          "publishedAt": "2026-12-09T12:13:33.000Z",
+          "image": "https://www.lanacion.com.py/resizer/qL9XOVZkYvpT9rB7y19kD8196-Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JJFLNWNV7NA7DB4MBWG5GWZ6JM.jfif"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "ANDE activa Código Rojo y despliega toda su fuerza operativa tras el temporal",
+          "url": "https://www.npy.com.py/noticias/nacionales/ande-activa-codigo-rojo-y-despliega-toda-su-fuerza-operativa-tras-el-temporal",
+          "publishedAt": "2026-12-09T11:30:32.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b1949727458a.jpeg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/ande-restablecio-55-servicio-electrico-apunta-normalizarlo-hoy-manana-n116528"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 35.9
+    },
+    {
+      "id": "ev-13h7bph",
+      "title": "Temporal en Paraguay: contadores piden a la DNIT más plazo y exoneración de multas",
+      "summary": "El Colegio de Contadores del Paraguay (CCPy) solicitó a la Dirección Nacional de Ingresos Tributarios (DNIT) una prórroga de los vencimientos tributarios previstos a partir del lunes 14 de diciembre, además de la exoneración de multas, recargos e intereses durante el periodo de emergencia.",
+      "keyPoints": [
+        "El Colegio de Contadores del Paraguay (CCPy) solicitó a la Dirección Nacional de Ingresos Tributarios (DNIT) una prórroga de los vencimientos tributarios previstos a partir del lunes 14 de diciembre, además de la exoneración de multas…",
+        "La Dirección Nacional de Ingresos Tributarios (DNIT) comunicó el traslado de los vencimientos impositivos previstos para los días 7, 8, 9 y 10 de diciembre de 2026, debido a los inconvenientes en los servicios de internet…"
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Temporal en Paraguay: contadores piden a la DNIT más plazo y exoneración de multas",
+          "url": "https://www.abc.com.py/economia/2026/12/10/temporal-en-paraguay-contadores-piden-a-la-dnit-mas-plazo-y-exoneracion-de-multas",
+          "publishedAt": "2026-12-10T15:52:42.000Z",
+          "image": "https://www.abc.com.py/resizer/l6yg307v5cxVv9dEaJiB6N5S_VI=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/LQ3IVLGPNVEDRGJBHNO2A2JV6E.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Lo que tenés que saber: Emergencia por temporal, 12 muertos y 20.000 familias podrían ser desplazadas",
+          "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-emergencia-por-temporal-12-muertos-y-20-000-familias-podrian-ser-desplazadas",
+          "publishedAt": "2026-12-10T09:16:11.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Sole Núñez cree que 20.000 familias serán desplazadas por crecida en Asunción",
+          "url": "https://elnacional.com.py/nacionales/sole-nunez-cree-20000-familias-seran-desplazadas-crecida-asuncion-n116521",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b19e16cd75c4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ejecutivo declara emergencia en Asunción y cinco departamentos",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/ejecutivo-declara-emergencia-en-asuncion-y-cinco-departamentos",
+          "publishedAt": "2026-12-10T03:10:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/VgT4mBEWmznB0TatQgPO51Rqv1A=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VVTKAFWX2BHFVE7CCKIZXCRQJ4.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Temporal en Paraguay: DNIT anuncia el traslado de vencimientos de impuestos",
+          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-temporal-en-paraguay-dnit-anuncia-el-traslado-de-vencimientos-de-impuestos",
+          "publishedAt": "2026-12-10T00:41:33.000Z",
+          "image": "https://www.abc.com.py/resizer/1EYGxye3liL4LBMV4HfKWUDjGL8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7PKEKS72GBAHFEC2BJXGZYFU7U.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Ponen a disposición 36.000 kilos de víveres para asistir a afectados por el temporal",
+          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-ponen-a-disposicion-36000-kilos-de-viveres-para-asistir-a-afectados-por-el-temporal",
+          "publishedAt": "2026-12-10T00:38:43.000Z",
+          "image": "https://www.abc.com.py/resizer/f19cBxLXTkixP-5JhyY4WlMktjk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/4V4FL3DGJFD2RCYZKIFYK22QME.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Temporal: Alliana declara emergencia por 30 días en Asunción y seis departamentos",
+          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-temporal-alliana-declara-emergencia-por-30-dias-en-asuncion-y-seis-departamentos",
+          "publishedAt": "2026-12-10T00:31:18.000Z",
+          "image": "https://www.abc.com.py/resizer/wIXnqKhe-G0G-UxmamAo8rwS3lI=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/V6674JU3B5AFHLFP26TODSOBOY.jpg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "Once fallecidos tras el terrible temporal",
+          "url": "https://www.telefuturo.com.py/once-fallecidos-tras-el-terrible-temporal",
+          "publishedAt": "2026-12-09T20:15:38.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "DNIT posterga vencimientos impositivos hasta el 11 de diciembre",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/09/dnit-posterga-vencimientos-impositivos-hasta-el-11-de-diciembre",
+          "publishedAt": "2026-12-09T19:06:52.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7nGPLtbE9TtNBJA_5AJukr5BVBo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZYFWNMOVT5CIZEYYBPWK62LIFE.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Entre los destrozos y nuevas amenazas: Paraguay enfrenta una emergencia climática",
+          "url": "https://5dias.com.py/article/entre-los-destrozos-y-nuevas-amenazas-paraguay-enfrenta-una-emergencia-climtica",
+          "publishedAt": "2026-12-09T17:29:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/HZGeBw_XgAA90V6_20261209_173035.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Alliana declara emergencia por 30 días en cinco departamentos y Asunción",
+          "url": "https://elnacional.com.py/politica/alliana-declara-emergencia-30-dias-cinco-departamentos-asuncion-n116519",
+          "publishedAt": "2026-12-09T16:47:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b198403885ec.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana declara situación de emergencia en Asunción y cinco departamentos tras devastador temporal",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/alliana-declara-situacion-de-emergencia-en-asuncion-y-cinco-departamentos-tras-devastador-temporal",
+          "publishedAt": "2026-12-09T16:33:29.000Z",
+          "image": "https://www.lanacion.com.py/resizer/WrOAkHpgsnqTcJT9LOqjqJUd8I4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/SPCJSYZPLZC5FEWZF6HYGZO2XE.jpg"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Gobierno prepara decreto de Emergencia Nacional tras temporal que dejó varios fallecidos",
+          "url": "https://www.npy.com.py/noticias/nacionales/gobierno-prepara-decreto-de-emergencia-nacional-tras-temporal-que-dejo-varios-fallecidos",
+          "publishedAt": "2026-12-09T12:45:44.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/LQ3IVLGPNVEDRGJBHNO2A2JV6E.jpeg?auth=2119f5f198a4dd034995135b6b52b04599892a1eec7cb551fea804086f3f8028&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/economia/2026/12/10/temporal-en-paraguay-contadores-piden-a-la-dnit-mas-plazo-y-exoneracion-de-multas"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 26.98
+    },
+    {
+      "id": "ev-1e3d4ui",
+      "title": "Jueves inestable: prevén lluvias y tormentas eléctricas",
+      "summary": "Meteorología prevé para este jueves lluvias dispersas y ocasionales tormentas eléctricas en todo el país, con riesgo de fenómenos severos puntuales durante la mañana y un ambiente cálido y húmedo. El ambiente cálido a caluroso y húmedo continuaría predominando en gran parte del territorio nacional.",
+      "keyPoints": [
+        "Meteorología prevé para este jueves lluvias dispersas y ocasionales tormentas eléctricas en todo el país, con riesgo de fenómenos severos puntuales durante la mañana y un ambiente cálido y húmedo.",
+        "El ambiente cálido a caluroso y húmedo continuaría predominando en gran parte del territorio nacional.",
+        "La probabilidad de tiempo inestable se mantiene hoy y en los próximos días, de acuerdo con las previsiones de la Dirección de Meteorología e Hidrología (DMH).",
+        "Las Seccionales Coloradas N.º 14, 44 y 23 brindan refugio y asistencia a familias que debieron abandonar sus hogares por las inundaciones."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 10 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/10/ln-pm-edicion-del-10-de-diciembre",
+          "publishedAt": "2026-12-10T15:42:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XvrKYzh3jS1ihVgvcXkKQBQ3pK4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I6YVBVYNLFC23LJX4R2R73F6E4.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "¡Atención! Estos son los 6 departamentos que ahora se encuentran bajo alerta por tormentas",
+          "url": "https://www.abc.com.py/clima/2026/12/10/atencion-estos-son-los-6-departamentos-que-ahora-se-encuentran-bajo-alerta-por-tormentas",
+          "publishedAt": "2026-12-10T15:06:09.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "La Policía rescata a una mujer tomada de rehén por su hijo en un edificio de Ciudad del Este",
+          "url": "https://www.ultimahora.com/la-policia-rescata-a-una-mujer-tomada-de-rehen-por-su-hijo-en-un-edificio-de-ciudad-del-este",
+          "publishedAt": "2026-12-10T15:04:40.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Seccionales coloradas habilitan refugios para familias afectadas por la crecida y el temporal",
+          "url": "https://elnacional.com.py/politica/seccionales-coloradas-habilitan-refugios-familias-afectadas-crecida-temporal-n116554",
+          "publishedAt": "2026-12-10T15:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1aabd68f206.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Seccionales coloradas abren sus puertas a damnificados por inundaciones y temporal",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/seccionales-coloradas-abren-sus-puertas-a-damnificados-por-inundaciones-y-temporal",
+          "publishedAt": "2026-12-10T13:54:20.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gq90z6U3xLLkpixBqXiO-6nrLBQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISRC3ZDE7NHXTE3AGYETLJ4ZJA.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Concepción bajo agua: más familias damnificadas con el desborde del Arroyo Guazú",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/concepcion-bajo-agua-mas-familias-damnificadas-con-el-desborde-del-arroyo-guazu",
+          "publishedAt": "2026-12-10T13:53:33.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XEsXMmsMZhBrhXx_UGM2CEWuaZ4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/57H3MATLVZEVVL5S4L3P4S2POY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Terror en el piso 12: rescataron a una libanesa tras ser retenida y amenazada de muerte por su hijo",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/terror-en-el-piso-12-rescataron-a-una-libanesa-tras-ser-retenida-y-amenazada-de-muerte-por-su-hijo",
+          "publishedAt": "2026-12-10T12:38:32.000Z",
+          "image": "https://www.lanacion.com.py/resizer/YvCBPN9zX5XnUEN2KWOSG9qSDMI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISQ5AEHTBJA35LQPCOTCYCGZWM.jpg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -136,265 +502,25 @@
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/TVXZQVHD7RD7BJIV7IVG4W5VGY.jpg?auth=866640e3dd34d99892ce9e143602ad26cb8cb540624fc7e9f1062a49a91109c4&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/clima/2026/12/10/clima-en-paraguay-jueves-con-lluvias-y-tormentas-asuncion-y-7-departamentos-en-alerta"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 26.94
-    },
-    {
-      "id": "ev-04wvyk9",
-      "title": "Ande despliega 750 trabajadores para reponer el servicio eléctrico en todo el país",
-      "summary": "Tras el severo temporal que azotó Asunción y ciudades de cinco departamentos, en la noche del martes y madrugada del miércoles, la Administración Nacional de Electricidad (Ande) informó sobre el operativo de recuperación del suministro eléctrico que dejó importantes daños en sus redes.",
-      "keyPoints": [
-        "Tras el severo temporal que azotó Asunción y ciudades de cinco departamentos, en la noche del martes y madrugada del miércoles, la Administración Nacional de Electricidad (Ande) informó sobre el operativo de recuperación del suministro eléctrico…",
-        "La ANDE, bajo la presidencia de Félix Sosa, activó el Código Rojo y desplegó toda su fuerza operativa para reparar los daños ocasionados por el temporal, que dejó sin energía eléctrica al 80% de los usuarios…",
-        "La Administración Nacional de Electricidad (ANDE) se declaró en estado de emergencia y activó su código rojo tras el fuerte temporal que afectó a Asunción y varias ciudades del departamento Central.",
-        "La estatal movilizó toda su fuerza operativa para recuperar el suministro eléctrico tras los destrozos ocasionados por la tormenta."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "ANDE dice que restituyó suministro eléctrico en 55 % de Asunción y Área Metropolitana",
-          "url": "https://www.abc.com.py/economia/2026/12/10/ande-dice-que-restituyo-suministro-electrico-en-55-de-asuncion-y-area-metropolitana",
-          "publishedAt": "2026-12-10T09:39:52.000Z",
-          "image": "https://www.abc.com.py/resizer/9Rn9L2uVJt0RZdpaGSFyaTCqOKY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SWEB4LIQLBDJ7DAEJ4IRY4KBMA.jfif"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "ANDE restableció el 40 % del servicio eléctrico en Asunción y área metropolitana",
-          "url": "https://www.abc.com.py/nacionales/2026/12/09/ande-restablecio-el-40-del-servicio-electrico-en-asuncion-y-area-metropolitana",
-          "publishedAt": "2026-12-10T00:01:43.000Z",
-          "image": "https://www.abc.com.py/resizer/qRqwyHZQIbMQM9dUlyXLWmWCpzQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/H7JBAJQ4ERAVTAHXBMZ3IBPGXI.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "ANDE restablece el 40% del servicio de energía en Asunción y el área metropolitana",
-          "url": "https://www.ultimahora.com/ande-restablece-el-40-del-servicio-de-energia-en-asuncion-y-el-area-metropolitana",
-          "publishedAt": "2026-12-09T23:57:24.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ande despliega 750 trabajadores para reponer el servicio eléctrico en todo el país",
-          "url": "https://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais",
-          "publishedAt": "2026-12-09T22:11:30.000Z",
-          "image": "https://www.lanacion.com.py/resizer/P4Vi0yU6eXlGU50ZXeQA07CHuIM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UHINVCONGRA5BDPK65MJ7PELPI.jpeg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "ANDE advierte que la normalización del servicio eléctrico llevará días",
-          "url": "https://www.telefuturo.com.py/ande-advierte-que-la-normalizacion-del-servicio-electrico-llevara-dias",
-          "publishedAt": "2026-12-09T18:23:03.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Presidente de la ANDE: \"Nos llevará dos días reponer la energía eléctrica\"",
-          "url": "https://elnacional.com.py/nacionales/presidente-ande-nos-llevara-dos-dias-reponer-energia-electrica-n116514",
-          "publishedAt": "2026-12-09T15:58:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b197a2f356af.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alto Paraná y Canindeyú: 30 mil usuarios de la Ande quedaron sin energía a causa de la tormenta",
-          "url": "https://www.lanacion.com.py/pais/2026/12/09/alto-parana-y-canindeyu-30-mil-usuarios-de-la-ande-quedaron-sin-energia-a-causa-de-la-tormenta",
-          "publishedAt": "2026-12-09T13:54:29.000Z",
-          "image": "https://www.lanacion.com.py/resizer/RjqueI035FSX4ixzDKzw0r1Npko=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NYPRPOVN7FA6XO6PG7F5YUY3HI.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "ANDE activa Código Rojo: temporal dejó sin luz al 80% de usuarios de Asunción y Central",
-          "url": "https://elnacional.com.py/nacionales/ande-activa-codigo-rojo-temporal-dejo-luz-80-usuarios-asuncion-central-n116512",
-          "publishedAt": "2026-12-09T13:40:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b1954597c120.jpg"
-        },
-        {
-          "sourceId": "vanguardia",
-          "sourceName": "Vanguardia",
-          "title": "Temporal dejó sin energía eléctrica a unos 30.000 clientes de la ANDE en Alto Paraná",
-          "url": "https://diariovanguardia.com.py/temporal-dejo-sin-energia-electrica-a-unos-30-000-clientes-de-la-ande-en-alto-parana",
-          "publishedAt": "2026-12-09T12:19:33.000Z",
-          "image": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/temporal-819x1024.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ande activó Código Rojo: fuertes vientos sacaron de servicio 80 % de las líneas de distribución",
-          "url": "https://www.lanacion.com.py/pais/2026/12/09/ande-activo-codigo-rojo-fuertes-vientos-sacaron-de-servicio-el-80-de-las-lineas-de-distribucion",
-          "publishedAt": "2026-12-09T12:13:33.000Z",
-          "image": "https://www.lanacion.com.py/resizer/qL9XOVZkYvpT9rB7y19kD8196-Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JJFLNWNV7NA7DB4MBWG5GWZ6JM.jfif"
-        },
-        {
-          "sourceId": "npy",
-          "sourceName": "NPY",
-          "title": "ANDE activa Código Rojo y despliega toda su fuerza operativa tras el temporal",
-          "url": "https://www.npy.com.py/noticias/nacionales/ande-activa-codigo-rojo-y-despliega-toda-su-fuerza-operativa-tras-el-temporal",
-          "publishedAt": "2026-12-09T11:30:32.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/UHINVCONGRA5BDPK65MJ7PELPI.jpeg?auth=7a72efb1fef66d6eeb0f57be689b2f54088e77ca89da3b3b50b9065976341e6f&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/I6YVBVYNLFC23LJX4R2R73F6E4.jpg?auth=ddc1b0a9e5a855348db72ba843fc28011759dfafb84de7fdf90251a7604facc7&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais"
+        "articleUrl": "https://www.lanacion.com.py/tapa-lnpm/2026/12/10/ln-pm-edicion-del-10-de-diciembre"
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 26.87
-    },
-    {
-      "id": "ev-13h7bph",
-      "title": "Alliana declara emergencia por 30 días en cinco departamentos y Asunción",
-      "summary": "La declaración busca establecer un marco de respuesta ante las consecuencias del fenómeno climático, que afectó tanto a zonas urbanas como a comunidades del interior. El presidente de la República, Pedro Alliana, anunció este miércoles la declaración de situación de emergencia por un periodo de 30 días en Asunción y cinco departamentos del país, a raíz del devastador temporal registrado en la noche del martes 8 de diciembre, que dejó víctimas fatales y cuantiosos daños materiales.",
-      "keyPoints": [
-        "La declaración busca establecer un marco de respuesta ante las consecuencias del fenómeno climático, que afectó tanto a zonas urbanas como a comunidades del interior.",
-        "El presidente de la República, Pedro Alliana, anunció este miércoles la declaración de situación de emergencia por un periodo de 30 días en Asunción y cinco departamentos del país, a raíz del devastador temporal registrado en…",
-        "El presidente Pedro Alliana declaró emergencia por 30 días en Asunción y cinco departamentos tras el temporal que dejó fallecidos y graves daños.",
-        "El presidente Pedro Alliana firmó un decreto por el cual declara en situación de emergencia por el periodo de un mes los distritos más afectados por el temporal, que dejó al menos 12 fallecidos y la…"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Lo que tenés que saber: Emergencia por temporal, 12 muertos y 20.000 familias podrían ser desplazadas",
-          "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-emergencia-por-temporal-12-muertos-y-20-000-familias-podrian-ser-desplazadas",
-          "publishedAt": "2026-12-10T09:16:11.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Sole Núñez cree que 20.000 familias serán desplazadas por crecida en Asunción",
-          "url": "https://elnacional.com.py/nacionales/sole-nunez-cree-20000-familias-seran-desplazadas-crecida-asuncion-n116521",
-          "publishedAt": "2026-12-10T09:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b19e16cd75c4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ejecutivo declara emergencia en Asunción y cinco departamentos",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/ejecutivo-declara-emergencia-en-asuncion-y-cinco-departamentos",
-          "publishedAt": "2026-12-10T03:10:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/VgT4mBEWmznB0TatQgPO51Rqv1A=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VVTKAFWX2BHFVE7CCKIZXCRQJ4.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Temporal en Paraguay: DNIT anuncia el traslado de vencimientos de impuestos",
-          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-temporal-en-paraguay-dnit-anuncia-el-traslado-de-vencimientos-de-impuestos",
-          "publishedAt": "2026-12-10T00:41:33.000Z",
-          "image": "https://www.abc.com.py/resizer/1EYGxye3liL4LBMV4HfKWUDjGL8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7PKEKS72GBAHFEC2BJXGZYFU7U.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Ponen a disposición 36.000 kilos de víveres para asistir a afectados por el temporal",
-          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-ponen-a-disposicion-36000-kilos-de-viveres-para-asistir-a-afectados-por-el-temporal",
-          "publishedAt": "2026-12-10T00:38:43.000Z",
-          "image": "https://www.abc.com.py/resizer/f19cBxLXTkixP-5JhyY4WlMktjk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/4V4FL3DGJFD2RCYZKIFYK22QME.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Temporal: Alliana declara emergencia por 30 días en Asunción y seis departamentos",
-          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/09/audio-temporal-alliana-declara-emergencia-por-30-dias-en-asuncion-y-seis-departamentos",
-          "publishedAt": "2026-12-10T00:31:18.000Z",
-          "image": "https://www.abc.com.py/resizer/wIXnqKhe-G0G-UxmamAo8rwS3lI=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/V6674JU3B5AFHLFP26TODSOBOY.jpg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "Once fallecidos tras el terrible temporal",
-          "url": "https://www.telefuturo.com.py/once-fallecidos-tras-el-terrible-temporal",
-          "publishedAt": "2026-12-09T20:15:38.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "DNIT posterga vencimientos impositivos hasta el 11 de diciembre",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/09/dnit-posterga-vencimientos-impositivos-hasta-el-11-de-diciembre",
-          "publishedAt": "2026-12-09T19:06:52.000Z",
-          "image": "https://www.lanacion.com.py/resizer/7nGPLtbE9TtNBJA_5AJukr5BVBo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZYFWNMOVT5CIZEYYBPWK62LIFE.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Entre los destrozos y nuevas amenazas: Paraguay enfrenta una emergencia climática",
-          "url": "https://5dias.com.py/article/entre-los-destrozos-y-nuevas-amenazas-paraguay-enfrenta-una-emergencia-climtica",
-          "publishedAt": "2026-12-09T17:29:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/HZGeBw_XgAA90V6_20261209_173035.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Alliana declara emergencia por 30 días en cinco departamentos y Asunción",
-          "url": "https://elnacional.com.py/politica/alliana-declara-emergencia-30-dias-cinco-departamentos-asuncion-n116519",
-          "publishedAt": "2026-12-09T16:47:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b198403885ec.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alliana declara situación de emergencia en Asunción y cinco departamentos tras devastador temporal",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/alliana-declara-situacion-de-emergencia-en-asuncion-y-cinco-departamentos-tras-devastador-temporal",
-          "publishedAt": "2026-12-09T16:33:29.000Z",
-          "image": "https://www.lanacion.com.py/resizer/WrOAkHpgsnqTcJT9LOqjqJUd8I4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/SPCJSYZPLZC5FEWZF6HYGZO2XE.jpg"
-        },
-        {
-          "sourceId": "npy",
-          "sourceName": "NPY",
-          "title": "Gobierno prepara decreto de Emergencia Nacional tras temporal que dejó varios fallecidos",
-          "url": "https://www.npy.com.py/noticias/nacionales/gobierno-prepara-decreto-de-emergencia-nacional-tras-temporal-que-dejo-varios-fallecidos",
-          "publishedAt": "2026-12-09T12:45:44.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b198403885ec.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/alliana-declara-emergencia-30-dias-cinco-departamentos-asuncion-n116519"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 26.84
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 26.96
     },
     {
       "id": "ev-0jr168x",
-      "title": "El 80 % de Asunción sin energía y Essap recupera línea en Viñas Cue",
-      "summary": "El temporal dejó sin energía eléctrica al 80 % de los usuarios de la capital y el Área Metropolitana, según la Ande. En paralelo, la Essap restableció el suministro en Viñas Cue. La interrupción del suministro eléctrico afecta aproximadamente al 60% de los usuarios de la aguatera estatal, unas 180.000 cuentas catastrales.",
+      "title": "¿Dónde no se ha normalizado el servicio de agua potable? La Essap informa",
+      "summary": "Casi 40 horas después del destructivo temporal que golpeó a Paraguay en la noche del pasado martes, gran parte de Asunción y su Área Metropolitana continúan sin suministro normalizado de agua potable , que fue interrumpido a consecuencia de los cortes de energía eléctrica producto de los fuertes vientos.",
       "keyPoints": [
-        "El temporal dejó sin energía eléctrica al 80 % de los usuarios de la capital y el Área Metropolitana, según la Ande.",
-        "La interrupción del suministro eléctrico afecta aproximadamente al 60% de los usuarios de la aguatera estatal, unas 180.000 cuentas catastrales.",
-        "El último reporte de la Essap indica que la planta de Viñas Cue ya funciona, pero que al menos tres centros de distribución siguen sin energía, lo cual afecta varios barrios de Asunción, Lambaré, Fernando, San…",
-        "La Essap advirtió que usuarios de la capital y el área metropolitana podrían sufrir interrupciones o baja presión debido al corte de energía eléctrica en la planta de tratamiento."
+        "Casi 40 horas después del destructivo temporal que golpeó a Paraguay en la noche del pasado martes, gran parte de Asunción y su Área Metropolitana continúan sin suministro normalizado de agua potable , que fue interrumpido…",
+        "La Empresa de Servicios Sanitarios del Paraguay (Essap) informó que cinco centros de distribución ya se encuentran operativos, lo que permite avanzar en la recuperación gradual del suministro de agua potable en Asunción y Central.",
+        "Aunque la planta de tratamiento de Viñas Cué ya opera con normalidad, varios centros de distribución continúan sin energía y mantienen afectados a barrios de Asunción y ciudades de Central.",
+        "ASUNCIÓN- La falta de energía eléctrica en tres centros de distribución de la Empresa de Servicios Sanitarios del Paraguay (Essap) sigue retrasando la normalización del suministro de agua potable en numerosos barrios de Asunción y ciudades…"
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -402,6 +528,38 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Essap: estos son los barrios donde se restablece el servicio de agua y los que deberán esperar",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/essap-estos-son-los-barrios-donde-se-restablece-el-servicio-de-agua-y-los-que-deberan-esperar",
+          "publishedAt": "2026-12-10T15:46:23.000Z",
+          "image": "https://www.lanacion.com.py/resizer/D7A72tOf6aNprvSsOpwPCLaTfrk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FFWVUNXJCFFM5BRBSRFVVOOXWM.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "¿Dónde no se ha normalizado el servicio de agua potable? La Essap informa",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/donde-no-se-ha-normalizado-el-servicio-de-agua-potable-la-essap-informa",
+          "publishedAt": "2026-12-10T15:37:38.000Z",
+          "image": "https://www.abc.com.py/resizer/qteJKJ7T_N0PHG8aogfYp3dBERk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2FPN67YOJ5CCRJOQLF2DMWDVG4.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ESSAP advierte que falta de electricidad seguirá retrasando el suministro de agua",
+          "url": "https://elnacional.com.py/nacionales/essap-advierte-falta-electricidad-seguira-retrasando-suministro-agua-n116545",
+          "publishedAt": "2026-12-10T13:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1aa5c7d8fc1.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Cortes de energía retrasan la normalización del servicio de agua en varias ciudades",
+          "url": "https://www.adndigital.com.py/cortes-de-energia-retrasan-la-normalizacion-del-servicio-de-agua-en-varias-ciudades",
+          "publishedAt": "2026-12-10T11:53:35.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-081006.jpeg"
+        },
         {
           "sourceId": "hoy",
           "sourceName": "HOY",
@@ -468,174 +626,40 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YJW32XU67JHS5H7TSSPHAHULZI.jpg?auth=f3ed0f5b0509cce30c5cf73403f207a6cd31c02a4f27f8d73c766b0e60c0c1b8&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/el-80-de-asuncion-sin-energia-y-essap-recupera-linea-en-vinas-cue"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/2FPN67YOJ5CCRJOQLF2DMWDVG4.jpg?auth=ad6f414c1ac77b52bc08b3bb87176f46ac793f5ecf75bd55d1db51605a6de0d4&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/10/donde-no-se-ha-normalizado-el-servicio-de-agua-potable-la-essap-informa"
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 20.93
-    },
-    {
-      "id": "ev-056ygph",
-      "title": "Cámara Alta da luz verde a nueva conducción paraguaya de Itaipú",
-      "summary": "El Senado dio luz verde a los cuatro nombramientos propuestos por el Poder Ejecutivo para ocupar cargos directivos en la Entidad Binacional Itaipú, margen derecha. La nómina está encabezada por Hugo Osvaldo Zárate Chávez, quien asumió de manera interina la Dirección General Paraguaya tras la salida de Justo Zacarías Irún.",
-      "keyPoints": [
-        "El Senado dio luz verde a los cuatro nombramientos propuestos por el Poder Ejecutivo para ocupar cargos directivos en la Entidad Binacional Itaipú, margen derecha.",
-        "La Cámara de Senadores concedió el acuerdo constitucional para la designación de Hugo Zárate como nuevo director general paraguayo de la Itaipú Binacional, en el marco de la reestructuración impulsada por el presidente de la República…",
-        "El pleno de la Cámara de Senadores aceptó la propuesta del Ejecutivo para el directorio de la Itaipú."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Avalan nueva conducción de Itaipú en medio de cuestionamientos por el caso Ueno",
-          "url": "https://elnacional.com.py/politica/avalan-nueva-conduccion-itaipu-medio-cuestionamientos-caso-ueno-n116525",
-          "publishedAt": "2026-12-10T11:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6b0012980bd9a.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Senado da luz verde a Hugo Zárate como director de Itaipú, entre duros cuestionamientos",
-          "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos",
-          "publishedAt": "2026-12-09T23:34:14.000Z",
-          "image": "https://www.abc.com.py/resizer/l43BDlHv5VF00-Q6HHHUP_eKKPY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/VBTOOH4WOVFVHD2RUBXKX5EVFU.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Cámara Alta da luz verde a nueva conducción paraguaya de Itaipú",
-          "url": "https://www.adndigital.com.py/camara-alta-da-luz-verde-a-nueva-conduccion-paraguaya-de-itaipu",
-          "publishedAt": "2026-12-09T22:03:49.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Senado presta acuerdo constitucional para nuevos directivos de la Itaipú Binacional",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-presta-acuerdo-constitucional-para-nuevos-directivos-de-la-itaipu-binacional",
-          "publishedAt": "2026-12-09T21:29:30.000Z",
-          "image": "https://www.lanacion.com.py/resizer/NgV1C-2Tt3X34RzcLy30xQHdJZA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IWZHV4O6Q5BILLUHB6QRZ22URI.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-190135.jpeg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/camara-alta-da-luz-verde-a-nueva-conduccion-paraguaya-de-itaipu"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 17.98
-    },
-    {
-      "id": "ev-0iadf3n",
-      "title": "Emergencia por temporal: Senado aprueba proyecto para liberar royalties a municipios",
-      "summary": "Durante una segunda sesión extraordinaria de la Cámara de Senadores, que se llevó a cabo en la fecha quedó aprobó por unanimidad de los presentes el Proyecto de Ley “Que declara en situación de emergencia a todo el territorio nacional como consecuencia de los temporales y establece medidas extraordinarias de asistencia y recuperación”, presentado por varios senadores.",
-      "keyPoints": [
-        "Durante una segunda sesión extraordinaria de la Cámara de Senadores, que se llevó a cabo en la fecha quedó aprobó por unanimidad de los presentes el Proyecto de Ley “Que declara en situación de emergencia a…",
-        "La Cámara de Senadores otorgó media sanción a un proyecto de ley que busca facilitar el acceso de las municipalidades a recursos económicos para afrontar las consecuencias de los violentos temporales registrados durante diciembre.",
-        "La Cámara de Senadores aprobó con modificaciones el proyecto de Ley que modifica la Ley Nº 2334/03 sobre garantía de depósitos y establece medidas extraordinarias para la resolución bancaria de Ueno Bank S.A."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Senado da luz verde al uso de royalties para atender los daños del temporal",
-          "url": "https://elnacional.com.py/politica/senado-da-luz-verde-uso-royalties-atender-danos-temporal-n116524",
-          "publishedAt": "2026-12-10T10:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b1951a63d91b.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Senado concede permiso a Derlis Maidana para asumir como ministro de Educación",
-          "url": "https://www.abc.com.py/politica/2026/12/09/senado-concede-permiso-a-derlis-maidana-para-asumir-como-ministro-de-educacion",
-          "publishedAt": "2026-12-10T01:06:56.000Z",
-          "image": "https://www.abc.com.py/resizer/Enraw09niyRYIHeRoT4Fovd_dNs=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SPXNUHX5X5FKLKJYZUSPF55F34.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Emergencia por temporal: Senado aprueba proyecto para liberar royalties a municipios",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/emergencia-por-temporal-senado-aprueba-proyecto-para-liberar-royalties-a-municipios",
-          "publishedAt": "2026-12-09T23:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/SBDQ1sK4HHB6VpFry1LHD6iSsIw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AP5EHVY7MFG7JCSQX6T7VKQML4.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Senado concede permiso a Derlis Maidana para asumir el MEC",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-concede-permiso-a-derlis-maidana-para-asumir-el-mec",
-          "publishedAt": "2026-12-09T22:53:35.000Z",
-          "image": "https://www.lanacion.com.py/resizer/KE2GAssq_qQiAczHJaUOmrOTC_M=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/SMPB7RAKMJHAZEAYLY2MHTO7TI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Temporal: Senado da “premio consuelo” a intendencias y libera royalties e impuestos",
-          "url": "https://www.abc.com.py/politica/2026/12/09/temporal-senado-da-premio-consuelo-a-intendencias-y-libera-royalties-e-impuestos",
-          "publishedAt": "2026-12-09T22:34:18.000Z",
-          "image": "https://www.abc.com.py/resizer/E0LiMCXU8oKACh4h-fdAl-c1J9k=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XYJ5OD42GRD3FLKKHEY5DVLECY.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Senado da media sanción a proyecto que busca acelerar la recuperación de activos de Ueno Bank",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-da-media-sancion-a-proyecto-que-busca-acelerar-la-recuperacion-de-activos-de-ueno-bank",
-          "publishedAt": "2026-12-09T21:21:06.000Z",
-          "image": "https://www.lanacion.com.py/resizer/_uI2XlAVw1IIyQQZLGAET7dh23U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CQUH4QMFO5BMLPG5FYJER2VB4E.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "BCP abre el segundo concurso para transferir activos y deudas de Ueno Bank",
-          "url": "https://5dias.com.py/article/bcp-abre-el-segundo-concurso-para-transferir-activos-y-deudas-de-ueno-bank",
-          "publishedAt": "2026-12-09T14:23:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/bcp_20261129_112947.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/AP5EHVY7MFG7JCSQX6T7VKQML4.jpeg?auth=55c3696ce788d7e1a6f8326369f865a91adf125cfc6a6b7094ca9b5ef4d3e0d5&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/09/emergencia-por-temporal-senado-aprueba-proyecto-para-liberar-royalties-a-municipios"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 17.9
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 23.97
     },
     {
       "id": "ev-0d5kfa7",
       "title": "Reglamentan ley que adelanta pagos a exempleados del Grupo Vázquez",
-      "summary": "Reglamentan ley que adelanta pagos a exempleados del Grupo Vázquez El mandatario Pedro Alliana, firmó este jueves el decreto 7319 por el cual se reglamenta la ley 7751/2026 que establece un régimen excepcional de anticipo de créditos laborales a los trabajadores de las empresas vinculadas o relacionadas que hayan cesado por completo sus actividades tras el inicio del procedimiento de resolución de Ueno Bank sociedad anónima, dispuesto por el Banco Central del Paraguay (BCP).",
+      "summary": "Reglamentan ley que adelanta pagos a exempleados del Grupo Vázquez El Ministerio de Trabajo habilitó el sistema digital para gestionar el beneficio previsto en la Ley 7751. El régimen contempla anticipos de hasta cinco salarios mínimos y alcanza a trabajadores de 25 empresas vinculadas al Grupo Vázquez.",
       "keyPoints": [
         "Reglamentan ley que adelanta pagos a exempleados del Grupo Vázquez",
-        "El mandatario Pedro Alliana, firmó este jueves el decreto 7319 por el cual se reglamenta la ley 7751/2026 que establece un régimen excepcional de anticipo de créditos laborales a los trabajadores de las empresas vinculadas o…",
         "El Ministerio de Trabajo habilitó el sistema digital para gestionar el beneficio previsto en la Ley 7751.",
-        "El Ministerio de Trabajo informó sobre la puesta en marcha de un sistema para la adhesión al cobro anticipado de liquidaciones en beneficio de los extrabajadores de Ueno Bank y, más ampliamente, del Grupo Vázquez."
+        "El Ministerio de Trabajo informó sobre la puesta en marcha de un sistema para la adhesión al cobro anticipado de liquidaciones en beneficio de los extrabajadores de Ueno Bank y, más ampliamente, del Grupo Vázquez.",
+        "El decreto permitirá a los empleados afectados por el cierre de empresas acceder a un adelanto de sus liquidaciones sin esperar el final del proceso judicial."
       ],
-      "category": "economia",
+      "category": "politica",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Alliana reglamenta anticipo de hasta cinco salarios mínimos para trabajadores del Grupo Vázquez",
+          "url": "https://elnacional.com.py/politica/alliana-reglamenta-anticipo-cinco-salarios-minimos-trabajadores-grupo-vazquez-n116542",
+          "publishedAt": "2026-12-10T12:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b0b0db2bf232.jpg"
+        },
         {
           "sourceId": "adn",
           "sourceName": "ADN Digital",
@@ -732,9 +756,160 @@
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 17.89
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 20.68
+    },
+    {
+      "id": "ev-14pd20m",
+      "title": "Recomendaciones por fallas en telefonía e internet",
+      "summary": "Los cortes de energía eléctrica, los daños en la infraestructura y la caída de árboles y estructuras afectaron a varias estaciones radiobases de telefonía móvil y redes alámbricas de las operadoras. Ante las afectaciones en los servicios de telefonía móvil e internet tras el temporal, la Comisión Nacional de Telecomunicaciones (Conatel) emitió una serie de recomendaciones para los usuarios, con el objetivo de evitar la saturación de las redes y mantener las comunicaciones durante lo que dure la emergencia.",
+      "keyPoints": [
+        "Los cortes de energía eléctrica, los daños en la infraestructura y la caída de árboles y estructuras afectaron a varias estaciones radiobases de telefonía móvil y redes alámbricas de las operadoras.",
+        "Ante las afectaciones en los servicios de telefonía móvil e internet tras el temporal, la Comisión Nacional de Telecomunicaciones (Conatel) emitió una serie de recomendaciones para los usuarios, con el objetivo de evitar la saturación de…",
+        "Operadoras móviles reportan avance gradual tras el temporal del 8 de diciembre; cortes eléctricos causan 70 % de fallas.",
+        "La Cámara de Operadores Móviles del Paraguay informó que la conectividad se recupera de forma gradual tras la tormenta del 8 de diciembre, mientras las cuadrillas trabajan en fibra óptica y fuentes alternativas de energía."
+      ],
+      "category": "tecnologia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Sin conexión: el 70 % de las fallas tras el temporal se debe a cortes de luz",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/10/sin-conexion-el-70-de-las-fallas-tras-el-temporal-se-debe-a-cortes-de-luz",
+          "publishedAt": "2026-12-10T15:52:01.031Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/YJW32XU67JHS5H7TSSPHAHULZI.jpg?auth=f3ed0f5b0509cce30c5cf73403f207a6cd31c02a4f27f8d73c766b0e60c0c1b8&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Persisten fallas en telefonía móvil tras temporal: 70% por cortes eléctricos y 30% por fibra óptica",
+          "url": "https://5dias.com.py/article/persisten-fallas-en-telefona-mvil-tras-temporal-70-por-cortes-elctricos-y-30-por-fibra-ptica",
+          "publishedAt": "2026-12-10T11:31:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/celular_20260817_064536.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Internet lento o sin señal: Conatel recomienda cómo comunicarse durante los cortes",
+          "url": "https://elnacional.com.py/economia/internet-lento-o-senal-conatel-recomienda-como-comunicarse-durante-cortes-n116520",
+          "publishedAt": "2026-12-10T09:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/01/7f4f19e441f864744cf4ba91413d6ac8.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Recomendaciones por fallas en telefonía e internet",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/recomendaciones-por-fallas-en-telefonia-e-internet",
+          "publishedAt": "2026-12-10T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/2uNcytR58fMFvoCQMc1h-rF03K4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISGYVEVZ2BHWFEOQ22P5V4WHPI.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Cortes de luz afectan los servicios de telefonía e internet en varias zonas del país",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/09/cortes-de-luz-afectan-los-servicios-de-telefonia-e-internet-en-varias-zonas-del-pais",
+          "publishedAt": "2026-12-09T23:49:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/CKDIP2V6FVC23NF2NRU676PSAU.jpeg?auth=175446c306ccd92944f944d4d0cda76ee9825724c7259bd2c291ae8eab2d8eae&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Emiten recomendaciones ante las fallas en los servicios de telefonía e internet",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/09/emiten-recomendaciones-ante-las-fallas-en-los-servicios-de-telefonia-e-internet",
+          "publishedAt": "2026-12-09T20:55:05.000Z",
+          "image": "https://www.lanacion.com.py/resizer/W2ePMW2_3BFheiNFi_Bh7WPqbdg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAADHIABZVB4TC6HO66DKECLGU.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Sin señal: prolongados cortes de energía comprometen la conectividad en varias zonas",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/09/sin-senal-prolongados-cortes-de-energia-comprometen-la-conectividad-en-varias-zonas",
+          "publishedAt": "2026-12-09T15:32:51.000Z",
+          "image": "https://www.lanacion.com.py/resizer/CT2ntquIGmHGGU3l44cgvTPwOSE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/TXUSIOPTVBGHVHFGLEN3M6HDDM.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/celular_20260817_064536.jpg",
+        "credit": "5Días",
+        "articleUrl": "https://5dias.com.py/article/persisten-fallas-en-telefona-mvil-tras-temporal-70-por-cortes-elctricos-y-30-por-fibra-ptica"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 17.98
+    },
+    {
+      "id": "ev-056ygph",
+      "title": "Avalan nueva conducción de Itaipú en medio de cuestionamientos por el caso Ueno",
+      "summary": "La Cámara de Senadores concedió el acuerdo constitucional para la designación de Hugo Zárate como nuevo director general paraguayo de la Itaipú Binacional, en el marco de la reestructuración impulsada por el presidente de la República, Pedro Alliana, tras el escándalo financiero de Ueno Bank.",
+      "keyPoints": [
+        "La Cámara de Senadores concedió el acuerdo constitucional para la designación de Hugo Zárate como nuevo director general paraguayo de la Itaipú Binacional, en el marco de la reestructuración impulsada por el presidente de la República…",
+        "El pleno de la Cámara de Senadores aceptó la propuesta del Ejecutivo para el directorio de la Itaipú.",
+        "El Senado aprobó al ingeniero como nuevo director general paraguayo de la binacional, a pedido del presidente Pedro Alliana."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "\"Le faltó patriotismo\": Salomón cuestiona a Hugo Zárate, pero acompaña su designación",
+          "url": "https://elnacional.com.py/politica/le-falto-patriotismo-salomon-cuestiona-hugo-zarate-pero-acompana-su-designacion-n116543",
+          "publishedAt": "2026-12-10T13:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/06/685c2b1517c7f.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Avalan nueva conducción de Itaipú en medio de cuestionamientos por el caso Ueno",
+          "url": "https://elnacional.com.py/politica/avalan-nueva-conduccion-itaipu-medio-cuestionamientos-caso-ueno-n116525",
+          "publishedAt": "2026-12-10T11:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b0012980bd9a.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Senado da luz verde a Hugo Zárate como director de Itaipú, entre duros cuestionamientos",
+          "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos",
+          "publishedAt": "2026-12-09T23:34:14.000Z",
+          "image": "https://www.abc.com.py/resizer/l43BDlHv5VF00-Q6HHHUP_eKKPY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/VBTOOH4WOVFVHD2RUBXKX5EVFU.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Cámara Alta da luz verde a nueva conducción paraguaya de Itaipú",
+          "url": "https://www.adndigital.com.py/camara-alta-da-luz-verde-a-nueva-conduccion-paraguaya-de-itaipu",
+          "publishedAt": "2026-12-09T22:03:49.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Senado presta acuerdo constitucional para nuevos directivos de la Itaipú Binacional",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-presta-acuerdo-constitucional-para-nuevos-directivos-de-la-itaipu-binacional",
+          "publishedAt": "2026-12-09T21:29:30.000Z",
+          "image": "https://www.lanacion.com.py/resizer/NgV1C-2Tt3X34RzcLy30xQHdJZA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IWZHV4O6Q5BILLUHB6QRZ22URI.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/11/6b0012980bd9a.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/avalan-nueva-conduccion-itaipu-medio-cuestionamientos-caso-ueno-n116525"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 17.74
     },
     {
       "id": "ev-1wxgpok",
@@ -743,8 +918,7 @@
       "keyPoints": [
         "Contribuyó al crecimiento del producto interno bruto nacional con 2,0 puntos porcentuales (pp).",
         "El Banco Central del Paraguay (BCP) dio a conocer su informe de Cuentas Regionales Anuales (CRA) 2025 en el cual se refleja el desarrollo económico local con relación al territorio nacional.",
-        "Central, Alto Paraná y Asunción concentraron el 61,5% del Producto Interno Bruto (PIB) de Paraguay en 2025 y fueron los principales motores del crecimiento económico, que alcanzó el 7,1%, según el informe de Producto Interno Bruto…",
-        "La Organización para la Cooperación y el Desarrollo Económico (OCDE), que publicó este jueves su informe anual de estadísticas fiscales, señaló que en España los ingresos fiscales representaron el pasado año un 37,6 % del producto…"
+        "La expansión del PIB llegó al 7,1% en 2025, con una fuerte concentración territorial y protagonismo de los servicios y las manufacturas."
       ],
       "category": "economia",
       "scope": "paraguay",
@@ -752,6 +926,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Central, Alto Paraná y Asunción impulsaron el 75% del crecimiento económico",
+          "url": "https://5dias.com.py/article/central-alto-paran-y-asuncin-impulsaron-el-75-del-crecimiento-econmico",
+          "publishedAt": "2026-12-10T12:22:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/FondosPyBCP_20261015_142759.jpg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -800,20 +982,20 @@
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 17.82
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 17.69
     },
     {
-      "id": "ev-14pd20m",
-      "title": "Recomendaciones por fallas en telefonía e internet",
-      "summary": "Los cortes de energía eléctrica, los daños en la infraestructura y la caída de árboles y estructuras afectaron a varias estaciones radiobases de telefonía móvil y redes alámbricas de las operadoras. Ante las afectaciones en los servicios de telefonía móvil e internet tras el temporal, la Comisión Nacional de Telecomunicaciones (Conatel) emitió una serie de recomendaciones para los usuarios, con el objetivo de evitar la saturación de las redes y mantener las comunicaciones durante lo que dure la emergencia.",
+      "id": "ev-0iadf3n",
+      "title": "Emergencia por temporal: Senado aprueba proyecto para liberar royalties a municipios",
+      "summary": "Durante una segunda sesión extraordinaria de la Cámara de Senadores, que se llevó a cabo en la fecha quedó aprobó por unanimidad de los presentes el Proyecto de Ley “Que declara en situación de emergencia a todo el territorio nacional como consecuencia de los temporales y establece medidas extraordinarias de asistencia y recuperación”, presentado por varios senadores.",
       "keyPoints": [
-        "Los cortes de energía eléctrica, los daños en la infraestructura y la caída de árboles y estructuras afectaron a varias estaciones radiobases de telefonía móvil y redes alámbricas de las operadoras.",
-        "Ante las afectaciones en los servicios de telefonía móvil e internet tras el temporal, la Comisión Nacional de Telecomunicaciones (Conatel) emitió una serie de recomendaciones para los usuarios, con el objetivo de evitar la saturación de…",
-        "Los daños ocasionados por el temporal en Asunción, Central y parte de Cordillera afectaron estaciones de telefonía móvil y redes de internet."
+        "Durante una segunda sesión extraordinaria de la Cámara de Senadores, que se llevó a cabo en la fecha quedó aprobó por unanimidad de los presentes el Proyecto de Ley “Que declara en situación de emergencia a…",
+        "La Cámara de Senadores otorgó media sanción a un proyecto de ley que busca facilitar el acceso de las municipalidades a recursos económicos para afrontar las consecuencias de los violentos temporales registrados durante diciembre.",
+        "La Cámara de Senadores aprobó con modificaciones el proyecto de Ley que modifica la Ley Nº 2334/03 sobre garantía de depósitos y establece medidas extraordinarias para la resolución bancaria de Ueno Bank S.A."
       ],
-      "category": "economia",
+      "category": "politica",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
@@ -822,54 +1004,128 @@
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
-          "title": "Internet lento o sin señal: Conatel recomienda cómo comunicarse durante los cortes",
-          "url": "https://elnacional.com.py/economia/internet-lento-o-senal-conatel-recomienda-como-comunicarse-durante-cortes-n116520",
-          "publishedAt": "2026-12-10T09:30:00.000Z",
-          "image": "https://statics.elnacional.com.py/2025/01/7f4f19e441f864744cf4ba91413d6ac8.jpeg"
+          "title": "Senado da luz verde al uso de royalties para atender los daños del temporal",
+          "url": "https://elnacional.com.py/politica/senado-da-luz-verde-uso-royalties-atender-danos-temporal-n116524",
+          "publishedAt": "2026-12-10T10:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1951a63d91b.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Senado concede permiso a Derlis Maidana para asumir como ministro de Educación",
+          "url": "https://www.abc.com.py/politica/2026/12/09/senado-concede-permiso-a-derlis-maidana-para-asumir-como-ministro-de-educacion",
+          "publishedAt": "2026-12-10T01:06:56.000Z",
+          "image": "https://www.abc.com.py/resizer/Enraw09niyRYIHeRoT4Fovd_dNs=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SPXNUHX5X5FKLKJYZUSPF55F34.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Recomendaciones por fallas en telefonía e internet",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/recomendaciones-por-fallas-en-telefonia-e-internet",
-          "publishedAt": "2026-12-10T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/2uNcytR58fMFvoCQMc1h-rF03K4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISGYVEVZ2BHWFEOQ22P5V4WHPI.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Cortes de luz afectan los servicios de telefonía e internet en varias zonas del país",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/09/cortes-de-luz-afectan-los-servicios-de-telefonia-e-internet-en-varias-zonas-del-pais",
-          "publishedAt": "2026-12-09T23:49:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/CKDIP2V6FVC23NF2NRU676PSAU.jpeg?auth=175446c306ccd92944f944d4d0cda76ee9825724c7259bd2c291ae8eab2d8eae&width=1200&height=630&smart=true"
+          "title": "Emergencia por temporal: Senado aprueba proyecto para liberar royalties a municipios",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/emergencia-por-temporal-senado-aprueba-proyecto-para-liberar-royalties-a-municipios",
+          "publishedAt": "2026-12-09T23:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/SBDQ1sK4HHB6VpFry1LHD6iSsIw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AP5EHVY7MFG7JCSQX6T7VKQML4.jpeg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Emiten recomendaciones ante las fallas en los servicios de telefonía e internet",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/09/emiten-recomendaciones-ante-las-fallas-en-los-servicios-de-telefonia-e-internet",
-          "publishedAt": "2026-12-09T20:55:05.000Z",
-          "image": "https://www.lanacion.com.py/resizer/W2ePMW2_3BFheiNFi_Bh7WPqbdg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAADHIABZVB4TC6HO66DKECLGU.jpeg"
+          "title": "Senado concede permiso a Derlis Maidana para asumir el MEC",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-concede-permiso-a-derlis-maidana-para-asumir-el-mec",
+          "publishedAt": "2026-12-09T22:53:35.000Z",
+          "image": "https://www.lanacion.com.py/resizer/KE2GAssq_qQiAczHJaUOmrOTC_M=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/SMPB7RAKMJHAZEAYLY2MHTO7TI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Temporal: Senado da “premio consuelo” a intendencias y libera royalties e impuestos",
+          "url": "https://www.abc.com.py/politica/2026/12/09/temporal-senado-da-premio-consuelo-a-intendencias-y-libera-royalties-e-impuestos",
+          "publishedAt": "2026-12-09T22:34:18.000Z",
+          "image": "https://www.abc.com.py/resizer/E0LiMCXU8oKACh4h-fdAl-c1J9k=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XYJ5OD42GRD3FLKKHEY5DVLECY.jpeg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Sin señal: prolongados cortes de energía comprometen la conectividad en varias zonas",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/09/sin-senal-prolongados-cortes-de-energia-comprometen-la-conectividad-en-varias-zonas",
-          "publishedAt": "2026-12-09T15:32:51.000Z",
-          "image": "https://www.lanacion.com.py/resizer/CT2ntquIGmHGGU3l44cgvTPwOSE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/TXUSIOPTVBGHVHFGLEN3M6HDDM.jpg"
+          "title": "Senado da media sanción a proyecto que busca acelerar la recuperación de activos de Ueno Bank",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/senado-da-media-sancion-a-proyecto-que-busca-acelerar-la-recuperacion-de-activos-de-ueno-bank",
+          "publishedAt": "2026-12-09T21:21:06.000Z",
+          "image": "https://www.lanacion.com.py/resizer/_uI2XlAVw1IIyQQZLGAET7dh23U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CQUH4QMFO5BMLPG5FYJER2VB4E.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "BCP abre el segundo concurso para transferir activos y deudas de Ueno Bank",
+          "url": "https://5dias.com.py/article/bcp-abre-el-segundo-concurso-para-transferir-activos-y-deudas-de-ueno-bank",
+          "publishedAt": "2026-12-09T14:23:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/bcp_20261129_112947.jpg"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/IAADHIABZVB4TC6HO66DKECLGU.jpeg?auth=2b846102c24c3f45183dac9b5aae6a9e9439d6b6fcf5a64d9924f3326643139d&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/AP5EHVY7MFG7JCSQX6T7VKQML4.jpeg?auth=55c3696ce788d7e1a6f8326369f865a91adf125cfc6a6b7094ca9b5ef4d3e0d5&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/09/emiten-recomendaciones-ante-las-fallas-en-los-servicios-de-telefonia-e-internet"
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/09/emergencia-por-temporal-senado-aprueba-proyecto-para-liberar-royalties-a-municipios"
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T11:13:27.249Z",
       "updatedSlot": "manana",
-      "score": 14.86
+      "score": 17.49
+    },
+    {
+      "id": "ev-0uk64dp",
+      "title": "En Ñeembucú, militares incautaron más de 220 kilos de marihuana",
+      "summary": "Fuerzas militares y navales lograron incautar más de 229 kilos de presunta marihuana prensada en la localidad de Paso Pukú, distrito de Humaitá, en el departamento de Ñeembucú, según informó Rocío Gómez, corresponsal de Nación Media. El procedimiento se realizó alrededor de las 23:30 del lunes durante una patrulla conjunta que se llevó adelante a …",
+      "keyPoints": [
+        "Fuerzas militares y navales lograron incautar más de 229 kilos de presunta marihuana prensada en la localidad de Paso Pukú, distrito de Humaitá, en el departamento de Ñeembucú, según informó Rocío Gómez, corresponsal de Nación Media.",
+        "En el lugar hallaron 16 paquetes envueltos en bolsas de polietileno, que contenían supuesta sustancia ilícita."
+      ],
+      "category": "tecnologia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "En Ñeembucú, militares incautaron más de 220 kilos de marihuana",
+          "url": "https://www.adndigital.com.py/en-neembucu-militares-incautaron-mas-de-220-kilos-de-marihuana",
+          "publishedAt": "2026-12-10T11:54:07.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/images-1.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Incautan más de 229 kilos de marihuana a orillas del río Paraguay",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/10/incautan-mas-de-229-kilos-de-marihuana-a-orillas-del-rio-paraguay",
+          "publishedAt": "2026-12-10T09:31:00.230Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/URFDRU77T5GCTBUPKLMEXSYERE.jpg?auth=1e70b53231cb4e1664ad9de447c498bfa08e79fa1f2a4cce76e84d5a19c2452d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Incautan casi 230 kilos de presunta marihuana en zona ribereña de Ñeembucú",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/09/incautan-casi-230-kilos-de-presunta-marihuana-en-zona-riberena-de-neembucu",
+          "publishedAt": "2026-12-09T19:21:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/SRZRLPMHB5A65D3U6SACHOU44E.jpg?auth=8a61a61a35b96f5189841cece0e9699198b0ad6792794d177272769717468f68&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Se incautan de más de 229 kilos de presunta marihuana en Ñeembucú a orillas del río Paraguay",
+          "url": "https://www.lanacion.com.py/pais/2026/12/09/se-incautan-de-mas-de-229-kilos-de-presunta-marihuana-en-neembucu-a-orillas-del-rio-paraguay",
+          "publishedAt": "2026-12-09T18:58:14.000Z",
+          "image": "https://www.lanacion.com.py/resizer/5cuPfsrlzjOxscvLWTBM8apBUno=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/WAJXR66RPRD2JHDENP22PP4FQY.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/images-1.jpg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/en-neembucu-militares-incautaron-mas-de-220-kilos-de-marihuana"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 14.65
     },
     {
       "id": "ev-191uv49",
@@ -929,7 +1185,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 14.32
+      "score": 13.91
     },
     {
       "id": "ev-1irx7u9",
@@ -980,7 +1236,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T11:13:27.249Z",
       "updatedSlot": "manana",
-      "score": 13.96
+      "score": 13.55
     },
     {
       "id": "ev-1rqsoiw",
@@ -1040,7 +1296,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 13.82
+      "score": 13.41
     },
     {
       "id": "ev-0wydtld",
@@ -1091,7 +1347,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 12.89
+      "score": 12.48
     },
     {
       "id": "ev-0cmx8om",
@@ -1159,15 +1415,15 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 11.82
+      "score": 11.41
     },
     {
-      "id": "ev-0uk64dp",
-      "title": "Incautan más de 229 kilos de marihuana a orillas del río Paraguay",
-      "summary": "Rocío Gómez, corresponsal. Fuerzas militares y navales lograron incautar más de 229 kilos de presunta marihuana prensada en la localidad de Paso Pukú, distrito de Humaitá, en el departamento de Ñeembucú. En el lugar hallaron 16 paquetes envueltos en bolsas de polietileno, que contenían supuesta sustancia ilícita.",
+      "id": "ev-18r0jtb",
+      "title": "Alicia Pucheta y Enrique Berni juran y continúan en el JEM",
+      "summary": "La ex ministra de la Corte Suprema de Justicia (CSJ) y exvicepresidenta Alicia Beatriz Pucheta Vda. De Correa y el abogado Enrique Javier Berni Brítez , prestaron juramento hoy ante el Jurado de Enjuiciamiento de Magistrados (JEM) , oficializando de esta forma su continuidad en el periodo correspondiente al 2026 - 2029 .",
       "keyPoints": [
-        "Rocío Gómez, corresponsal.",
-        "En el lugar hallaron 16 paquetes envueltos en bolsas de polietileno, que contenían supuesta sustancia ilícita."
+        "La ex ministra de la Corte Suprema de Justicia (CSJ) y exvicepresidenta Alicia Beatriz Pucheta Vda.",
+        "Alicia Pucheta, Enrique Berni y Jorge Bogarín juraron ante la Cámara de Senadores como nuevos miembros del órgano extrapoder."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -1176,40 +1432,40 @@
       "model": null,
       "sources": [
         {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Incautan más de 229 kilos de marihuana a orillas del río Paraguay",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/10/incautan-mas-de-229-kilos-de-marihuana-a-orillas-del-rio-paraguay",
-          "publishedAt": "2026-12-10T09:31:00.230Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/URFDRU77T5GCTBUPKLMEXSYERE.jpg?auth=1e70b53231cb4e1664ad9de447c498bfa08e79fa1f2a4cce76e84d5a19c2452d&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Incautan casi 230 kilos de presunta marihuana en zona ribereña de Ñeembucú",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/09/incautan-casi-230-kilos-de-presunta-marihuana-en-zona-riberena-de-neembucu",
-          "publishedAt": "2026-12-09T19:21:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/SRZRLPMHB5A65D3U6SACHOU44E.jpg?auth=8a61a61a35b96f5189841cece0e9699198b0ad6792794d177272769717468f68&width=1200&height=630&smart=true"
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alicia Pucheta y Enrique Berni juran y continúan en el JEM",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/alicia-pucheta-y-enrique-berni-juran-y-continuan-en-el-jem",
+          "publishedAt": "2026-12-10T15:20:40.000Z",
+          "image": "https://www.abc.com.py/resizer/uEwM34kpYcDIIUXOmnka8BUIA0A=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3POMBRSJ2BCDPPALSABMTUIYTQ.jpeg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Se incautan de más de 229 kilos de presunta marihuana en Ñeembucú a orillas del río Paraguay",
-          "url": "https://www.lanacion.com.py/pais/2026/12/09/se-incautan-de-mas-de-229-kilos-de-presunta-marihuana-en-neembucu-a-orillas-del-rio-paraguay",
-          "publishedAt": "2026-12-09T18:58:14.000Z",
-          "image": "https://www.lanacion.com.py/resizer/5cuPfsrlzjOxscvLWTBM8apBUno=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/WAJXR66RPRD2JHDENP22PP4FQY.jpeg"
+          "title": "Juraron miembros del Consejo de la Magistratura",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/juraron-miembros-del-consejo-de-la-magistratura",
+          "publishedAt": "2026-12-10T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/d4J1kKUgi_lwRS7GC7wJOq2KoXY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UET6W2NPDJGM5A7DLCAXANMDVA.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Pucheta, Berni y Bogarín juraron como miembros del Consejo de la Magistratura",
+          "url": "https://www.lanacion.com.py/politica/2026/12/09/pucheta-berni-y-bogarin-juraron-como-miembros-del-consejo-de-la-magistratura",
+          "publishedAt": "2026-12-09T14:49:15.000Z",
+          "image": "https://www.lanacion.com.py/resizer/6uOlYr-tnXPYQDdzUp51sGNO5rc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MJ7VHQUFZRGTRGMWVRKGLZYIDI.jpeg"
         }
       ],
       "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/URFDRU77T5GCTBUPKLMEXSYERE.jpg?auth=1e70b53231cb4e1664ad9de447c498bfa08e79fa1f2a4cce76e84d5a19c2452d&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/10/incautan-mas-de-229-kilos-de-marihuana-a-orillas-del-rio-paraguay"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/3POMBRSJ2BCDPPALSABMTUIYTQ.jpeg?auth=6e4e206d9a67991ded5376f85f4174a9e4099380fab1c21616697cfb5d8a6fe9&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/10/alicia-pucheta-y-enrique-berni-juran-y-continuan-en-el-jem"
       },
       "firstSeenAt": "2026-12-10T03:35:21.022Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-10T11:13:27.249Z",
-      "updatedSlot": "manana",
-      "score": 10.86
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 10.94
     },
     {
       "id": "ev-15fgeck",
@@ -1259,7 +1515,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T11:13:27.249Z",
       "updatedSlot": "manana",
-      "score": 10.76
+      "score": 10.35
     },
     {
       "id": "ev-0gntyll",
@@ -1310,7 +1566,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 10.32
+      "score": 9.91
     },
     {
       "id": "ev-1vx5cry",
@@ -1361,7 +1617,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 10.32
+      "score": 9.91
     },
     {
       "id": "ev-1yxzh8e",
@@ -1412,7 +1668,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 10.32
+      "score": 9.91
     },
     {
       "id": "ev-0rc8w1n",
@@ -1454,7 +1710,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 9.32
+      "score": 8.91
     },
     {
       "id": "ev-1y8gemh",
@@ -1496,7 +1752,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 9
+      "score": 8.6
     },
     {
       "id": "ev-168w2nj",
@@ -1538,7 +1794,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 8.85
+      "score": 8.44
     },
     {
       "id": "ev-1x9x2fi",
@@ -1580,7 +1836,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 8.26
+      "score": 8
     },
     {
       "id": "ev-02uw7ta",
@@ -1622,7 +1878,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 8.11
+      "score": 8
     },
     {
       "id": "ev-1xjcnb2",
@@ -1669,7 +1925,57 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 7.66
+      "score": 7.25
+    },
+    {
+      "id": "ev-1h4hdje",
+      "title": "Itaipú alcanza récord mundial en producción de energía",
+      "summary": "La Itaipú Binacional confirmó que a las 12:50 del martes 8 de diciembre Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora (MWh) de energía producida desde el inicio de su operación, en mayo de 1984. Se trata de un registro único en el mundo, según los datos del ente.",
+      "keyPoints": [
+        "La Itaipú Binacional confirmó que a las 12:50 del martes 8 de diciembre Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora (MWh) de energía producida desde el inicio de su operación, en mayo…",
+        "El martes 8 de diciembre, la Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Itaipú alcanza récord en la producción de energía",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/10/itaipu-alcanza-record-en-la-produccion-de-energia",
+          "publishedAt": "2026-12-10T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/yvE9qr2wzzs7VeeTNjbfuW9NRxU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UBEQBM2NENAE3IKCDNDGJ4ZLN4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia",
+          "publishedAt": "2026-12-09T20:08:53.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Cgo_qIyaxIifeJhmAaNDqIPdtL0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XTZBF7DWCZBOLGBUMWRCOCN5IU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Itaipú alcanza récord mundial en producción de energía",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/10/itaipu-alcanza-record-mundial-en-produccion-de-energia",
+          "publishedAt": "2026-12-09T20:08:53.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Cgo_qIyaxIifeJhmAaNDqIPdtL0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XTZBF7DWCZBOLGBUMWRCOCN5IU.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/XTZBF7DWCZBOLGBUMWRCOCN5IU.jpg?auth=ed5bf068af63b4ef5f71f18c5bf7e16438f68b969ee6fa3326c766fbb2dc95c1&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/10/itaipu-alcanza-record-mundial-en-produccion-de-energia"
+      },
+      "firstSeenAt": "2026-12-10T03:35:21.022Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-10T16:07:24.289Z",
+      "updatedSlot": "tarde",
+      "score": 6.91
     },
     {
       "id": "ev-1vyldx9",
@@ -1707,7 +2013,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 6.69
+      "score": 6.29
     },
     {
       "id": "ev-0s7qw7w",
@@ -1749,91 +2055,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 6.46
-    },
-    {
-      "id": "ev-18r0jtb",
-      "title": "Pucheta, Berni y Bogarín juraron como miembros del Consejo de la Magistratura",
-      "summary": "La Cámara de Senadores, liderada por Basilio “Bachi” Núñez, tomó juramento este miércoles en su sesión ordinaria a los nuevos miembros ante el Consejo de la Magistratura (CM), para el periodo 2026-2029. Alicia Pucheta, Enrique Berni y Jorge Bogarín juraron ante la Cámara de Senadores como nuevos miembros del órgano extrapoder.",
-      "keyPoints": [
-        "La Cámara de Senadores, liderada por Basilio “Bachi” Núñez, tomó juramento este miércoles en su sesión ordinaria a los nuevos miembros ante el Consejo de la Magistratura (CM), para el periodo 2026-2029.",
-        "Alicia Pucheta, Enrique Berni y Jorge Bogarín juraron ante la Cámara de Senadores como nuevos miembros del órgano extrapoder."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Juraron miembros del Consejo de la Magistratura",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/juraron-miembros-del-consejo-de-la-magistratura",
-          "publishedAt": "2026-12-10T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/d4J1kKUgi_lwRS7GC7wJOq2KoXY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UET6W2NPDJGM5A7DLCAXANMDVA.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Pucheta, Berni y Bogarín juraron como miembros del Consejo de la Magistratura",
-          "url": "https://www.lanacion.com.py/politica/2026/12/09/pucheta-berni-y-bogarin-juraron-como-miembros-del-consejo-de-la-magistratura",
-          "publishedAt": "2026-12-09T14:49:15.000Z",
-          "image": "https://www.lanacion.com.py/resizer/6uOlYr-tnXPYQDdzUp51sGNO5rc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MJ7VHQUFZRGTRGMWVRKGLZYIDI.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/MJ7VHQUFZRGTRGMWVRKGLZYIDI.jpeg?auth=011ec4ec469dd973d056a7cac6e38990191bfd71ef460b86154f20a604e1b411&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/09/pucheta-berni-y-bogarin-juraron-como-miembros-del-consejo-de-la-magistratura"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T03:35:21.022Z",
-      "updatedSlot": "manana",
-      "score": 6.32
-    },
-    {
-      "id": "ev-1h4hdje",
-      "title": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
-      "summary": "La Itaipú Binacional confirmó que a las 12:50 del martes 8 de diciembre Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora (MWh) de energía producida desde el inicio de su operación, en mayo de 1984. Se trata de un registro único en el mundo, según los datos del ente.",
-      "keyPoints": [
-        "La Itaipú Binacional confirmó que a las 12:50 del martes 8 de diciembre Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora (MWh) de energía producida desde el inicio de su operación, en mayo…",
-        "El martes 8 de diciembre, la Central Hidroeléctrica alcanzó la histórica marca de 3.200 millones de megavatios-hora."
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Itaipú alcanza récord en la producción de energía",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/10/itaipu-alcanza-record-en-la-produccion-de-energia",
-          "publishedAt": "2026-12-10T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/yvE9qr2wzzs7VeeTNjbfuW9NRxU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UBEQBM2NENAE3IKCDNDGJ4ZLN4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia",
-          "publishedAt": "2026-12-09T20:08:53.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Cgo_qIyaxIifeJhmAaNDqIPdtL0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XTZBF7DWCZBOLGBUMWRCOCN5IU.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/XTZBF7DWCZBOLGBUMWRCOCN5IU.jpg?auth=ed5bf068af63b4ef5f71f18c5bf7e16438f68b969ee6fa3326c766fbb2dc95c1&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia"
-      },
-      "firstSeenAt": "2026-12-10T03:35:21.022Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-10T03:35:21.022Z",
-      "updatedSlot": "manana",
-      "score": 6.32
+      "score": 6.05
     },
     {
       "id": "ev-1obwega",
@@ -1875,7 +2097,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 6.32
+      "score": 5.91
     },
     {
       "id": "ev-0itogro",
@@ -1943,7 +2165,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T08:07:16.906Z",
       "updatedSlot": "manana",
-      "score": 6.1
+      "score": 5.69
     },
     {
       "id": "ev-03ydkxo",
@@ -1985,7 +2207,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 6.08
+      "score": 5.67
     },
     {
       "id": "ev-14pdmlz",
@@ -2018,7 +2240,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-1tlm4hb",
@@ -2051,7 +2273,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-1fzkvkr",
@@ -2084,7 +2306,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-0b4exb4",
@@ -2117,7 +2339,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-07a41wh",
@@ -2150,7 +2372,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-135e6q6",
@@ -2183,7 +2405,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-1i54atr",
@@ -2212,7 +2434,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-00z58qx",
@@ -2245,7 +2467,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-0xsa0ge",
@@ -2278,7 +2500,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-0jz0z6j",
@@ -2311,7 +2533,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.91
     },
     {
       "id": "ev-1v5i8xw",
@@ -2340,7 +2562,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.89
     },
     {
       "id": "ev-1ebwres",
@@ -2369,7 +2591,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.22
+      "score": 4.81
     },
     {
       "id": "ev-0tq5mr2",
@@ -2398,7 +2620,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.21
+      "score": 4.8
     },
     {
       "id": "ev-1sy01fn",
@@ -2427,7 +2649,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.21
+      "score": 4.8
     },
     {
       "id": "ev-13y2r53",
@@ -2456,7 +2678,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.2
+      "score": 4.79
     },
     {
       "id": "ev-1mg9xwa",
@@ -2485,7 +2707,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 5.01
+      "score": 4.6
     },
     {
       "id": "ev-1xv1opf",
@@ -2518,7 +2740,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 4.78
+      "score": 4.37
     },
     {
       "id": "ev-1jerg1c",
@@ -2551,7 +2773,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-10T03:35:21.022Z",
       "updatedSlot": "manana",
-      "score": 4.64
+      "score": 4.23
     }
   ],
   "runs": [
@@ -2574,6 +2796,13 @@
       "at": "2026-12-10T11:13:27.249Z",
       "added": 0,
       "updated": 12,
+      "candidates": 12
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-10T16:07:24.289Z",
+      "added": 0,
+      "updated": 11,
       "candidates": 12
     }
   ]
