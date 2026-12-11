@@ -1,20 +1,20 @@
 {
   "date": "2026-12-11",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-11T19:37:14.477Z",
+  "generatedAt": "2026-12-11T23:07:10.959Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-1sdhpxa",
-      "title": "Fin de semana con lluvias y tormentas en gran parte del paí­s",
-      "summary": "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, para hoy viernes se prevé que continúen las lluvias con ocasionales tormentas eléctricas, en gran parte del territorio nacional. No se descarta la ocurrencia de fenómenos de tiempo severo en forma puntual.",
+      "title": "Alerta de lluvias y tormentas para Asunción y 12 departamentos del país",
+      "summary": "La Dirección de Meteorología e Hidrología emitió un aviso especial en la tarde de este viernes en el cual informa que las lluvias con tormentas afectan a Asunción y 12 departamentos del país. Se esperan fuertes ráfagas de viento y la posible caída de granizos, que sería de corta duración.",
       "keyPoints": [
-        "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, para hoy viernes se prevé que continúen las lluvias con ocasionales tormentas eléctricas, en gran parte del territorio nacional.",
-        "Se espera un ambiente cálido a caluroso y húmedo, con temperaturas máximas de entre 25 y 30°C en el sur, centro y este de la región Oriental, mientras que en el norte de ambas regiones oscilarían…",
-        "El fenómeno esperado es de lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos, según la alerta actualizada a las 11:23 de hoy por la Dirección…",
-        "Meteorología mantiene la alerta por posibles fenómenos de tiempo severo durante este viernes, con lluvias y tormentas eléctricas en varios departamentos del país."
+        "La Dirección de Meteorología e Hidrología emitió un aviso especial en la tarde de este viernes en el cual informa que las lluvias con tormentas afectan a Asunción y 12 departamentos del país.",
+        "Se esperan fuertes ráfagas de viento y la posible caída de granizos, que sería de corta duración.",
+        "Meteorología mantiene la alerta por posibles fenómenos de tiempo severo durante este viernes, con lluvias y tormentas eléctricas en varios departamentos del país.",
+        "La Dirección de Meteorología advierte sobre precipitaciones intensas, fuertes ráfagas y posible caída de granizos en varios departamentos de ambas regiones."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,30 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Emiten nueva alerta de lluvias y tormentas para 12 departamentos, incluyendo Asunción",
+          "url": "https://www.lanacion.com.py/pais/2026/12/11/emiten-nueva-alerta-de-lluvias-y-tormentas-para-12-departamentos-incluyendo-asuncion",
+          "publishedAt": "2026-12-11T21:56:03.000Z",
+          "image": "https://www.lanacion.com.py/resizer/-B87XUEH_hYTi8Qs-nV1wV1XXz8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UARSPWEIHFHXBE4YGATZD7SRAI.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Alerta de lluvias y tormentas para Asunción y 12 departamentos del país",
+          "url": "https://www.ultimahora.com/alerta-de-lluvias-y-tormentas-para-asuncion-y-12-departamentos-del-pais",
+          "publishedAt": "2026-12-11T21:17:41.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Meteorología actualiza aviso por tormentas: Asunción y seis departamentos afectados",
+          "url": "https://www.abc.com.py/clima/2026/12/11/meteorologia-actualiza-aviso-por-tormentas-asuncion-y-seis-departamentos-afectados",
+          "publishedAt": "2026-12-11T20:55:24.000Z",
+          "image": "https://www.abc.com.py/resizer/9xs-noV1zLFeMpBP-S-2crKk9Mo=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/L23RI4JYRVAYTCTCGHNO43KXEU.jpg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -120,30 +144,64 @@
         }
       ],
       "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/09/lluvias.jpg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/fin-de-semana-con-lluvias-y-tormentas-en-gran-parte-del-pai%c2%ads"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/UARSPWEIHFHXBE4YGATZD7SRAI.jpeg?auth=a1a3d06827ea71fbde72a56004f9460ff029e02686fa81d0f5a4a63658412808&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/11/emiten-nueva-alerta-de-lluvias-y-tormentas-para-12-departamentos-incluyendo-asuncion"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
       "updatedSlot": "tarde",
-      "score": 29.7
+      "score": 29.9
     },
     {
       "id": "ev-02ae3q0",
-      "title": "Falta de agua: titular de Essap agarró la motosierra de madrugada para liberar accesos",
-      "summary": "El titular de la aguatera estatal, Luis Fernando Bernal, informó que trabajó desde la madrugada con motosierra para despejar accesos y facilitar la reposición eléctrica de la ANDE. Además reportó los barrios que siguen sin suministro y los que ya tienen agua.",
+      "title": "Essap restableció 74 % del servicio y más de 400.000 usuarios ya cuentan con energía eléctrica",
+      "summary": "Desde el Gobierno nacional se informa que los trabajos para restablecer los servicios continúan en Asunción y área metropolitana. Luis Fernando Bernal, presidente de la Essap informó que sus 15 centros de distribución ya cuentan con energía eléctrica y aseguró que el suministro de agua potable se normalizará durante la jornada de este viernes en las zonas afectadas por el temporal.",
       "keyPoints": [
+        "Desde el Gobierno nacional se informa que los trabajos para restablecer los servicios continúan en Asunción y área metropolitana.",
+        "Luis Fernando Bernal, presidente de la Essap informó que sus 15 centros de distribución ya cuentan con energía eléctrica y aseguró que el suministro de agua potable se normalizará durante la jornada de este viernes en…",
         "El titular de la aguatera estatal, Luis Fernando Bernal, informó que trabajó desde la madrugada con motosierra para despejar accesos y facilitar la reposición eléctrica de la ANDE.",
-        "Todo depende del despeje de árboles caídos en la ciudad capital."
+        "La Junta Municipal de Asunción tomó la decisión de postergar la sesión extraordinaria para la interpelación de la intendenta Soledad Núñez, prevista para este viernes, tras el fallecimiento de un funcionario de la comuna."
       ],
-      "category": "pais",
+      "category": "politica",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Essap restableció 74 % del servicio y más de 400.000 usuarios ya cuentan con energía eléctrica",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/essap-restablecio-74-del-servicio-y-mas-de-400000-usuarios-ya-cuentan-con-energia-electrica",
+          "publishedAt": "2026-12-11T22:19:51.000Z",
+          "image": "https://www.lanacion.com.py/resizer/6-GSAYybdLj2ekUC0C8lHaX1gKc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PWKRKIENRFHTFF2FU2L5XPDYG4.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Presidente de Essap asegura que hoy todos los usuarios tendrán agua",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/presidente-de-essap-asegura-que-hoy-todos-los-usuarios-tendran-agua",
+          "publishedAt": "2026-12-11T20:32:52.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FaofG1Xi9RfD75lESQYzcnAJzd0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MRBU5HWODZFLTCZ6GDFXCUMSFY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 11 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/11/ln-pm-edicion-del-11-de-diciembre",
+          "publishedAt": "2026-12-11T15:06:08.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hGJ_nRiCo-m4FhZw6FCk33fBmLg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I6CMEOJRGVHOPDY6LYLCRI5AAY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Temporal agrava dificultades de las mipymes y advierten pérdidas en diciembre",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/temporal-agrava-dificultades-de-las-mipymes-y-advierten-perdidas-en-diciembre",
+          "publishedAt": "2026-12-11T14:54:57.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ayTsI_7_b19a9aQrjHi9MnWRkvg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IVIK6IJJN5DJFPHVDG2WX2SXJ4.jpg"
+        },
         {
           "sourceId": "ultimahora",
           "sourceName": "Última Hora",
@@ -153,12 +211,44 @@
           "image": null
         },
         {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Concejales postergan interpelación a Núñez tras fallecimiento de un funcionario",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/concejales-postergan-interpelacion-a-nunez-tras-fallecimiento-de-un-funcionario",
+          "publishedAt": "2026-12-11T14:36:08.000Z",
+          "image": "https://www.lanacion.com.py/resizer/G9NKG-HByoNh95W7o75AXvxIUVw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RSBG5NUEW5F6JNXRH6P3NUN2OU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ande restableció más del 70 % del servicio eléctrico: estos son los barrios donde continúan los trabajos",
+          "url": "https://www.lanacion.com.py/pais/2026/12/11/ande-restablecio-mas-del-70-del-servicio-electrico-estos-son-los-barrios-donde-continuan-los-trabajos",
+          "publishedAt": "2026-12-11T14:08:12.000Z",
+          "image": "https://www.lanacion.com.py/resizer/TLu-2A1IfMJNvxIx_5AwO6w1Qyo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EXN6BEERYJCQBB3RRKQW4R5TCI.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Tajy: ratifican segundo juicio oral contra Miguel Prieto",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/caso-tajy-ratifican-segundo-juicio-oral-contra-miguel-prieto",
+          "publishedAt": "2026-12-11T13:24:01.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hepPH6aqc0WY69M2mL7NlebHlo4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AHPIM7LBOBF2RH2U55YIOSYQCA.jpeg"
+        },
+        {
           "sourceId": "hoy",
           "sourceName": "HOY",
           "title": "Falta de agua: titular de Essap agarró la motosierra de madrugada para liberar accesos",
           "url": "https://www.hoy.com.py/nacionales/2026/12/11/falta-de-agua-titular-de-essap-agarro-la-motosierra-de-madrugada-para-liberar-accesos",
           "publishedAt": "2026-12-11T12:30:36.855Z",
           "image": "https://www.lanacion.com.py/resizer/v2/TOK7ASY7INDM5A7WRLQEFGK5NQ.png?auth=fa16af7844e6e4771e3bacbbee671c0fb1a53686e55f93af6f8bc7b8d637128d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Interpelación a Núñez: “Hace más de 15 días acordamos la liberación de recursos para la asistencia”, dice edil",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/interpelacion-a-nunez-hace-mas-de-15-dias-aprobamos-recursos-para-la-asistencia-dice-edil",
+          "publishedAt": "2026-12-11T12:30:11.000Z",
+          "image": "https://www.lanacion.com.py/resizer/MxmfnPU-q86-FidZ-Y7h8D70euk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PAP3EABFHJEJZDDJ5ZHXWE7UXY.jpeg"
         },
         {
           "sourceId": "5dias",
@@ -250,15 +340,15 @@
         }
       ],
       "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/TOK7ASY7INDM5A7WRLQEFGK5NQ.png?auth=fa16af7844e6e4771e3bacbbee671c0fb1a53686e55f93af6f8bc7b8d637128d&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/11/falta-de-agua-titular-de-essap-agarro-la-motosierra-de-madrugada-para-liberar-accesos"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/PWKRKIENRFHTFF2FU2L5XPDYG4.jpeg?auth=a900265dde92c19a0191365e38b956492f102d490998282fef66e853a3f291d8&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/11/essap-restablecio-74-del-servicio-y-mas-de-400000-usuarios-ya-cuentan-con-energia-electrica"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
       "updatedSlot": "tarde",
-      "score": 23.59
+      "score": 23.93
     },
     {
       "id": "ev-07cdd4h",
@@ -266,9 +356,9 @@
       "summary": "En un acto realizado este viernes en el Palacio de López, el presidente de la República, Pedro Alliana, tomó juramento a Derlis Maidana como nuevo ministro de Educación y Ciencias (MEC) y a Víctor Hugo Villasboa como titular del Ministerio de Urbanismo, Vivienda y Hábitat (MUVH).",
       "keyPoints": [
         "En un acto realizado este viernes en el Palacio de López, el presidente de la República, Pedro Alliana, tomó juramento a Derlis Maidana como nuevo ministro de Educación y Ciencias (MEC) y a Víctor Hugo Villasboa…",
+        "El senador colorado cartista Derlis Maidana juró esta mañana como titular del Ministerio de Educación y Ciencias (MEC) , en reemplazo del cuestionado Luis Ramírez , quien renunció al cargo por un problema de salud …",
         "El presidente de la República, Pedro Alliana, tomó este viernes juramento en el Palacio de López al abogado Derlis Maidana como nuevo ministro de Educación y Ciencias.",
-        "El senador Silvio Ovelar señaló que Maidana realizará una buena gestión al frente de este Ministerio y representará al Senado con altura.",
-        "El ingeniero Víctor Hugo Villasboa asumió oficialmente al frente del Ministerio de Urbanismo, Vivienda y Hábitat (MUVH), tras desempeñarse como titular interino de la institución desde noviembre."
+        "El senador Silvio Ovelar señaló que Maidana realizará una buena gestión al frente de este Ministerio y representará al Senado con altura."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -276,6 +366,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Reorganización en el MEC: así queda el mapa de viceministros tras la asunción de Derlis Maidana",
+          "url": "https://www.abc.com.py/nacionales/2026/12/11/reorganizacion-en-el-mec-asi-queda-el-mapa-de-viceministros-tras-la-asuncion-de-derlis-maidana",
+          "publishedAt": "2026-12-11T20:11:21.000Z",
+          "image": "https://www.abc.com.py/resizer/F34e-y_qoncHx_Ltjcx_wtPEb3Q=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QLN3ZPWFMFFWXCAHLNTRKMI5VI.jpg"
+        },
         {
           "sourceId": "adn",
           "sourceName": "ADN Digital",
@@ -356,9 +454,9 @@
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T19:37:14.477Z",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
       "updatedSlot": "tarde",
-      "score": 20.73
+      "score": 20.76
     },
     {
       "id": "ev-03ae8gu",
@@ -457,7 +555,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T16:07:12.617Z",
       "updatedSlot": "tarde",
-      "score": 20.34
+      "score": 20.05
     },
     {
       "id": "ev-095g9om",
@@ -548,7 +646,81 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T16:07:12.617Z",
       "updatedSlot": "tarde",
-      "score": 20.28
+      "score": 19.99
+    },
+    {
+      "id": "ev-0nb9g6e",
+      "title": "Transferencias activos y pasivos de Ueno Bank se concretarían a inicios de la próxima semana",
+      "summary": "El BCP informó que las primeras transferencias de activos y pasivos de Ueno Bank se concretarían a inicios de la próxima semana, mientras evalúa siete ofertas recibidas para el segundo concurso. Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman.",
+      "keyPoints": [
+        "El BCP informó que las primeras transferencias de activos y pasivos de Ueno Bank se concretarían a inicios de la próxima semana, mientras evalúa siete ofertas recibidas para el segundo concurso.",
+        "Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Transferencias activos y pasivos de Ueno Bank se concretarían a inicios de la próxima semana",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/transferencias-activos-y-pasivos-de-ueno-bank-se-concretarian-a-inicios-de-la-proxima-semana",
+          "publishedAt": "2026-12-11T22:23:49.000Z",
+          "image": "https://www.lanacion.com.py/resizer/HVR7Yv82fMbDw68C92V7c6mFiVE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6RQL2NTVNBBBVPSLUAYQABW5KY.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Ahorristas de Ueno deberán esperar otra semana por novedades sobre sus fondos",
+          "url": "https://www.adndigital.com.py/ahorristas-de-ueno-deberan-esperar-otra-semana-por-novedades-sobre-sus-fondos",
+          "publishedAt": "2026-12-11T12:21:48.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Ahorristas de Ueno esperan su dinero y BCP recibe hasta hoy las ofertas de los bancos",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/11/ahorristas-de-ueno-esperan-su-dinero-y-bcp-recibe-hasta-las-ofertas-de-los-bancos",
+          "publishedAt": "2026-12-11T09:18:30.241Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/7UQLCG7VPJCCNBCMQCFSKRUC3A.jpg?auth=e222b5b6abdbbbbbb15b43d079807d2633e5c5a2d9b8ac062bbad6869e6d98fa&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Extienden plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/extienden-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank",
+          "publishedAt": "2026-12-11T03:06:04.000Z",
+          "image": "https://www.lanacion.com.py/resizer/0VZqBdCbEtkgSE7Lf-bXlSoAGHE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7CQVN47BUJHGLHEG4TURXUMVGU.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "BCP posterga segunda licitación de Ueno Bank que podría movilizar US$ 400 millones",
+          "url": "https://5dias.com.py/article/bcp-posterga-segunda-licitacin-de-ueno-bank-que-podra-movilizar-us-400-millones",
+          "publishedAt": "2026-12-10T19:58:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/BCPFront_20260630_112930.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/10/bcp-extiende-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank",
+          "publishedAt": "2026-12-10T17:05:12.000Z",
+          "image": "https://www.lanacion.com.py/resizer/_uI2XlAVw1IIyQQZLGAET7dh23U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CQUH4QMFO5BMLPG5FYJER2VB4E.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/6RQL2NTVNBBBVPSLUAYQABW5KY.jpg?auth=ca4f2039ceb3a1e1ff7b3fcd33d0c734081da8cbc869502b8a53733e73c4ffe2&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/11/transferencias-activos-y-pasivos-de-ueno-bank-se-concretarian-a-inicios-de-la-proxima-semana"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
+      "updatedSlot": "tarde",
+      "score": 17.94
     },
     {
       "id": "ev-0m1cte4",
@@ -646,82 +818,115 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T19:37:14.477Z",
       "updatedSlot": "tarde",
-      "score": 17.95
+      "score": 17.66
     },
     {
-      "id": "ev-0nb9g6e",
-      "title": "Extienden plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
-      "summary": "Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman. El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución.",
+      "id": "ev-0py2jf1",
+      "title": "Defensa despliega militares para despejar vías y facilitar la reposición eléctrica",
+      "summary": "El ministro de Defensa, Óscar González, explicó que el despliegue de 3.000 militares responde a una orden estratégica del presidente de la República para despejar las vías y facilitar el trabajo de la ANDE en la reposición del servicio eléctrico.",
       "keyPoints": [
-        "Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman.",
-        "El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución.",
-        "ASUNCIÓN- El proceso para transferir los activos y pasivos de Ueno suma una nueva demora y prolonga la incertidumbre de los ahorristas."
+        "El ministro de Defensa, Óscar González, explicó que el despliegue de 3.000 militares responde a una orden estratégica del presidente de la República para despejar las vías y facilitar el trabajo de la ANDE en la…",
+        "El presidente de la República, Pedro Alliana, anunció el refuerzo del despliegue de las Fuerzas Armadas en Asunción y el área metropolitana para colaborar con los municipios en las tareas de recuperación tras el devastador temporal.",
+        "Las Fuerzas Militares movilizaron a 1.000 efectivos para colaborar en las tareas de despeje de calles y asistencia a las zonas afectadas por el temporal del pasado 8 de diciembre.",
+        "El ministro Óscar González señaló que todas las unidades militares están desplegadas en tareas de apoyo."
       ],
-      "category": "economia",
+      "category": "politica",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
         {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Ahorristas de Ueno deberán esperar otra semana por novedades sobre sus fondos",
-          "url": "https://www.adndigital.com.py/ahorristas-de-ueno-deberan-esperar-otra-semana-por-novedades-sobre-sus-fondos",
-          "publishedAt": "2026-12-11T12:21:48.000Z",
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana moviliza a más de 1.000 militares para despejar calles y retirar árboles caídos",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/alliana-moviliza-a-mas-de-1000-militares-para-despejar-calles-y-retirar-arboles-caidos",
+          "publishedAt": "2026-12-11T13:43:05.000Z",
+          "image": "https://www.lanacion.com.py/resizer/NsBG-6cTTvXn8fiDxXVg7FEPxxA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FQX2CZNSMNC23CEE4RHVSJHAWQ.jpeg"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Defensa despliega militares para despejar vías y facilitar la reposición eléctrica",
+          "url": "https://www.npy.com.py/noticias/nacionales/defensa-despliega-militares-para-despejar-vias-y-facilitar-la-reposicion-electrica",
+          "publishedAt": "2026-12-11T13:07:10.000Z",
           "image": null
         },
         {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Ahorristas de Ueno esperan su dinero y BCP recibe hasta hoy las ofertas de los bancos",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/11/ahorristas-de-ueno-esperan-su-dinero-y-bcp-recibe-hasta-las-ofertas-de-los-bancos",
-          "publishedAt": "2026-12-11T09:18:30.241Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/7UQLCG7VPJCCNBCMQCFSKRUC3A.jpg?auth=e222b5b6abdbbbbbb15b43d079807d2633e5c5a2d9b8ac062bbad6869e6d98fa&width=1200&height=630&smart=true"
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Fuerzas Militares movilizan a 1.000 efectivos para acelerar la recuperación tras el temporal",
+          "url": "https://elnacional.com.py/politica/fuerzas-militares-movilizan-1000-efectivos-acelerar-recuperacion-tras-temporal-n116584",
+          "publishedAt": "2026-12-11T12:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1becf5cd101.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "SEN intensifica asistencia a familias afectadas por inundaciones",
+          "url": "https://elnacional.com.py/nacionales/sen-intensifica-asistencia-familias-afectadas-inundaciones-n116568",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1ae33c2dc3e.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Extienden plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/extienden-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank",
-          "publishedAt": "2026-12-11T03:06:04.000Z",
-          "image": "https://www.lanacion.com.py/resizer/0VZqBdCbEtkgSE7Lf-bXlSoAGHE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7CQVN47BUJHGLHEG4TURXUMVGU.jpg"
+          "title": "Defensa asegura capacidad logística para asistencia",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/defensa-asegura-capacidad-logistica-para-asistencia",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/m9zXIkfW4RC6U1EqSROCQButX4U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2KON4XTVYBEN7LFODTMRTE5GP4.jpg"
         },
         {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "BCP posterga segunda licitación de Ueno Bank que podría movilizar US$ 400 millones",
-          "url": "https://5dias.com.py/article/bcp-posterga-segunda-licitacin-de-ueno-bank-que-podra-movilizar-us-400-millones",
-          "publishedAt": "2026-12-10T19:58:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/BCPFront_20260630_112930.jpg"
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ministro de la SEN asegura que no asistirán a quienes no estén en refugios habilitados por la municipalidad",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/ministro-de-la-sen-asegura-que-no-asistiran-a-quienes-no-esten-en-refugios-habilitados-por-la-municipalidad",
+          "publishedAt": "2026-12-10T22:56:32.000Z",
+          "image": "https://www.abc.com.py/resizer/wjtDSJTLiUlQdLD4QN2OYhYM8pM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/R6HY742UWFBGDBOLBCY4YD5EJ4.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/10/bcp-extiende-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank",
-          "publishedAt": "2026-12-10T17:05:12.000Z",
-          "image": "https://www.lanacion.com.py/resizer/_uI2XlAVw1IIyQQZLGAET7dh23U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CQUH4QMFO5BMLPG5FYJER2VB4E.jpg"
+          "title": "SEN garantiza recursos para asistir a familias afectadas por la crecida",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/sen-garantiza-recursos-para-asistir-a-familias-afectadas-por-la-crecida",
+          "publishedAt": "2026-12-10T22:26:21.000Z",
+          "image": "https://www.lanacion.com.py/resizer/qqioT20eo13c4TPx2tOTavIj6Ws=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IVJ66JLUORAAXD55IV53VBICQA.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Temporal y crecida del río: Defensa garantiza capacidad logística para asistir a damnificados",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/temporal-y-crecida-del-rio-defensa-garantiza-capacidad-logistica-para-asistir-a-damnificados",
+          "publishedAt": "2026-12-10T19:00:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/NsBG-6cTTvXn8fiDxXVg7FEPxxA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FQX2CZNSMNC23CEE4RHVSJHAWQ.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "SEN asiste a más de 6.000 familias ante inundaciones y dispone de G. 84.000 millones",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/sen-asiste-a-mas-de-6000-familias-ante-inundaciones-y-dispone-de-g-84000-millones",
+          "publishedAt": "2026-12-10T14:40:40.000Z",
+          "image": "https://www.lanacion.com.py/resizer/3V-LZEFqoPD_Jo0V-lKVVOaq_TI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JNK2JWEWABFL7KEXOAPX5BNPJI.jpeg"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/7CQVN47BUJHGLHEG4TURXUMVGU.jpg?auth=6618b84747a9ab525c3383822893f9de60b06506ff3e9194498eb60790e0e145&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/FQX2CZNSMNC23CEE4RHVSJHAWQ.jpeg?auth=6a3aa7d771b04add1c8149993b3293ab401177be44c93573af7d06d57aa61915&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/extienden-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank"
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/11/alliana-moviliza-a-mas-de-1000-militares-para-despejar-calles-y-retirar-arboles-caidos"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
       "updatedSlot": "tarde",
-      "score": 17.4
+      "score": 17.22
     },
     {
       "id": "ev-1ulcj98",
-      "title": "El plan de Cerro Porteño para destrabar la vuelta de Óscar y Ángel Romero",
-      "summary": "La dirigencia cerrista contempla una alternativa financiera para resolver sus compromisos económicos. Los mellizos nunca pudieron despuntar en Huracán y Boca Juniors. Los reclamos involucran transferencias, compromisos contractuales y obligaciones económicas.",
+      "title": "Olimpia y Cerro Porteño encaran el mercado de pases con inhibiciones de FIFA",
+      "summary": "La ventana de transferencias encuentra a Olimpia y Cerro Porteño con obligaciones en el plano internacional. Ambos colosos, de Para Uno y Barrio Obrero figuran actualmente en el registro de clubes inhibidos por la FIFA , una medida que les impide inscribir nuevos refuerzos mientras no regularicen sus compromisos financieros pendientes.",
       "keyPoints": [
-        "La dirigencia cerrista contempla una alternativa financiera para resolver sus compromisos económicos.",
-        "Los mellizos nunca pudieron despuntar en Huracán y Boca Juniors.",
+        "La ventana de transferencias encuentra a Olimpia y Cerro Porteño con obligaciones en el plano internacional.",
+        "La dirigencia franjeada deberá resolver dos expedientes económicos si pretende volver a fichar jugadores.",
         "Los reclamos involucran transferencias, compromisos contractuales y obligaciones económicas."
       ],
       "category": "deportes",
@@ -731,12 +936,28 @@
       "model": null,
       "sources": [
         {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Olimpia y Cerro Porteño encaran el mercado de pases con inhibiciones de FIFA",
+          "url": "https://www.abc.com.py/deportes/futbol/2026/12/11/olimpia-y-cerro-porteno-encaran-el-mercado-de-pases-con-inhibiciones-de-fifa",
+          "publishedAt": "2026-12-11T21:26:08.000Z",
+          "image": "https://www.abc.com.py/resizer/gPou9ttsKuPfF2NC8KcNYiuQr8g=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/S5EHW4LGPZHITG526NLZLVONNI.jpeg"
+        },
+        {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
           "title": "El plan de Cerro Porteño para destrabar la vuelta de Óscar y Ángel Romero",
           "url": "https://elnacional.com.py/deportes/el-plan-cerro-porteno-destrabar-vuelta-oscar-angel-romero-n116632",
           "publishedAt": "2026-12-11T19:05:00.000Z",
           "image": "https://statics.elnacional.com.py/2025/12/69553dbb5a487.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Olimpia tiene dos inhibiciones en la FIFA",
+          "url": "https://elnacional.com.py/deportes/olimpia-tiene-dos-inhibiciones-fifa-n116630",
+          "publishedAt": "2026-12-11T18:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1c4495e92c3.webp"
         },
         {
           "sourceId": "elnacional",
@@ -764,15 +985,15 @@
         }
       ],
       "image": {
-        "url": "https://statics.elnacional.com.py/2025/12/69553dbb5a487.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/deportes/el-plan-cerro-porteno-destrabar-vuelta-oscar-angel-romero-n116632"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/S5EHW4LGPZHITG526NLZLVONNI.jpeg?auth=93941c35fb614f80795f194c1c63fb830bb53be852d8ebcc23b8f0215d0c3217&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/deportes/futbol/2026/12/11/olimpia-y-cerro-porteno-encaran-el-mercado-de-pases-con-inhibiciones-de-fifa"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T19:37:14.477Z",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
       "updatedSlot": "tarde",
-      "score": 14.96
+      "score": 14.86
     },
     {
       "id": "ev-15lgecv",
@@ -872,83 +1093,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T16:07:12.617Z",
       "updatedSlot": "tarde",
-      "score": 14.62
-    },
-    {
-      "id": "ev-0py2jf1",
-      "title": "SEN intensifica asistencia a familias afectadas por inundaciones",
-      "summary": "La asistencia contempla la distribución de kits de alimentos, colchones, chapas de zinc, terciadas, puntales y otros insumos esenciales. La Secretaría de Emergencia Nacional sigue con la asistencia a familias desplazadas por la crecida del río. El ministro de Defensa, Óscar González aseguró que las Fuerzas Armadas cuentan con la capacidad logística y presupuestaria para asistir a todas las familias afectadas por la emergencia a causa del fenómeno El Niño.",
-      "keyPoints": [
-        "La asistencia contempla la distribución de kits de alimentos, colchones, chapas de zinc, terciadas, puntales y otros insumos esenciales.",
-        "La Secretaría de Emergencia Nacional sigue con la asistencia a familias desplazadas por la crecida del río.",
-        "El ministro de Defensa, Óscar González aseguró que las Fuerzas Armadas cuentan con la capacidad logística y presupuestaria para asistir a todas las familias afectadas por la emergencia a causa del fenómeno El Niño.",
-        "De acuerdo con los datos proporcionados por el ministro de la SEN, Arsenio Zárate, hasta el 4 de diciembre se había brindado asistencia a más de 6.000 familias."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "SEN intensifica asistencia a familias afectadas por inundaciones",
-          "url": "https://elnacional.com.py/nacionales/sen-intensifica-asistencia-familias-afectadas-inundaciones-n116568",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b1ae33c2dc3e.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Defensa asegura capacidad logística para asistencia",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/defensa-asegura-capacidad-logistica-para-asistencia",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/m9zXIkfW4RC6U1EqSROCQButX4U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2KON4XTVYBEN7LFODTMRTE5GP4.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Ministro de la SEN asegura que no asistirán a quienes no estén en refugios habilitados por la municipalidad",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/ministro-de-la-sen-asegura-que-no-asistiran-a-quienes-no-esten-en-refugios-habilitados-por-la-municipalidad",
-          "publishedAt": "2026-12-10T22:56:32.000Z",
-          "image": "https://www.abc.com.py/resizer/wjtDSJTLiUlQdLD4QN2OYhYM8pM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/R6HY742UWFBGDBOLBCY4YD5EJ4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "SEN garantiza recursos para asistir a familias afectadas por la crecida",
-          "url": "https://www.lanacion.com.py/politica/2026/12/10/sen-garantiza-recursos-para-asistir-a-familias-afectadas-por-la-crecida",
-          "publishedAt": "2026-12-10T22:26:21.000Z",
-          "image": "https://www.lanacion.com.py/resizer/qqioT20eo13c4TPx2tOTavIj6Ws=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IVJ66JLUORAAXD55IV53VBICQA.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Temporal y crecida del río: Defensa garantiza capacidad logística para asistir a damnificados",
-          "url": "https://www.lanacion.com.py/politica/2026/12/10/temporal-y-crecida-del-rio-defensa-garantiza-capacidad-logistica-para-asistir-a-damnificados",
-          "publishedAt": "2026-12-10T19:00:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/NsBG-6cTTvXn8fiDxXVg7FEPxxA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FQX2CZNSMNC23CEE4RHVSJHAWQ.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "SEN asiste a más de 6.000 familias ante inundaciones y dispone de G. 84.000 millones",
-          "url": "https://www.lanacion.com.py/pais/2026/12/10/sen-asiste-a-mas-de-6000-familias-ante-inundaciones-y-dispone-de-g-84000-millones",
-          "publishedAt": "2026-12-10T14:40:40.000Z",
-          "image": "https://www.lanacion.com.py/resizer/3V-LZEFqoPD_Jo0V-lKVVOaq_TI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JNK2JWEWABFL7KEXOAPX5BNPJI.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b1ae33c2dc3e.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/sen-intensifica-asistencia-familias-afectadas-inundaciones-n116568"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T09:50:08.313Z",
-      "updatedSlot": "manana",
-      "score": 14.11
+      "score": 14.33
     },
     {
       "id": "ev-100tuy0",
@@ -1008,7 +1153,91 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 13.62
+      "score": 13.33
+    },
+    {
+      "id": "ev-13b9veq",
+      "title": "Eduardo Delmás lidera la convocatoria de la Albirroja Sub 20",
+      "summary": "El seleccionador Antolín Alcaraz dio a conocer la nómina de futbolistas convocados para iniciar la pretemporada de la selección paraguaya Sub 20 en el Centro de Alto Rendimiento Deportivo de Ypané (CARDE), con miras al Campeonato Sudamericano de la categoría, que se disputará del 22 de enero al 7 de febrero de 2027, en Colombia.",
+      "keyPoints": [
+        "El seleccionador Antolín Alcaraz dio a conocer la nómina de futbolistas convocados para iniciar la pretemporada de la selección paraguaya Sub 20 en el Centro de Alto Rendimiento Deportivo de Ypané (CARDE), con miras al Campeonato…",
+        "La Albirroja jugará el próximo mes el torneo en Colombia."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Eduardo Delmás lidera la convocatoria de la Albirroja Sub 20",
+          "url": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/12/11/eduardo-delmas-lidera-la-convocatoria-de-la-albirroja-sub-20",
+          "publishedAt": "2026-12-11T22:15:22.000Z",
+          "image": "https://www.abc.com.py/resizer/7GdaK30iUNa07gbXWt58KrcnP9o=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/JL3PK6WOUREPNA4ZHHMB2GOI44.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "La sub-20 inició su pretemporada",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/la-sub-20-inicio-su-pretemporada",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Q_hCHUKeOsHRsLwx_--9NNT_Wf0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LYXTVSRY4REXLH7EIGF5KVPZGA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/JL3PK6WOUREPNA4ZHHMB2GOI44.jpg?auth=f7ecbdbbbf527eda780daa9abe431f1deac7db58be02474b472fa1ab6bbfd0a7&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/12/11/eduardo-delmas-lidera-la-convocatoria-de-la-albirroja-sub-20"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
+      "updatedSlot": "tarde",
+      "score": 9.93
+    },
+    {
+      "id": "ev-0n4zh0n",
+      "title": "¡Derlis, afuera del Olimpia!",
+      "summary": "El DT Pablo Sánchez se lo comunicó personalmente. Braian Romero y Sebastián Ferreira, los otros que no siguen. El entrenador franjeado reconoció el peso de uno de los referentes en la historia reciente del club.",
+      "keyPoints": [
+        "El DT Pablo Sánchez se lo comunicó personalmente.",
+        "El entrenador franjeado reconoció el peso de uno de los referentes en la historia reciente del club."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Olimpia: Vitamina Sánchez habló del caso Derlis González",
+          "url": "https://elnacional.com.py/deportes/olimpia-vitamina-sanchez-hablo-caso-derlis-gonzalez-n116634",
+          "publishedAt": "2026-12-11T19:50:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/04/67f0430e09988.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "¡Derlis, afuera del Olimpia!",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/derlis-afuera-del-olimpia",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/znZA2fWto6wgmdTnBzPLr-zr7Y8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/S5BYEY7LBRGCHFEUMOYOK4AJKU.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/S5BYEY7LBRGCHFEUMOYOK4AJKU.jpg?auth=67865f96f3942d263fae0caec09756ce378cc67445a87373ebffe965bcc15ee2&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/derlis-afuera-del-olimpia"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T23:07:10.959Z",
+      "updatedSlot": "tarde",
+      "score": 9.73
     },
     {
       "id": "ev-1mllntu",
@@ -1059,7 +1288,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-1ohqm4z",
@@ -1110,7 +1339,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-1e38v7b",
@@ -1161,7 +1390,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-0y8nig4",
@@ -1212,7 +1441,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.53
+      "score": 9.24
     },
     {
       "id": "ev-1c5x39p",
@@ -1305,7 +1534,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
     },
     {
       "id": "ev-0d85hip",
@@ -1405,7 +1634,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 8.55
+      "score": 8.25
     },
     {
       "id": "ev-1644kaq",
@@ -1443,7 +1672,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 8.53
+      "score": 8.24
     },
     {
       "id": "ev-08xmcyo",
@@ -1501,7 +1730,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T16:07:12.617Z",
       "updatedSlot": "tarde",
-      "score": 8.45
+      "score": 8.15
     },
     {
       "id": "ev-0om57io",
@@ -1543,7 +1772,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 8.11
+      "score": 8
     },
     {
       "id": "ev-1anb2uo",
@@ -1594,7 +1823,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T19:37:14.477Z",
       "updatedSlot": "tarde",
-      "score": 7.82
+      "score": 7.53
     },
     {
       "id": "ev-1k79nyy",
@@ -1636,7 +1865,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.84
+      "score": 5.55
     },
     {
       "id": "ev-1xw4nue",
@@ -1674,7 +1903,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.83
+      "score": 5.54
     },
     {
       "id": "ev-15m27c4",
@@ -1716,7 +1945,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.63
+      "score": 5.34
     },
     {
       "id": "ev-1b24gj4",
@@ -1758,7 +1987,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-06bdb12",
@@ -1800,7 +2029,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-0y5ehsw",
@@ -1842,7 +2071,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-0u6g00v",
@@ -1884,7 +2113,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-0o0g73b",
@@ -1926,7 +2155,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-07dk2qa",
@@ -1955,7 +2184,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.75
+      "score": 4.46
     },
     {
       "id": "ev-1jxjchp",
@@ -1984,7 +2213,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0pmdp3s",
@@ -2017,7 +2246,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-15k15ls",
@@ -2050,7 +2279,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-16dm8um",
@@ -2083,7 +2312,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0yiw3zz",
@@ -2116,7 +2345,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-1ytowr6",
@@ -2149,7 +2378,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0dbczeo",
@@ -2178,7 +2407,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.66
+      "score": 4.37
     },
     {
       "id": "ev-0n0u9x4",
@@ -2211,40 +2440,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.62
-    },
-    {
-      "id": "ev-0n4zh0n",
-      "title": "¡Derlis, afuera del Olimpia!",
-      "summary": "El DT Pablo Sánchez se lo comunicó personalmente. Braian Romero y Sebastián Ferreira, los otros que no siguen.",
-      "keyPoints": [
-        "El DT Pablo Sánchez se lo comunicó personalmente."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "¡Derlis, afuera del Olimpia!",
-          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/derlis-afuera-del-olimpia",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/znZA2fWto6wgmdTnBzPLr-zr7Y8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/S5BYEY7LBRGCHFEUMOYOK4AJKU.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/S5BYEY7LBRGCHFEUMOYOK4AJKU.jpg?auth=67865f96f3942d263fae0caec09756ce378cc67445a87373ebffe965bcc15ee2&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/derlis-afuera-del-olimpia"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-0ddxbj3",
@@ -2273,7 +2469,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-03a5n1h",
@@ -2306,40 +2502,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.62
-    },
-    {
-      "id": "ev-13b9veq",
-      "title": "La sub-20 inició su pretemporada",
-      "summary": "La Albirroja jugará el próximo mes el torneo en Colombia.",
-      "keyPoints": [
-        "La Albirroja jugará el próximo mes el torneo en Colombia."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "La sub-20 inició su pretemporada",
-          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/la-sub-20-inicio-su-pretemporada",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Q_hCHUKeOsHRsLwx_--9NNT_Wf0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LYXTVSRY4REXLH7EIGF5KVPZGA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/LYXTVSRY4REXLH7EIGF5KVPZGA.jpg?auth=611131ba98292ad157d82d2ece15fa8cbe134e0adea780667afc5b36990afe8b&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/11/la-sub-20-inicio-su-pretemporada"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1ult0xv",
@@ -2368,7 +2531,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.55
+      "score": 4.26
     },
     {
       "id": "ev-17xkgg8",
@@ -2397,7 +2560,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-1458jrk",
@@ -2430,7 +2593,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.1
+      "score": 4
     },
     {
       "id": "ev-1cw1b5z",
@@ -2501,7 +2664,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 3.48
+      "score": 3.19
     },
     {
       "id": "ev-0own874",
@@ -2530,7 +2693,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 2.36
+      "score": 2.07
     },
     {
       "id": "ev-0jbcyls",
@@ -2594,6 +2757,13 @@
       "added": 0,
       "updated": 4,
       "candidates": 7
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-11T23:07:10.959Z",
+      "added": 0,
+      "updated": 8,
+      "candidates": 12
     }
   ]
 }
