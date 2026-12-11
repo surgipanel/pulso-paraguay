@@ -1,20 +1,20 @@
 {
   "date": "2026-12-11",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-11T09:50:08.313Z",
+  "generatedAt": "2026-12-11T16:07:12.617Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-1sdhpxa",
-      "title": "Persisten las lluvias y tormentas eléctricas en gran parte del país",
-      "summary": "Meteorología mantiene la alerta por posibles fenómenos de tiempo severo durante este viernes, con lluvias y tormentas eléctricas en varios departamentos del país. Hoy, viernes, durante toda la jornada se anuncian precipitaciones y tormentas eléctricas. Las mismas condiciones se pronostican para mañana, el domingo y el lunes.",
+      "title": "Fin de semana con lluvias y tormentas en gran parte del paí­s",
+      "summary": "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, para hoy viernes se prevé que continúen las lluvias con ocasionales tormentas eléctricas, en gran parte del territorio nacional. No se descarta la ocurrencia de fenómenos de tiempo severo en forma puntual.",
       "keyPoints": [
-        "Meteorología mantiene la alerta por posibles fenómenos de tiempo severo durante este viernes, con lluvias y tormentas eléctricas en varios departamentos del país.",
-        "Hoy, viernes, durante toda la jornada se anuncian precipitaciones y tormentas eléctricas.",
-        "La Dirección de Meteorología informó que este viernes nuevamente el tiempo se presentará inestable, con lluvias y tormentas eléctricas moderadas a fuertes.",
-        "En su pronóstico de este viernes, la Dirección de Meteorología e Hidrología anticipa una jornada cálida y húmeda con cielos mayormente nublados, vientos variables, lluvias dispersas y ocasionales tormentas eléctricas en la mayor parte del territorio…"
+        "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, para hoy viernes se prevé que continúen las lluvias con ocasionales tormentas eléctricas, en gran parte del territorio nacional.",
+        "Se espera un ambiente cálido a caluroso y húmedo, con temperaturas máximas de entre 25 y 30°C en el sur, centro y este de la región Oriental, mientras que en el norte de ambas regiones oscilarían…",
+        "El fenómeno esperado es de lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos, según la alerta actualizada a las 11:23 de hoy por la Dirección…",
+        "Meteorología mantiene la alerta por posibles fenómenos de tiempo severo durante este viernes, con lluvias y tormentas eléctricas en varios departamentos del país."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,54 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alerta de tormentas para casi todo el país",
+          "url": "https://www.abc.com.py/clima/2026/12/11/alerta-de-tormentas-para-casi-todo-el-pais",
+          "publishedAt": "2026-12-11T15:59:57.000Z",
+          "image": "https://www.abc.com.py/resizer/goIVQgMhf0yrYePougf_Vg3Twac=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CBJ3DA7HDNHPXIYSAYX3QC5IDQ.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Nuevas tormentas severas ponen en alerta a gran parte del país",
+          "url": "https://elnacional.com.py/nacionales/nuevas-tormentas-severas-ponen-alerta-gran-parte-pais-n116593",
+          "publishedAt": "2026-12-11T13:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/02/68316da8dacd63f7c4e32af840504528.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Clima en Paraguay: Fin de semana con lluvias y tormentas en gran parte del paí­s",
+          "url": "https://elnacional.com.py/nacionales/clima-paraguay-fin-semana-lluvias-tormentas-gran-parte-pais-n116576",
+          "publishedAt": "2026-12-11T10:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6ada0518d3268.webp"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Meteorología emite alerta meteorológica que afecta a varios departamentos",
+          "url": "https://www.adndigital.com.py/meteorologia-emite-alerta-meteorologica-que-afecta-a-varios-departamentos",
+          "publishedAt": "2026-12-11T10:09:31.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/ch-13-20261211-092020.png"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Fin de semana con lluvias y tormentas en gran parte del paí­s",
+          "url": "https://www.adndigital.com.py/fin-de-semana-con-lluvias-y-tormentas-en-gran-parte-del-pai%c2%ads",
+          "publishedAt": "2026-12-11T10:03:50.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/09/lluvias.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Siguen las lluvias este viernes en Asunción y gran parte del país",
+          "url": "https://www.lanacion.com.py/pais/2026/12/11/siguen-las-lluvias-este-viernes-en-asuncion-y-gran-parte-del-pais",
+          "publishedAt": "2026-12-11T09:47:24.000Z",
+          "image": "https://www.lanacion.com.py/resizer/4sM-TkBm4M1RZsQNYNZgmV5qqvM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5SVIUW346NC43PY7RNDFXJ2DHY.jpeg"
+        },
         {
           "sourceId": "npy",
           "sourceName": "NPY",
@@ -72,100 +120,23 @@
         }
       ],
       "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/H2DZIRKQZZEZXBDRDDQVR7VFQM.jpeg?auth=9a81c25aff2d19914802d57b22d1be2652e1091638f8bfff4cbc251dfe765418&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/11/lluvias-y-tormentas-de-aqui-hasta-el-lunes"
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/09/lluvias.jpg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/fin-de-semana-con-lluvias-y-tormentas-en-gran-parte-del-pai%c2%ads"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T09:50:08.313Z",
-      "updatedSlot": "manana",
-      "score": 20.98
-    },
-    {
-      "id": "ev-0m1cte4",
-      "title": "Teletón 2026",
-      "summary": "Viernes 11 y sábado 12 de diciembre. LN Spotify: Apple Podcast: ingrese aquí . Soundcloud: ABC Cardinal 730 AM · 11 12 2026 Madrugada Abc Titulares de Abc Edición Impresa: aquí .",
-      "keyPoints": [
-        "Viernes 11 y sábado 12 de diciembre.",
-        "LN",
-        "Spotify: Apple Podcast: ingrese aquí ."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Diario ABC Color: Resumen de los títulos principales del 11 de Diciembre de 2026",
-          "url": "https://www.abc.com.py/podcast-radio-abc-cardinal-730-am/2026/12/11/diario-abc-color-resumen-de-los-titulos-principales-del-11-de-diciembre-de-2026",
-          "publishedAt": "2026-12-11T08:42:20.000Z",
-          "image": "https://www.abc.com.py/resizer/qxwEpws6kAsJfFsfaPYJAr1QuyA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/DESUDTW47VEPZHURH6IIVBEZ6M.jpeg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Teletón “La rehabilitación de los niños no puede parar”",
-          "url": "https://www.ultimahora.com/teleton-la-rehabilitacion-de-los-ninos-no-puede-parar",
-          "publishedAt": "2026-12-11T07:00:00.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Edición impresa, 11 de diciembre de 2026",
-          "url": "https://www.lanacion.com.py/tapa/2026/12/11/edicion-impresa-11-de-diciembre-de-2026",
-          "publishedAt": "2026-12-11T03:19:53.000Z",
-          "image": "https://www.lanacion.com.py/resizer/SL2cyGXxtUFv0zsqtYYJdQ0zU2s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YM4IYGLASRCFZDO3IYVIFETSSU.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Teletón 2026 arranca este viernes con 28 horas de solidaridad",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/teleton-2026-arranca-este-viernes-con-28-horas-de-solidaridad",
-          "publishedAt": "2026-12-11T00:57:49.000Z",
-          "image": "https://www.abc.com.py/resizer/3MXiLGxvqh98LNP2p2mc0BWUE_8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/RQXKMTJHZRGVPCR3GTFGRKSHUM.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Teletón 2026: “La rehabilitación de los niños no puede parar”",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/teleton-manana-y-el-sabado-es-la-maraton-solidaria",
-          "publishedAt": "2026-12-10T22:16:07.000Z",
-          "image": "https://www.abc.com.py/resizer/ezHPVD63pYCsq9Ul1Ee5Ehdl64E=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/L6AY37AQHJH2HEMUTADGR7ZSIE.jpg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "Teletón 2026",
-          "url": "https://www.telefuturo.com.py/teleton-2026-1",
-          "publishedAt": "2026-12-10T16:56:28.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/DESUDTW47VEPZHURH6IIVBEZ6M.jpeg?auth=129a4735c20fc648feb3931eda4528bb38700de1543a7fcd6d2c2eec96e23a22&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/podcast-radio-abc-cardinal-730-am/2026/12/11/diario-abc-color-resumen-de-los-titulos-principales-del-11-de-diciembre-de-2026"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T09:50:08.313Z",
-      "updatedSlot": "manana",
-      "score": 17.91
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 29.99
     },
     {
       "id": "ev-02ae3q0",
-      "title": "Essap informa que 34 barrios de Asunción y área metropolitana siguen sin agua tras el temporal",
-      "summary": "Todo depende del despeje de árboles caídos en la ciudad capital. La Empresa de Servicios Sanitarios del Paraguay (Essap) informó que cinco centros de distribución ya se encuentran operativos, lo que permite avanzar en la recuperación gradual del suministro de agua potable en Asunción y Central.",
+      "title": "Falta de agua: titular de Essap agarró la motosierra de madrugada para liberar accesos",
+      "summary": "El titular de la aguatera estatal, Luis Fernando Bernal, informó que trabajó desde la madrugada con motosierra para despejar accesos y facilitar la reposición eléctrica de la ANDE. Además reportó los barrios que siguen sin suministro y los que ya tienen agua.",
       "keyPoints": [
-        "Todo depende del despeje de árboles caídos en la ciudad capital.",
-        "La Empresa de Servicios Sanitarios del Paraguay (Essap) informó que cinco centros de distribución ya se encuentran operativos, lo que permite avanzar en la recuperación gradual del suministro de agua potable en Asunción y Central.",
-        "Unos 165 barrios del área metropolitana recuperaron el suministro tras el temporal del 8 de diciembre.",
-        "Aunque la planta de tratamiento de Viñas Cué ya opera con normalidad, varios centros de distribución continúan sin energía y mantienen afectados a barrios de Asunción y ciudades de Central."
+        "El titular de la aguatera estatal, Luis Fernando Bernal, informó que trabajó desde la madrugada con motosierra para despejar accesos y facilitar la reposición eléctrica de la ANDE.",
+        "Todo depende del despeje de árboles caídos en la ciudad capital."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -173,6 +144,22 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Unos 3.000 militares salen a las calles a despejar arboles caídos tras temporal",
+          "url": "https://www.ultimahora.com/unos-3-000-militares-salen-a-las-calles-a-despejar-arboles-caidos-tras-temporal",
+          "publishedAt": "2026-12-11T14:38:54.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Falta de agua: titular de Essap agarró la motosierra de madrugada para liberar accesos",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/11/falta-de-agua-titular-de-essap-agarro-la-motosierra-de-madrugada-para-liberar-accesos",
+          "publishedAt": "2026-12-11T12:30:36.855Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/TOK7ASY7INDM5A7WRLQEFGK5NQ.png?auth=fa16af7844e6e4771e3bacbbee671c0fb1a53686e55f93af6f8bc7b8d637128d&width=1200&height=630&smart=true"
+        },
         {
           "sourceId": "5dias",
           "sourceName": "5Días",
@@ -263,32 +250,138 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/NEQVUKDXN5DZDHALJWB5YKRKMM.jpg?auth=6680646f98a96e47c1955c9c0aa3fb96a4b8ebaa9066ae0c7f001d4b435f4247&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/10/essap-informa-que-34-barrios-de-asuncion-y-area-metropolitana-siguen-sin-agua-tras-el-temporal"
+        "url": "https://www.lanacion.com.py/resizer/v2/TOK7ASY7INDM5A7WRLQEFGK5NQ.png?auth=fa16af7844e6e4771e3bacbbee671c0fb1a53686e55f93af6f8bc7b8d637128d&width=1200&height=630&smart=true",
+        "credit": "HOY",
+        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/11/falta-de-agua-titular-de-essap-agarro-la-motosierra-de-madrugada-para-liberar-accesos"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T09:50:08.313Z",
-      "updatedSlot": "manana",
-      "score": 17.69
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 23.88
     },
     {
-      "id": "ev-095g9om",
-      "title": "El papa León XIV expresa su solidaridad con Paraguay ante la emergencia por el temporal",
-      "summary": "El papa León XIV hizo llegar su oración, consuelo y solidaridad al pueblo paraguayo ante la emergencia provocada por el violento temporal del pasado 8 de diciembre, que dejó víctimas mortales, numerosos damnificados y severos daños en distintos puntos del país.",
+      "id": "ev-03ae8gu",
+      "title": "Alliana ordena a ministros e instituciones poner vehículos y funcionarios a disposición de la ANDE",
+      "summary": "A través de una circular emitida el jueves, el presidente de la República, Pedro Alliana, dispuso que todos los ministerios y las instituciones públicas faciliten de manera inmediata sus móviles, maquinarias y personal para colaborar con la ANDE en el despeje de árboles caídos y la recuperación del servicio eléctrico.",
       "keyPoints": [
-        "El papa León XIV hizo llegar su oración, consuelo y solidaridad al pueblo paraguayo ante la emergencia provocada por el violento temporal del pasado 8 de diciembre, que dejó víctimas mortales, numerosos damnificados y severos daños…",
-        "El papa León XIV expresó su cercanía al pueblo paraguayo tras el fuerte temporal que azotó la capital Asunción y varias ciudades de cinco departamentos del país dejando al menos 12 fallecidos y miles de damnificados.",
-        "El papa León XIV expresó su pesar por las consecuencias del temporal que azotó Paraguay y dejó fallecidos, miles de familias damnificadas y numerosos daños materiales.",
-        "El papa León XIV expresó este su profundo pesar y solidaridad con el pueblo paraguayo a raíz del fuerte temporal que azotó al país el pasado 8 de diciembre, y dejó un saldo de 12 personas…"
+        "A través de una circular emitida el jueves, el presidente de la República, Pedro Alliana, dispuso que todos los ministerios y las instituciones públicas faciliten de manera inmediata sus móviles, maquinarias y personal para colaborar con…",
+        "El presidente Pedro Alliana anunció que se refuerza la cantidad de cuadrillas de la Ande para restablecer el servicio de energía eléctrica en las zonas que faltan.",
+        "ASUNCIÓN- “No es momento de excusas, sino de dar soluciones”."
       ],
-      "category": "pais",
+      "category": "politica",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Alliana ordena a ministros e instituciones poner vehículos y funcionarios a disposición de la ANDE",
+          "url": "https://elnacional.com.py/politica/alliana-ordena-ministros-e-instituciones-poner-vehiculos-funcionarios-disposicion-ande-n116579",
+          "publishedAt": "2026-12-11T11:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1a9e937534c.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "“No es momento de excusas”, dice Alliana y exige acelerar la recuperación tras el temporal",
+          "url": "https://www.adndigital.com.py/no-es-momento-de-excusas-dice-alliana-y-exige-acelerar-la-recuperacion-tras-el-temporal",
+          "publishedAt": "2026-12-11T10:40:02.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-11-at-072618-1024x682.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Casi 140.000 hogares y comercios siguen sin luz, pese al 75% de reposición que anuncia la ANDE",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/casi-140000-hogares-y-comercios-siguen-sin-luz-pese-al-75-de-reposicion-que-anuncia-la-ande",
+          "publishedAt": "2026-12-11T01:42:59.000Z",
+          "image": "https://www.abc.com.py/resizer/Ei93OKry1k17TibpZyicxApI13Q=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7Z5SOMQ6FRHZ7AGPOJ4EX5GQFA.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Ñemby en emergencia: Intendente reporta que el 80% está sin luz y sin agua",
+          "url": "https://www.abc.com.py/730am/2026/12/10/audio-nemby-en-emergencia-intendente-reporta-que-el-80-esta-sin-luz-y-sin-agua",
+          "publishedAt": "2026-12-11T01:01:39.000Z",
+          "image": "https://www.abc.com.py/resizer/KXVxnN8AOVLAJRy9OBfVAKAWfmg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3OTJ32UEXZFV5CGT4J3RUKML6I.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
+          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/10/audio-intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras",
+          "publishedAt": "2026-12-11T01:00:10.000Z",
+          "image": "https://www.abc.com.py/resizer/MJcMsDMZu-TY3MXtZ9A8U11Pjyc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/OKARBTZCHRHRRP2FLMOZDAWROE.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Sin luz, sin agua y sin señal: Alliana pide disculpas y suma cuadrillas de la ANDE en Asunción y Central",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/sin-luz-sin-agua-y-sin-senal-alliana-pide-disculpas-y-suma-cuadrillas-de-la-ande-en-asuncion-y-central",
+          "publishedAt": "2026-12-10T23:45:19.000Z",
+          "image": "https://www.abc.com.py/resizer/YTmE63zDw1AiyzWVXGkYZAfljBY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HH3CBQ3U5BDI5ASB3S5FSXSK4A.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ejecutivo ordena salida de otras 40 cuadrillas de la Ande",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/ejecutivo-ordena-salida-de-otras-40-cuadrillas-de-la-ande",
+          "publishedAt": "2026-12-10T23:23:14.000Z",
+          "image": "https://www.lanacion.com.py/resizer/HDAi9q3-gi8712CCblrFmt5qhck=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PIX5AMY56NFSNJ5B4QEDJ2KD4A.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras",
+          "publishedAt": "2026-12-10T23:14:34.000Z",
+          "image": "https://www.abc.com.py/resizer/e1_PGs2OLeKvbtzz23bOuWefBI8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HT6PEV4PUBDWHHOQNLVBQEEDNI.jpg"
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Unos 290.000 clientes siguen sin energía eléctrica tras el temporal, informó el titular de la ANDE",
+          "url": "https://www.npy.com.py/noticias/nacionales/unos-290-000-clientes-siguen-sin-energia-electrica-tras-el-temporal-informo-el-titular-de-la-ande",
+          "publishedAt": "2026-12-10T11:21:59.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b1a9e937534c.jpeg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/alliana-ordena-ministros-e-instituciones-poner-vehiculos-funcionarios-disposicion-ande-n116579"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 20.63
+    },
+    {
+      "id": "ev-095g9om",
+      "title": "Alliana agradece a León XIV por “palabras de consuelo”",
+      "summary": "En el mensaje firmado por el cardenal Pietro Parolin, el pontífice envió sus condolencias a las familias, impartiendo su bendición apostólica a la nación paraguaya. El presidente Pedro Alliana agradeció las palabras del Santo Padre y sus oraciones por Paraguay.",
+      "keyPoints": [
+        "En el mensaje firmado por el cardenal Pietro Parolin, el pontífice envió sus condolencias a las familias, impartiendo su bendición apostólica a la nación paraguaya.",
+        "El presidente Pedro Alliana agradeció las palabras del Santo Padre y sus oraciones por Paraguay.",
+        "El devastador temporal que azotó a Paraguay y dejó al menos 12 fallecidos motivó un pronunciamiento del papa León XIV, quien transmitió sus condolencias a las familias de las víctimas y manifestó su cercanía con las…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "El papa León XIV expresa su pesar por la tragedia que golpeó a Paraguay",
+          "url": "https://elnacional.com.py/politica/el-papa-leon-xiv-expresa-su-pesar-tragedia-golpeo-paraguay-n116575",
+          "publishedAt": "2026-12-11T11:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b10251e63993.jpg"
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -347,25 +440,107 @@
         }
       ],
       "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/CIRH6DVLT5EVDAZH4EYMAREUNQ.jpg?auth=39c106ca3c4c47a21f368a4f21f1920af6e9f6d52557fff2d3800201b10b3bdc&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/10/el-papa-leon-xiv-expresa-su-solidaridad-con-paraguay-ante-la-emergencia-por-el-temporal"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/SSIDH2JGXNEMHHZNYXREKSWALU.jpg?auth=cb58a99b5cf99045ddf4125e1e26e348512fffd145ae9c22f74e8c96cef93f44&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/alliana-agradece-a-leon-xiv-por-palabras-de-consuelo"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 17.43
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 20.57
+    },
+    {
+      "id": "ev-0m1cte4",
+      "title": "Teletón 2026",
+      "summary": "Viernes 11 y sábado 12 de diciembre. LN Bajo la premisa de que la rehabilitación no puede esperar, la Fundación Teletón dio inicio a su gran maratón solidaria este viernes 11 de diciembre con la Mañana Unida, un espacio que convocó a todo el Paraguay a encontrarse desde la empatía y la solidaridad.",
+      "keyPoints": [
+        "Viernes 11 y sábado 12 de diciembre.",
+        "LN",
+        "Bajo la premisa de que la rehabilitación no puede esperar, la Fundación Teletón dio inicio a su gran maratón solidaria este viernes 11 de diciembre con la Mañana Unida, un espacio que convocó a todo el…"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Teletón, el Ministerio de la Niñez y el Banco de Alimentos unen voluntades para abrazar a las familias afectadas por las tormentas",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/teleton-el-ministerio-de-la-ninez-y-el-banco-de-alimentos-unen-voluntades-para-abrazar-a-las-familias-afectadas-por-las-tormentas",
+          "publishedAt": "2026-12-11T15:19:37.000Z",
+          "image": "https://www.lanacion.com.py/resizer/kV-v-OPNoG2aaH-uIo7nK4lyrh4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YI7EAF4T4VEJ3NOUHC5J2FVCEA.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Diario ABC Color: Resumen de los títulos principales del 11 de Diciembre de 2026",
+          "url": "https://www.abc.com.py/podcast-radio-abc-cardinal-730-am/2026/12/11/diario-abc-color-resumen-de-los-titulos-principales-del-11-de-diciembre-de-2026",
+          "publishedAt": "2026-12-11T08:42:20.000Z",
+          "image": "https://www.abc.com.py/resizer/qxwEpws6kAsJfFsfaPYJAr1QuyA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/DESUDTW47VEPZHURH6IIVBEZ6M.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Teletón “La rehabilitación de los niños no puede parar”",
+          "url": "https://www.ultimahora.com/teleton-la-rehabilitacion-de-los-ninos-no-puede-parar",
+          "publishedAt": "2026-12-11T07:00:00.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Edición impresa, 11 de diciembre de 2026",
+          "url": "https://www.lanacion.com.py/tapa/2026/12/11/edicion-impresa-11-de-diciembre-de-2026",
+          "publishedAt": "2026-12-11T03:19:53.000Z",
+          "image": "https://www.lanacion.com.py/resizer/SL2cyGXxtUFv0zsqtYYJdQ0zU2s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YM4IYGLASRCFZDO3IYVIFETSSU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Teletón 2026 arranca este viernes con 28 horas de solidaridad",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/teleton-2026-arranca-este-viernes-con-28-horas-de-solidaridad",
+          "publishedAt": "2026-12-11T00:57:49.000Z",
+          "image": "https://www.abc.com.py/resizer/3MXiLGxvqh98LNP2p2mc0BWUE_8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/RQXKMTJHZRGVPCR3GTFGRKSHUM.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Teletón 2026: “La rehabilitación de los niños no puede parar”",
+          "url": "https://www.abc.com.py/nacionales/2026/12/10/teleton-manana-y-el-sabado-es-la-maraton-solidaria",
+          "publishedAt": "2026-12-10T22:16:07.000Z",
+          "image": "https://www.abc.com.py/resizer/ezHPVD63pYCsq9Ul1Ee5Ehdl64E=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/L6AY37AQHJH2HEMUTADGR7ZSIE.jpg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "Teletón 2026",
+          "url": "https://www.telefuturo.com.py/teleton-2026-1",
+          "publishedAt": "2026-12-10T16:56:28.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YI7EAF4T4VEJ3NOUHC5J2FVCEA.jpeg?auth=b172b9dfb9e705cd00c1f82c664b5e584d0be8bb3585c54b22b42d3af6f5b721&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/11/teleton-el-ministerio-de-la-ninez-y-el-banco-de-alimentos-unen-voluntades-para-abrazar-a-las-familias-afectadas-por-las-tormentas"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 17.93
     },
     {
       "id": "ev-0nb9g6e",
-      "title": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
-      "summary": "El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución. La determinación se funda en los problemas generados por el ciclón que azotó Asunción y alrededores en la noche del martes último.",
+      "title": "Extienden plazo para recibir ofertas sobre activos y pasivos de Ueno Bank",
+      "summary": "Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman. El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución.",
       "keyPoints": [
-        "El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución.",
         "Por las interrupciones en servicios de energía eléctrica, internet y sistemas informáticos se resolvió prorrogar la presentación, afirman.",
-        "El Banco Central extendió hasta hoy el plazo para que los bancos y financieras presenten sus ofertas para las transferencias de activos y pasivos de Ueno.",
-        "El Banco Central del Paraguay amplió hasta el viernes 11 de diciembre el plazo para la presentación de ofertas en la segunda licitación de activos y pasivos de Ueno Bank."
+        "El Banco Central del Paraguay (BCP) informó sobre la extensión del plazo para la presentación de ofertas sobre los activos y pasivos de Ueno Bank, fallida entidad sometida a resolución.",
+        "ASUNCIÓN- El proceso para transferir los activos y pasivos de Ueno suma una nueva demora y prolonga la incertidumbre de los ahorristas."
       ],
       "category": "economia",
       "scope": "paraguay",
@@ -373,6 +548,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Ahorristas de Ueno deberán esperar otra semana por novedades sobre sus fondos",
+          "url": "https://www.adndigital.com.py/ahorristas-de-ueno-deberan-esperar-otra-semana-por-novedades-sobre-sus-fondos",
+          "publishedAt": "2026-12-11T12:21:48.000Z",
+          "image": null
+        },
         {
           "sourceId": "hoy",
           "sourceName": "HOY",
@@ -407,15 +590,191 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/CQUH4QMFO5BMLPG5FYJER2VB4E.jpg?auth=c9edc539860d97adef8c4c3ca285b946aded48622780542e4738be2a85b408d6&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/7CQVN47BUJHGLHEG4TURXUMVGU.jpg?auth=6618b84747a9ab525c3383822893f9de60b06506ff3e9194498eb60790e0e145&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/10/bcp-extiende-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank"
+        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/extienden-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank"
       },
       "firstSeenAt": "2026-12-11T06:08:19.859Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-11T09:50:08.313Z",
-      "updatedSlot": "manana",
-      "score": 14.96
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 17.69
+    },
+    {
+      "id": "ev-07cdd4h",
+      "title": "Maidana jura como titular del MEC y pone a disposición escuelas para refugios",
+      "summary": "El presidente de la República, Pedro Alliana, tomó este viernes juramento en el Palacio de López al abogado Derlis Maidana como nuevo ministro de Educación y Ciencias. En la ocasión, el senador colorado con permiso anunció que puso a disposición algunos centros educativos como refugios temporales para los damnificados por la inundaciones y el fuerte temporal registrado el 8 de diciembre que dejó como resultado un total de 12 muertos.",
+      "keyPoints": [
+        "El presidente de la República, Pedro Alliana, tomó este viernes juramento en el Palacio de López al abogado Derlis Maidana como nuevo ministro de Educación y Ciencias.",
+        "El nuevo titular del Ministerio de Educación y Ciencias (MEC) visitó ayer el Colegio Nacional Juan Ramón Dahlquist acompañado por su equipo de gestión y funcionarios de la Municipalidad de Asunción .",
+        "En la mañana de este viernes, ante la presencia del presencia del presidente de la República, Pedro Alliana, tuvo lugar el juramento de Derlis Maidana como ministro de Educación (MEC) y Víctor Hugo Villasboa como ministro…",
+        "El senador Silvio Ovelar señaló que Maidana realizará una buena gestión al frente de este Ministerio y representará al Senado con altura."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Temporal: MEC habilitará escuelas públicas como refugios para familias afectadas en Asunción",
+          "url": "https://www.abc.com.py/nacionales/2026/12/11/temporal-mec-habilitara-escuelas-publicas-como-refugios-para-familias-afectadas-en-asuncion",
+          "publishedAt": "2026-12-11T15:42:26.000Z",
+          "image": "https://www.abc.com.py/resizer/NNbb3pTsF1IFgPJZzeAFwxAJi24=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MAYZV3QPSRD4PA7W3FEV726E4M.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Maidana jura como titular del MEC y pone a disposición escuelas para refugios",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/maidana-jura-como-titular-del-mec-y-pone-a-disposicion-escuelas-para-refugios",
+          "publishedAt": "2026-12-11T15:35:19.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ceyQx8lpSh-Pvgg7432slvUzEac=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RGDOXHUIJJDNFLXBQ4LV2AQY4Q.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Derlis Maidana y Víctor Hugo Villasboa juraron como nuevos ministros del MEC y MUVH",
+          "url": "https://www.abc.com.py/nacionales/2026/12/11/derlis-maidana-y-victor-hugo-villasboa-juraron-como-nuevos-ministros-del-mec-y-muvh",
+          "publishedAt": "2026-12-11T15:32:28.000Z",
+          "image": "https://www.abc.com.py/resizer/JC2GXRsb8fqN5luS6w9ak7FQ-fg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/FMHUR6Z6URCRRI5YBCOVPA5AGE.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gobierno dispone que inmueble del MUVH sea refugio temporal ante las inundaciones",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/gobierno-dispone-que-inmueble-del-muvh-sea-refugio-temporal-ante-las-inundaciones",
+          "publishedAt": "2026-12-11T13:02:14.000Z",
+          "image": "https://www.lanacion.com.py/resizer/w6IzkSXGTH7Zmqe_1n1uBpXat3o=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JUHWLQHRSJHWLCVQ2X2N7ML3FY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Cámara Alta otorga permiso a Maidana para asumir en MEC",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/camara-alta-otorga-permiso-a-maidana-para-asumir-en-mec",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/dqTNXjqZ_csQZsb__lRfB1eciCw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/GZUFRUOBJRDOJF2RUXNZPPCP3Y.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Senado concede permiso a Derlis Maidana para asumir como ministro de Educación",
+          "url": "https://elnacional.com.py/politica/senado-concede-permiso-derlis-maidana-asumir-como-ministro-educacion-n116556",
+          "publishedAt": "2026-12-10T23:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/11/6928542d71701.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/RGDOXHUIJJDNFLXBQ4LV2AQY4Q.jpeg?auth=ac29c898a2889238372d0e2c8e95200ca51cc07aaf9aedf3093031a23caefc6e&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/11/maidana-jura-como-titular-del-mec-y-pone-a-disposicion-escuelas-para-refugios"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 14.97
+    },
+    {
+      "id": "ev-15lgecv",
+      "title": "Las seccionales se convierten en refugio para damnificados",
+      "summary": "Algunas seccionales del Partido Colorado fueron habilitadas para cumplir la función social de dar refugio a las familias de damnificados por las inundaciones y el temporal. Además, de tomar esta decisión, Horacio Cartes, titular de la ANR hizo su propia contribución con una primera donación de mil colchones y mil frazadas.",
+      "keyPoints": [
+        "Algunas seccionales del Partido Colorado fueron habilitadas para cumplir la función social de dar refugio a las familias de damnificados por las inundaciones y el temporal.",
+        "Seccionales coloradas de la zona ribereña de Asunción habilitan sus locales como refugios temporales, además de proveer alimentos y fletes, para asistir a familias damnificadas.",
+        "El expresidente de la República y actual titular de la Asociación Nacional Republicana (ANR), Horacio Cartes, se sumó a la iniciativa para ayudar a las familias damnificadas por la crecida del río Paraguay, con la entrega…",
+        "El presidente de la Asociación Nacional Republicana (ANR), Horacio Cartes, realizó las primeras donaciones en el marco de la campaña “Abrazo Solidario”."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Abrazo Solidario: “Una rápida respuesta” para las familias damnificadas por el temporal",
+          "url": "https://www.lanacion.com.py/pais/2026/12/11/abrazo-solidario-una-rapida-respuesta-para-las-familias-damnificadas-por-el-temporal",
+          "publishedAt": "2026-12-11T15:02:22.000Z",
+          "image": "https://www.lanacion.com.py/resizer/jh4cnsaYdAStgFj6jigGV7wVM4E=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BADWU4MY2FGRTFHPQVXLNMMIR4.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Presidente de la ANR dona colchones y frazadas para damnificados",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/presidente-de-la-anr-dona-colchones-y-frazadas-para-damnificados",
+          "publishedAt": "2026-12-11T11:38:54.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gpp_aOxYFSpfNe9kYaN-cZUQLgk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZDIC4GTRZFAXRKHQALLGCPH27E.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Las seccionales se convierten en refugio para damnificados",
+          "url": "https://www.adndigital.com.py/las-seccionales-se-convierten-en-refugio-para-damnificados",
+          "publishedAt": "2026-12-11T11:28:50.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/seccionales.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Seccionales coloradas reciben a los damnificados por inundaciones",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/seccionales-coloradas-reciben-a-los-damnificados-por-inundaciones",
+          "publishedAt": "2026-12-11T03:04:54.000Z",
+          "image": "https://www.lanacion.com.py/resizer/1StbsrQEkM-OiOBi1RGRrpzZYwA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VLPKJEMXBFBANP6BYIH6WP73LE.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Senado aprueba proyecto para liberar los royalties",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/senado-aprueba-proyecto-para-liberar-los-royalties",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/CXmmlZeZXbpU9mnWHFokSl2jAHA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/DBXXEGU7HBFVRDSE2DA5WJBGZY.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Seccionales coloradas funcionan como refugios para afectados por el temporal",
+          "url": "https://www.hoy.com.py/politica/2026/12/10/seccionales-coloradas-funcionan-como-refugios-para-familias-afectadas-por-el-temporal",
+          "publishedAt": "2026-12-11T00:56:47.295Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/DHDUL6ERYVAYTIXTUCREJX32LM.jpeg?auth=160d43a625c45b4ea822acc3630b76c2a1b79c1d50590864e1dc75c16b222521&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 10 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/10/ln-pm-edicion-del-10-de-diciembre",
+          "publishedAt": "2026-12-10T15:42:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XvrKYzh3jS1ihVgvcXkKQBQ3pK4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I6YVBVYNLFC23LJX4R2R73F6E4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Seccionales coloradas abren sus puertas a damnificados por inundaciones y temporal",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/seccionales-coloradas-abren-sus-puertas-a-damnificados-por-inundaciones-y-temporal",
+          "publishedAt": "2026-12-10T13:54:20.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gq90z6U3xLLkpixBqXiO-6nrLBQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISRC3ZDE7NHXTE3AGYETLJ4ZJA.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Concepción bajo agua: más familias damnificadas con el desborde del Arroyo Guazú",
+          "url": "https://www.lanacion.com.py/pais/2026/12/10/concepcion-bajo-agua-mas-familias-damnificadas-con-el-desborde-del-arroyo-guazu",
+          "publishedAt": "2026-12-10T13:53:33.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XEsXMmsMZhBrhXx_UGM2CEWuaZ4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/57H3MATLVZEVVL5S4L3P4S2POY.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/seccionales.png",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/las-seccionales-se-convierten-en-refugio-para-damnificados"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 14.91
     },
     {
       "id": "ev-0py2jf1",
@@ -491,7 +850,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 14.93
+      "score": 14.41
     },
     {
       "id": "ev-100tuy0",
@@ -551,167 +910,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 14.43
-    },
-    {
-      "id": "ev-03ae8gu",
-      "title": "AUDIO: Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
-      "summary": "ABC Cardinal 730 AM · 10 12 2026 Ancho Perfil - Sergio Estigarribia - Intendente de Villa Elisa Si bien desde la ANDE sostienen que el suministro de energía eléctrica se repuso al 70% de los clientes afectados por los cortes de energía eléctrica tras el temporal y estimó alcanzar el 90% de recuperación al cierre de la jornada, los usuarios salieron a hablar en redes sociales asegurando que, en su gran mayoría, no cuentan con el servicio de energía eléctrica restituido.",
-      "keyPoints": [
-        "ABC Cardinal 730 AM · 10 12 2026 Ancho Perfil - Sergio Estigarribia - Intendente de Villa Elisa",
-        "Si bien desde la ANDE sostienen que el suministro de energía eléctrica se repuso al 70% de los clientes afectados por los cortes de energía eléctrica tras el temporal y estimó alcanzar el 90% de recuperación…",
-        "Casi 140.000 clientes de la Administración Nacional de Electricidad (ANDE) siguen sin energía eléctrica en Asunción y el área metropolitana, más de dos días después del temporal del martes 8 de diciembre .",
-        "El presidente de la República, Pedro Alliana , anunció en la noche de este jueves que 40 cuadrillas adicionales de la Administración Nacional de Electricidad (ANDE) , provenientes del interior del país, llegarán a Asunción y…"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Casi 140.000 hogares y comercios siguen sin luz, pese al 75% de reposición que anuncia la ANDE",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/casi-140000-hogares-y-comercios-siguen-sin-luz-pese-al-75-de-reposicion-que-anuncia-la-ande",
-          "publishedAt": "2026-12-11T01:42:59.000Z",
-          "image": "https://www.abc.com.py/resizer/Ei93OKry1k17TibpZyicxApI13Q=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7Z5SOMQ6FRHZ7AGPOJ4EX5GQFA.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Ñemby en emergencia: Intendente reporta que el 80% está sin luz y sin agua",
-          "url": "https://www.abc.com.py/730am/2026/12/10/audio-nemby-en-emergencia-intendente-reporta-que-el-80-esta-sin-luz-y-sin-agua",
-          "publishedAt": "2026-12-11T01:01:39.000Z",
-          "image": "https://www.abc.com.py/resizer/KXVxnN8AOVLAJRy9OBfVAKAWfmg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3OTJ32UEXZFV5CGT4J3RUKML6I.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
-          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/10/audio-intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras",
-          "publishedAt": "2026-12-11T01:00:10.000Z",
-          "image": "https://www.abc.com.py/resizer/MJcMsDMZu-TY3MXtZ9A8U11Pjyc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/OKARBTZCHRHRRP2FLMOZDAWROE.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Sin luz, sin agua y sin señal: Alliana pide disculpas y suma cuadrillas de la ANDE en Asunción y Central",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/sin-luz-sin-agua-y-sin-senal-alliana-pide-disculpas-y-suma-cuadrillas-de-la-ande-en-asuncion-y-central",
-          "publishedAt": "2026-12-10T23:45:19.000Z",
-          "image": "https://www.abc.com.py/resizer/YTmE63zDw1AiyzWVXGkYZAfljBY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HH3CBQ3U5BDI5ASB3S5FSXSK4A.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ejecutivo ordena salida de otras 40 cuadrillas de la Ande",
-          "url": "https://www.lanacion.com.py/politica/2026/12/10/ejecutivo-ordena-salida-de-otras-40-cuadrillas-de-la-ande",
-          "publishedAt": "2026-12-10T23:23:14.000Z",
-          "image": "https://www.lanacion.com.py/resizer/HDAi9q3-gi8712CCblrFmt5qhck=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PIX5AMY56NFSNJ5B4QEDJ2KD4A.jpeg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
-          "url": "https://www.abc.com.py/nacionales/2026/12/10/intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras",
-          "publishedAt": "2026-12-10T23:14:34.000Z",
-          "image": "https://www.abc.com.py/resizer/e1_PGs2OLeKvbtzz23bOuWefBI8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HT6PEV4PUBDWHHOQNLVBQEEDNI.jpg"
-        },
-        {
-          "sourceId": "npy",
-          "sourceName": "NPY",
-          "title": "Unos 290.000 clientes siguen sin energía eléctrica tras el temporal, informó el titular de la ANDE",
-          "url": "https://www.npy.com.py/noticias/nacionales/unos-290-000-clientes-siguen-sin-energia-electrica-tras-el-temporal-informo-el-titular-de-la-ande",
-          "publishedAt": "2026-12-10T11:21:59.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/OKARBTZCHRHRRP2FLMOZDAWROE.jpg?auth=f3b54c7d3e43b0ed27fc957d721171321d8535a3a28aef678380464c1fb21921&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/730am/ancho-perfil/2026/12/10/audio-intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 14.32
-    },
-    {
-      "id": "ev-15lgecv",
-      "title": "Seccionales coloradas abren sus puertas a damnificados por inundaciones y temporal",
-      "summary": "Las seccionales de la Asociación Nacional Republicana (ANR), localizadas en la zona ribereña de la ciudad de Asunción abrieron sus puertas para asistir a las familias afectadas por las inundaciones y el fuerte temporal que azotó el pasado 8 de diciembre en varios puntos del país y que dejó como resultado un total de 12 fallecidos.",
-      "keyPoints": [
-        "Las seccionales de la Asociación Nacional Republicana (ANR), localizadas en la zona ribereña de la ciudad de Asunción abrieron sus puertas para asistir a las familias afectadas por las inundaciones y el fuerte temporal que azotó…",
-        "Seccionales coloradas de la zona ribereña de Asunción habilitan sus locales como refugios temporales, además de proveer alimentos y fletes, para asistir a familias damnificadas.",
-        "El Partido Colorado habilitó alguna de sus seccionales para brindar alojamiento y asistencia a personas afectadas por las inundaciones y el fuerte temporal.",
-        "Emergencia por temporal: Senado aprueba proyecto para liberar royalties a municipios; Sube a doce la cantidad de fallecidos tras temporal; Concepción bajo agua: más familias damnificadas con el desborde del Arroyo Guazú; Seccionales coloradas abren sus…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Seccionales coloradas reciben a los damnificados por inundaciones",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/seccionales-coloradas-reciben-a-los-damnificados-por-inundaciones",
-          "publishedAt": "2026-12-11T03:04:54.000Z",
-          "image": "https://www.lanacion.com.py/resizer/1StbsrQEkM-OiOBi1RGRrpzZYwA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VLPKJEMXBFBANP6BYIH6WP73LE.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Senado aprueba proyecto para liberar los royalties",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/senado-aprueba-proyecto-para-liberar-los-royalties",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/CXmmlZeZXbpU9mnWHFokSl2jAHA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/DBXXEGU7HBFVRDSE2DA5WJBGZY.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Seccionales coloradas funcionan como refugios para afectados por el temporal",
-          "url": "https://www.hoy.com.py/politica/2026/12/10/seccionales-coloradas-funcionan-como-refugios-para-familias-afectadas-por-el-temporal",
-          "publishedAt": "2026-12-11T00:56:47.295Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/DHDUL6ERYVAYTIXTUCREJX32LM.jpeg?auth=160d43a625c45b4ea822acc3630b76c2a1b79c1d50590864e1dc75c16b222521&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "LN PM: edición del 10 de diciembre",
-          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/10/ln-pm-edicion-del-10-de-diciembre",
-          "publishedAt": "2026-12-10T15:42:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/XvrKYzh3jS1ihVgvcXkKQBQ3pK4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I6YVBVYNLFC23LJX4R2R73F6E4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Seccionales coloradas abren sus puertas a damnificados por inundaciones y temporal",
-          "url": "https://www.lanacion.com.py/politica/2026/12/10/seccionales-coloradas-abren-sus-puertas-a-damnificados-por-inundaciones-y-temporal",
-          "publishedAt": "2026-12-10T13:54:20.000Z",
-          "image": "https://www.lanacion.com.py/resizer/gq90z6U3xLLkpixBqXiO-6nrLBQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ISRC3ZDE7NHXTE3AGYETLJ4ZJA.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Concepción bajo agua: más familias damnificadas con el desborde del Arroyo Guazú",
-          "url": "https://www.lanacion.com.py/pais/2026/12/10/concepcion-bajo-agua-mas-familias-damnificadas-con-el-desborde-del-arroyo-guazu",
-          "publishedAt": "2026-12-10T13:53:33.000Z",
-          "image": "https://www.lanacion.com.py/resizer/XEsXMmsMZhBrhXx_UGM2CEWuaZ4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/57H3MATLVZEVVL5S4L3P4S2POY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ISRC3ZDE7NHXTE3AGYETLJ4ZJA.jpeg?auth=1388d2ff41532569b144c83ef609322f7528b076e94ade0cf073fecfecd9ffc0&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/10/seccionales-coloradas-abren-sus-puertas-a-damnificados-por-inundaciones-y-temporal"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 11.44
+      "score": 13.91
     },
     {
       "id": "ev-1mllntu",
@@ -762,7 +961,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 10.43
+      "score": 9.91
     },
     {
       "id": "ev-1ohqm4z",
@@ -813,7 +1012,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 10.43
+      "score": 9.91
     },
     {
       "id": "ev-1e38v7b",
@@ -864,7 +1063,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 10.43
+      "score": 9.91
     },
     {
       "id": "ev-0y8nig4",
@@ -915,7 +1114,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 10.35
+      "score": 9.82
     },
     {
       "id": "ev-1c5x39p",
@@ -966,7 +1165,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.52
+      "score": 9
     },
     {
       "id": "ev-136uf6s",
@@ -1008,49 +1207,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.43
-    },
-    {
-      "id": "ev-07cdd4h",
-      "title": "Senado concede permiso a Derlis Maidana para asumir como ministro de Educación",
-      "summary": "El legislador recibió la autorización de la Cámara Alta para incorporarse al gabinete del presidente Pedro Alliana. En su reemplazo, volverá a ocupar una banca el senador suplente Carlos Liseras. El senador Silvio Ovelar señaló que Maidana realizará una buena gestión al frente de este Ministerio y representará al Senado con altura.",
-      "keyPoints": [
-        "El legislador recibió la autorización de la Cámara Alta para incorporarse al gabinete del presidente Pedro Alliana.",
-        "El senador Silvio Ovelar señaló que Maidana realizará una buena gestión al frente de este Ministerio y representará al Senado con altura."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Cámara Alta otorga permiso a Maidana para asumir en MEC",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/camara-alta-otorga-permiso-a-maidana-para-asumir-en-mec",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/dqTNXjqZ_csQZsb__lRfB1eciCw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/GZUFRUOBJRDOJF2RUXNZPPCP3Y.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Senado concede permiso a Derlis Maidana para asumir como ministro de Educación",
-          "url": "https://elnacional.com.py/politica/senado-concede-permiso-derlis-maidana-asumir-como-ministro-educacion-n116556",
-          "publishedAt": "2026-12-10T23:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2025/11/6928542d71701.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2025/11/6928542d71701.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/senado-concede-permiso-derlis-maidana-asumir-como-ministro-educacion-n116556"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 9.43
+      "score": 8.91
     },
     {
       "id": "ev-0d85hip",
@@ -1150,7 +1307,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 9.36
+      "score": 8.84
     },
     {
       "id": "ev-1644kaq",
@@ -1188,7 +1345,65 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 9.35
+      "score": 8.82
+    },
+    {
+      "id": "ev-08xmcyo",
+      "title": "UIP activa un relevamiento para asistir a empresas afectadas por los fenómenos climáticos",
+      "summary": "La Unión Industrial Paraguaya expresó su solidaridad con las familias y empresas golpeadas por los recientes eventos climáticos y habilitó un formulario para identificar las necesidades del sector productivo y canalizar gestiones de apoyo. la Unión Industrial Paraguaya (UIP) expresa su solidaridad con las personas afectadas por el fuerte temporal que azotó entre la noche del martes y madrugada del miércoles la ciudad de Asunción y varios departamentos del país.",
+      "keyPoints": [
+        "La Unión Industrial Paraguaya expresó su solidaridad con las familias y empresas golpeadas por los recientes eventos climáticos y habilitó un formulario para identificar las necesidades del sector productivo y canalizar gestiones de apoyo.",
+        "la Unión Industrial Paraguaya (UIP) expresa su solidaridad con las personas afectadas por el fuerte temporal que azotó entre la noche del martes y madrugada del miércoles la ciudad de Asunción y varios departamentos del país."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "UIP activa un relevamiento para asistir a empresas afectadas por los fenómenos climáticos",
+          "url": "https://www.lanacion.com.py/foco/2026/12/11/uip-activa-un-relevamiento-para-asistir-a-empresas-afectadas-por-los-fenomenos-climaticos",
+          "publishedAt": "2026-12-11T12:57:40.000Z",
+          "image": "https://www.lanacion.com.py/resizer/B4fN2ANBlhdHvV76duSy0tKdZi4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/WZLYXXKR6ZGHLN4XR6PFUYZX4A.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Uruguay se solidariza con Paraguay",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/uruguay-se-solidariza-con-paraguay",
+          "publishedAt": "2026-12-11T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/9RKred54gzX72g-7esdIYVZVxE4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XWH4IO734RHVDP64A3GF4WF7XQ.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "UIP se solidariza con emprendedores afectados por el temporal y pide apoyo para su recuperación",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/10/uip-se-solidariza-con-emprendedores-afectados-por-el-temporal-y-pide-apoyo-para-su-recuperacion",
+          "publishedAt": "2026-12-10T23:50:25.000Z",
+          "image": "https://www.lanacion.com.py/resizer/C0iTkxX8kTwzYDlmKL_LE5xbZA4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QBGBO43IABH3HEAXN276N6NTJU.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gobierno de Uruguay se solidariza con Paraguay tras temporal",
+          "url": "https://www.lanacion.com.py/politica/2026/12/10/gobierno-de-uruguay-se-solidariza-con-paraguay-tras-temporal",
+          "publishedAt": "2026-12-10T19:10:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/dUei6_4qKbdPRfpZe4ut5g9X4iI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XL2QHMLKPFGZVAUSVIKR66SPYA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/WZLYXXKR6ZGHLN4XR6PFUYZX4A.jpeg?auth=88badbd67e996a93687b9b7619258fc0b1b00bad6af309df4dee41d6c259f3a4&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/foco/2026/12/11/uip-activa-un-relevamiento-para-asistir-a-empresas-afectadas-por-los-fenomenos-climaticos"
+      },
+      "firstSeenAt": "2026-12-11T06:08:19.859Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-11T16:07:12.617Z",
+      "updatedSlot": "tarde",
+      "score": 8.74
     },
     {
       "id": "ev-0om57io",
@@ -1230,58 +1445,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 8.93
-    },
-    {
-      "id": "ev-08xmcyo",
-      "title": "Gobierno de Uruguay se solidariza con Paraguay tras temporal",
-      "summary": "El Ministerio de Relaciones Exteriores de Uruguay emitió un comunicado de solidaridad y apoyo a Paraguay. El Gobierno uruguayo también extendió sus condolencias a las familias de las víctimas fatales a causa del temporal. la Unión Industrial Paraguaya (UIP) expresa su solidaridad con las personas afectadas por el fuerte temporal que azotó entre la noche del martes y madrugada del miércoles la ciudad de Asunción y varios departamentos del país.",
-      "keyPoints": [
-        "El Ministerio de Relaciones Exteriores de Uruguay emitió un comunicado de solidaridad y apoyo a Paraguay.",
-        "El Gobierno uruguayo también extendió sus condolencias a las familias de las víctimas fatales a causa del temporal.",
-        "la Unión Industrial Paraguaya (UIP) expresa su solidaridad con las personas afectadas por el fuerte temporal que azotó entre la noche del martes y madrugada del miércoles la ciudad de Asunción y varios departamentos del país."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Uruguay se solidariza con Paraguay",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/11/uruguay-se-solidariza-con-paraguay",
-          "publishedAt": "2026-12-11T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/9RKred54gzX72g-7esdIYVZVxE4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XWH4IO734RHVDP64A3GF4WF7XQ.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "UIP se solidariza con emprendedores afectados por el temporal y pide apoyo para su recuperación",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/10/uip-se-solidariza-con-emprendedores-afectados-por-el-temporal-y-pide-apoyo-para-su-recuperacion",
-          "publishedAt": "2026-12-10T23:50:25.000Z",
-          "image": "https://www.lanacion.com.py/resizer/C0iTkxX8kTwzYDlmKL_LE5xbZA4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QBGBO43IABH3HEAXN276N6NTJU.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Gobierno de Uruguay se solidariza con Paraguay tras temporal",
-          "url": "https://www.lanacion.com.py/politica/2026/12/10/gobierno-de-uruguay-se-solidariza-con-paraguay-tras-temporal",
-          "publishedAt": "2026-12-10T19:10:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/dUei6_4qKbdPRfpZe4ut5g9X4iI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XL2QHMLKPFGZVAUSVIKR66SPYA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/XL2QHMLKPFGZVAUSVIKR66SPYA.jpg?auth=9be1ab74c928550c001f24c59779a3661032553ee9a40fa80036f9885dcf30ab&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/10/gobierno-de-uruguay-se-solidariza-con-paraguay-tras-temporal"
-      },
-      "firstSeenAt": "2026-12-11T06:08:19.859Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-11T06:08:19.859Z",
-      "updatedSlot": "manana",
-      "score": 7.43
+      "score": 8.41
     },
     {
       "id": "ev-1ulcj98",
@@ -1323,7 +1487,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.41
     },
     {
       "id": "ev-1k79nyy",
@@ -1365,7 +1529,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.66
+      "score": 6.14
     },
     {
       "id": "ev-1xw4nue",
@@ -1403,7 +1567,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.65
+      "score": 6.12
     },
     {
       "id": "ev-15m27c4",
@@ -1445,7 +1609,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.44
+      "score": 5.92
     },
     {
       "id": "ev-1b24gj4",
@@ -1487,7 +1651,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.43
+      "score": 5.91
     },
     {
       "id": "ev-06bdb12",
@@ -1529,7 +1693,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.43
+      "score": 5.91
     },
     {
       "id": "ev-0y5ehsw",
@@ -1571,7 +1735,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.43
+      "score": 5.91
     },
     {
       "id": "ev-0u6g00v",
@@ -1613,7 +1777,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.43
+      "score": 5.91
     },
     {
       "id": "ev-0o0g73b",
@@ -1655,7 +1819,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.43
+      "score": 5.91
     },
     {
       "id": "ev-1anb2uo",
@@ -1697,7 +1861,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 6.15
+      "score": 5.63
     },
     {
       "id": "ev-07dk2qa",
@@ -1726,7 +1890,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.56
+      "score": 5.04
     },
     {
       "id": "ev-1jxjchp",
@@ -1755,7 +1919,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-0pmdp3s",
@@ -1788,7 +1952,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-15k15ls",
@@ -1821,7 +1985,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-16dm8um",
@@ -1854,7 +2018,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-0yiw3zz",
@@ -1887,7 +2051,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-1ytowr6",
@@ -1920,7 +2084,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.51
+      "score": 4.99
     },
     {
       "id": "ev-0dbczeo",
@@ -1949,7 +2113,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.48
+      "score": 4.96
     },
     {
       "id": "ev-0n0u9x4",
@@ -1982,7 +2146,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 4.91
     },
     {
       "id": "ev-0n4zh0n",
@@ -2015,7 +2179,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 4.91
     },
     {
       "id": "ev-0ddxbj3",
@@ -2044,7 +2208,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 4.91
     },
     {
       "id": "ev-03a5n1h",
@@ -2077,7 +2241,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 4.91
     },
     {
       "id": "ev-13b9veq",
@@ -2110,7 +2274,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 4.91
     },
     {
       "id": "ev-1ult0xv",
@@ -2139,7 +2303,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.37
+      "score": 4.84
     },
     {
       "id": "ev-17xkgg8",
@@ -2168,7 +2332,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 4.5
     },
     {
       "id": "ev-1458jrk",
@@ -2201,7 +2365,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.39
     },
     {
       "id": "ev-1cw1b5z",
@@ -2234,7 +2398,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 4.74
+      "score": 4.21
     },
     {
       "id": "ev-1j31y9j",
@@ -2272,7 +2436,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T09:50:08.313Z",
       "updatedSlot": "manana",
-      "score": 4.3
+      "score": 3.78
     },
     {
       "id": "ev-0own874",
@@ -2301,7 +2465,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 3.17
+      "score": 2.65
     },
     {
       "id": "ev-0jbcyls",
@@ -2334,7 +2498,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-11T06:08:19.859Z",
       "updatedSlot": "manana",
-      "score": 2.28
+      "score": 1.75
     }
   ],
   "runs": [
@@ -2351,6 +2515,13 @@
       "added": 0,
       "updated": 8,
       "candidates": 8
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-11T16:07:12.617Z",
+      "added": 0,
+      "updated": 10,
+      "candidates": 10
     }
   ]
 }
