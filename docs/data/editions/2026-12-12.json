@@ -1,20 +1,20 @@
 {
   "date": "2026-12-12",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-12T19:37:14.161Z",
+  "generatedAt": "2026-12-12T23:07:23.488Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-14a7pss",
-      "title": "Persisten las lluvias y tormentas eléctricas en el paí­s",
-      "summary": "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, desde la noche de ayer y durante las primeras horas de hoy, las áreas de tormentas se concentraron principalmente en el sur del Chaco, así como en el norte, centro y este de la región Oriental.",
+      "title": "Boletín de alerta meteorológica: lluvias intensas con tormentas eléctricas afecta a varios departamentos",
+      "summary": "ASUNCIÓN.- La Dirección de Meteorología emitió un boletín de alerta anunciando un fenómeno esperado de lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos. Celdas de tormentas persisten sobre el territorio nacional mientras otras se desarrollan sobre nuevas áreas, por lo cual se mantiene …",
       "keyPoints": [
+        "ASUNCIÓN.- La Dirección de Meteorología emitió un boletín de alerta anunciando un fenómeno esperado de lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos.",
         "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, desde la noche de ayer y durante las primeras horas de hoy, las áreas de tormentas se concentraron principalmente en el sur del Chaco, así como en el…",
-        "En cuanto a las temperaturas, se espera un ambiente cálido a caluroso y húmedo, con máximas que oscilarían entre 27 y 35 °C en la región Oriental y entre 34 y 37 °C en el Chaco.",
-        "Poco antes de las 14:00 de este sábado, la Dirección de Meteorología e Hidrología emitió un nuevo boletín de alerta por la posibilidad de que se registren fenómenos climáticos importantes en varias zonas de Paraguay durante…",
-        "La Dirección de Meteorología e Hidrología anuncia lluvias y tormentas para 12 departamentos del país durante la jornada de este sábado."
+        "La Dirección de Meteorología e Hidrología (DMH) renovó este sábado a las 16:15 su alerta meteorológica ante el desarrollo de nuevas celdas de tormentas sobre el territorio nacional.",
+        "Meteorología advierte sobre precipitaciones intensas, descargas eléctricas y ráfagas de viento que podrían alcanzar intensidad moderada a fuerte."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Los ocho departamentos bajo aviso de tormentas y granizo para esta tarde",
+          "url": "https://www.abc.com.py/clima/2026/12/12/los-ocho-departamentos-bajo-aviso-de-tormentas-y-granizo-para-esta-tarde",
+          "publishedAt": "2026-12-12T20:08:53.000Z",
+          "image": "https://www.abc.com.py/resizer/xi5peNk6GZOaoBemC5-xP7yC1k4=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/25GQAWSIGJF6DBXEHXKV2TNHAY.jpg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -128,15 +136,15 @@
         }
       ],
       "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2025/01/lluvia-pronostico.jpg",
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/ch-13-20261212-103021-1024x981.png",
         "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/persisten-las-lluvias-y-tormentas-electricas-en-el-pai%c2%ads"
+        "articleUrl": "https://www.adndigital.com.py/boletin-de-alerta-meteorologica-lluvias-intensas-con-tormentas-electricas-afecta-a-varios-departamentos"
       },
       "firstSeenAt": "2026-12-12T06:06:51.952Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-12T19:37:14.161Z",
+      "updatedAt": "2026-12-12T23:07:23.488Z",
       "updatedSlot": "tarde",
-      "score": 26.92
+      "score": 26.75
     },
     {
       "id": "ev-0ohc6xf",
@@ -144,15 +152,22 @@
       "summary": "La reposición del suministro eléctrico continúa siendo una de las principales dificultades en Lambaré, donde siete de cada diez usuarios permanecen sin electricidad tras el temporal que azotó el país el martes último. Ante la demora en la normalización del servicio, el intendente Guido González anunció que la Administración Nacional de Electricidad (ANDE) aumentará desde …",
       "keyPoints": [
         "La reposición del suministro eléctrico continúa siendo una de las principales dificultades en Lambaré, donde siete de cada diez usuarios permanecen sin electricidad tras el temporal que azotó el país el martes último.",
-        "El intendente de Lambaré, Guido González, informó que el presidente de la ANDE, Félix Sosa, se comprometió a “reforzar” la cantidad de cuadrillas desde hoy sábado en la ciudad donde el 70 % de los habitantes…",
-        "En conferencia de prensa el presidente de la Ande Félix Sosa dio el reporte de los avances en la reposición del servicio de energía eléctrica tras temporal."
+        "A días del fuerte temporal que azotó Asunción y departamento Central, la indignación ciudadana crece en Lambaré."
       ],
-      "category": "politica",
+      "category": "pais",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "“Estamos en una desidia total”: vecinos de Lambaré se organizan ante la falta de respuesta municipal",
+          "url": "https://www.lanacion.com.py/pais/2026/12/12/estamos-en-una-desidia-total-vecinos-de-lambare-se-organizan-ante-la-falta-de-respuesta-municipal",
+          "publishedAt": "2026-12-12T15:21:50.000Z",
+          "image": "https://www.lanacion.com.py/resizer/bfAljv2ZGAX71PAoOYWSWexvihE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/HIKKFITZWRF6HGX7XIKKWKNJYA.jpg"
+        },
         {
           "sourceId": "adn",
           "sourceName": "ADN Digital",
@@ -257,145 +272,17 @@
       },
       "firstSeenAt": "2026-12-12T06:06:51.952Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-12T16:07:21.693Z",
+      "updatedAt": "2026-12-12T23:07:23.488Z",
       "updatedSlot": "tarde",
-      "score": 26.43
-    },
-    {
-      "id": "ev-158l3ab",
-      "title": "Créditos para mipymes: tres opciones de financiamiento y cuáles son sus condiciones",
-      "summary": "Las micro, pequeñas y medianas empresas pueden acceder a distintas líneas de crédito para financiar capital operativo, realizar inversiones o reorganizar deudas. Jepytaso Mipymes, PROMIPYMES y Acompañamiento Temporal ofrecen alternativas con diferentes montos, tasas de interés y plazos. El Gobierno puso en marcha un paquete de medidas extraordinarias para asistir a los sectores económicos y a la población afectada por el fuerte temporal que azotó el país.",
-      "keyPoints": [
-        "Las micro, pequeñas y medianas empresas pueden acceder a distintas líneas de crédito para financiar capital operativo, realizar inversiones o reorganizar deudas.",
-        "El Gobierno puso en marcha un paquete de medidas extraordinarias para asistir a los sectores económicos y a la población afectada por el fuerte temporal que azotó el país.",
-        "El Gobierno anunció nuevas líneas de financiamiento para mipymes afectadas por el temporal, con créditos de hasta G. 50 millones a través del CAH y de hasta G. 9.000 millones mediante la AFD, con tasas y…"
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Habilitan financiamiento para mipymes y mensajes satelitales gratuitos tras el temporal",
-          "url": "https://www.adndigital.com.py/habilitan-financiamiento-para-mipymes-y-mensajes-satelitales-gratuitos-tras-el-temporal",
-          "publishedAt": "2026-12-12T11:41:17.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/captura-de-pantalla-2026-12-12-084053.png"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Créditos para mipymes: tres opciones de financiamiento y cuáles son sus condiciones",
-          "url": "https://5dias.com.py/article/crditos-para-mipymes-tres-opciones-de-financiamiento-y-cules-son-sus-condiciones",
-          "publishedAt": "2026-12-12T08:31:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp-Image-2026-12-11-at-19.45.46-2-1536x1024_20261212_083540.jpeg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Gobierno anuncia créditos a mipymes afectadas por temporal que deja 13 muertos en Paraguay",
-          "url": "https://www.abc.com.py/internacionales/2026/12/11/gobierno-anuncia-creditos-a-mipymes-afectadas-por-temporal-que-deja-13-muertos-en-paraguay",
-          "publishedAt": "2026-12-11T23:35:05.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Gobierno prepara créditos de hasta G. 9.000 millones para mipymes afectadas por el temporal",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/11/gobierno-prepara-creditos-de-hasta-g-9000-millones-para-mipymes-afectadas-por-el-temporal",
-          "publishedAt": "2026-12-11T23:15:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/xgtNrQePbp21dW0tJ9A9uW6ilHA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FNPOWXSNDZGILL4ADNY5M2EWKY.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp-Image-2026-12-11-at-19.45.46-2-1536x1024_20261212_083540.jpeg",
-        "credit": "5Días",
-        "articleUrl": "https://5dias.com.py/article/crditos-para-mipymes-tres-opciones-de-financiamiento-y-cules-son-sus-condiciones"
-      },
-      "firstSeenAt": "2026-12-12T06:06:51.952Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-12T16:07:21.693Z",
-      "updatedSlot": "tarde",
-      "score": 17.34
-    },
-    {
-      "id": "ev-1lqlpfr",
-      "title": "Más de 3.100 trabajadores se sumaron al anticipo de liquidaciones del Grupo Vázquez",
-      "summary": "El Ministerio de Trabajo, Empleo y Seguridad Social puso a disposición de la ciudadanía una plataforma digital que permite conocer en detalle cómo avanzan las gestiones para el pago anticipado de las liquidaciones laborales a los empleados afectados por el cierre de empresas del Grupo Vázquez.",
-      "keyPoints": [
-        "El Ministerio de Trabajo, Empleo y Seguridad Social puso a disposición de la ciudadanía una plataforma digital que permite conocer en detalle cómo avanzan las gestiones para el pago anticipado de las liquidaciones laborales a los…",
-        "El Ministerio de Trabajo, Empleo y Seguridad Social (MTESS) informó que cerca del 90 % de los extrabajadores del Grupo Vázquez incluidos en la nómina de beneficiarios de la Ley de Anticipo de Liquidaciones Laborales ya…",
-        "Unos 1.600 guardias de seguridad tercerizados, vinculados a varias empresas de seguridad del Grupo Vázquez, denuncian atrasos en el pago de sus salarios y aseguran que llevan semanas trabajando sin cobrar."
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Más de 3.100 trabajadores se sumaron al anticipo de liquidaciones del Grupo Vázquez",
-          "url": "https://www.adndigital.com.py/mas-de-3-100-trabajadores-se-sumaron-al-anticipo-de-liquidaciones-del-grupo-vazquez",
-          "publishedAt": "2026-12-12T10:48:07.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/07/ministerio-de-trabajo-mtess-1024x576.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Empresas de seguridad vinculadas al Grupo Vázquez adeudan salarios a unos 1.600 guardias",
-          "url": "https://www.lanacion.com.py/politica/2026/12/11/empresas-de-seguridad-vinculadas-al-grupo-vazquez-adeudan-salarios-a-unos-1600-guardias",
-          "publishedAt": "2026-12-11T23:45:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Hflasx5wCV5cnSc8QQFaMyDdzvI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EH3VKFTXWVF3ROZQMZ7SZ4LASE.jpeg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Grupo Vázquez: casi 9 de cada 10 trabajadores ya se adhirieron al anticipo laboral",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/11/grupo-vazquez-casi-9-de-cada-10-trabajadores-ya-se-adhirieron-al-anticipo-laboral",
-          "publishedAt": "2026-12-11T21:56:27.948Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/M2GR2YGQ5VHMTAKTXMNZC5MGTU.jpg?auth=0809fdfb5dfb0bd1f0edf1c8770695cebd4f4fce1ee41f78393dead7922a939d&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "El 90 % de los exempleados del Grupo Vázquez formalizó adhesión para el cobro de anticipo",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/11/el-90-de-los-exempleados-del-grupo-vazquez-formalizo-adhesion-para-el-cobro-de-anticipo",
-          "publishedAt": "2026-12-11T21:13:50.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Oa2BRqH6ZfNAUvCnONbcgCGAsUk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4YZRQNPAZVFU3NBW2W4WWH4KCE.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Anticipo de liquidaciones: fijan fechas para la firma de documentos de extrabajadores de Ueno y Grupo Vázquez",
-          "url": "https://elnacional.com.py/politica/anticipo-liquidaciones-fijan-fechas-firma-documentos-extrabajadores-ueno-grupo-vazquez-n116620",
-          "publishedAt": "2026-12-11T19:30:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6af78648c94e8.webp"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/07/ministerio-de-trabajo-mtess-1024x576.jpg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/mas-de-3-100-trabajadores-se-sumaron-al-anticipo-de-liquidaciones-del-grupo-vazquez"
-      },
-      "firstSeenAt": "2026-12-12T06:06:51.952Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-12T16:07:21.693Z",
-      "updatedSlot": "tarde",
-      "score": 17.27
+      "score": 26.35
     },
     {
       "id": "ev-0vff75q",
-      "title": "Cancelan licitación de Hambre Cero y buscan ahorro anual de USD 69 millones",
-      "summary": "Pedro Alliana ordenó cancelar la licitación de Hambre Cero en Asunción, Central y Presidente Hayes. Con el nuevo llamado, se estima un ahorro anual de USD 69 millones. El presidente Pedro Alliana resolvió suspender el llamado a licitación del programa Hambre Cero en Asunción, Central y Presidente Hayes y anunció un nuevo llamado en busca de una mayor eficiencia del gasto.",
+      "title": "“Hambre Cero tiene que volver al Departamento Central”, reclama gobernador liberal",
+      "summary": "Ricardo Estigarribia, gobernador de Central y presidenciable por el PLRA, cuestionó que el Gobierno Central mantenga bajo su órbita la gestión del programa Hambre Cero y reclamó que los recursos vuelvan a ser administrados por el departamento. Pedro Alliana ordenó cancelar la licitación de Hambre Cero en Asunción, Central y Presidente Hayes.",
       "keyPoints": [
-        "Pedro Alliana ordenó cancelar la licitación de Hambre Cero en Asunción, Central y Presidente Hayes.",
-        "El presidente Pedro Alliana resolvió suspender el llamado a licitación del programa Hambre Cero en Asunción, Central y Presidente Hayes y anunció un nuevo llamado en busca de una mayor eficiencia del gasto.",
-        "El presidente dispuso anular el llamado para la provisión de alimentación escolar en Asunción, Central y Presidente Hayes durante el periodo 2027-2030.",
-        "El presidente de la República, Pedro Alliana, anunció este viernes a través de sus redes sociales oficiales, que instruyó al Ministerio de Desarrollo Social, a cargo de Tadeo Rojas, cancelar el llamado a licitación del programa…"
+        "Ricardo Estigarribia, gobernador de Central y presidenciable por el PLRA, cuestionó que el Gobierno Central mantenga bajo su órbita la gestión del programa Hambre Cero y reclamó que los recursos vuelvan a ser administrados por el…",
+        "Pedro Alliana ordenó cancelar la licitación de Hambre Cero en Asunción, Central y Presidente Hayes."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -403,6 +290,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "“Hambre Cero tiene que volver al Departamento Central”, reclama gobernador liberal",
+          "url": "https://www.ultimahora.com/hambre-cero-tiene-que-volver-al-departamento-central-reclama-gobernador-liberal",
+          "publishedAt": "2026-12-12T20:49:26.000Z",
+          "image": null
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -483,9 +378,285 @@
       },
       "firstSeenAt": "2026-12-12T06:06:51.952Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-12T06:06:51.952Z",
-      "updatedSlot": "manana",
-      "score": 16.85
+      "updatedAt": "2026-12-12T23:07:23.488Z",
+      "updatedSlot": "tarde",
+      "score": 20.81
+    },
+    {
+      "id": "ev-1lqlpfr",
+      "title": "Más de 3.100 trabajadores se sumaron al anticipo de liquidaciones del Grupo Vázquez",
+      "summary": "El Ministerio de Trabajo, Empleo y Seguridad Social puso a disposición de la ciudadanía una plataforma digital que permite conocer en detalle cómo avanzan las gestiones para el pago anticipado de las liquidaciones laborales a los empleados afectados por el cierre de empresas del Grupo Vázquez.",
+      "keyPoints": [
+        "El Ministerio de Trabajo, Empleo y Seguridad Social puso a disposición de la ciudadanía una plataforma digital que permite conocer en detalle cómo avanzan las gestiones para el pago anticipado de las liquidaciones laborales a los…",
+        "Los trabajadores incluidos en el grupo del 701 al 1.400 deberán presentarse este domingo 13, de 08:00 a 12:00, en la sede del Viceministerio de Empleo y Seguridad Social para firmar su declaración jurada por orden…"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Anticipo de liquidaciones del Grupo Vázquez: firma de declaraciones juradas este domingo",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/12/anticipo-de-liquidaciones-del-grupo-vazquez-firma-de-declaraciones-juradas-este-domingo",
+          "publishedAt": "2026-12-12T22:02:23.549Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/M2GR2YGQ5VHMTAKTXMNZC5MGTU.jpg?auth=0809fdfb5dfb0bd1f0edf1c8770695cebd4f4fce1ee41f78393dead7922a939d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Más de 3.100 trabajadores se sumaron al anticipo de liquidaciones del Grupo Vázquez",
+          "url": "https://www.adndigital.com.py/mas-de-3-100-trabajadores-se-sumaron-al-anticipo-de-liquidaciones-del-grupo-vazquez",
+          "publishedAt": "2026-12-12T10:48:07.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/07/ministerio-de-trabajo-mtess-1024x576.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Empresas de seguridad vinculadas al Grupo Vázquez adeudan salarios a unos 1.600 guardias",
+          "url": "https://www.lanacion.com.py/politica/2026/12/11/empresas-de-seguridad-vinculadas-al-grupo-vazquez-adeudan-salarios-a-unos-1600-guardias",
+          "publishedAt": "2026-12-11T23:45:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Hflasx5wCV5cnSc8QQFaMyDdzvI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EH3VKFTXWVF3ROZQMZ7SZ4LASE.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Grupo Vázquez: casi 9 de cada 10 trabajadores ya se adhirieron al anticipo laboral",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/11/grupo-vazquez-casi-9-de-cada-10-trabajadores-ya-se-adhirieron-al-anticipo-laboral",
+          "publishedAt": "2026-12-11T21:56:27.948Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/M2GR2YGQ5VHMTAKTXMNZC5MGTU.jpg?auth=0809fdfb5dfb0bd1f0edf1c8770695cebd4f4fce1ee41f78393dead7922a939d&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El 90 % de los exempleados del Grupo Vázquez formalizó adhesión para el cobro de anticipo",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/el-90-de-los-exempleados-del-grupo-vazquez-formalizo-adhesion-para-el-cobro-de-anticipo",
+          "publishedAt": "2026-12-11T21:13:50.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Oa2BRqH6ZfNAUvCnONbcgCGAsUk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4YZRQNPAZVFU3NBW2W4WWH4KCE.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Anticipo de liquidaciones: fijan fechas para la firma de documentos de extrabajadores de Ueno y Grupo Vázquez",
+          "url": "https://elnacional.com.py/politica/anticipo-liquidaciones-fijan-fechas-firma-documentos-extrabajadores-ueno-grupo-vazquez-n116620",
+          "publishedAt": "2026-12-11T19:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6af78648c94e8.webp"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/07/ministerio-de-trabajo-mtess-1024x576.jpg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/mas-de-3-100-trabajadores-se-sumaron-al-anticipo-de-liquidaciones-del-grupo-vazquez"
+      },
+      "firstSeenAt": "2026-12-12T06:06:51.952Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-12T23:07:23.488Z",
+      "updatedSlot": "tarde",
+      "score": 17.91
+    },
+    {
+      "id": "ev-158l3ab",
+      "title": "Créditos para mipymes: tres opciones de financiamiento y cuáles son sus condiciones",
+      "summary": "Las micro, pequeñas y medianas empresas pueden acceder a distintas líneas de crédito para financiar capital operativo, realizar inversiones o reorganizar deudas. Jepytaso Mipymes, PROMIPYMES y Acompañamiento Temporal ofrecen alternativas con diferentes montos, tasas de interés y plazos. El Gobierno puso en marcha un paquete de medidas extraordinarias para asistir a los sectores económicos y a la población afectada por el fuerte temporal que azotó el país.",
+      "keyPoints": [
+        "Las micro, pequeñas y medianas empresas pueden acceder a distintas líneas de crédito para financiar capital operativo, realizar inversiones o reorganizar deudas.",
+        "El Gobierno puso en marcha un paquete de medidas extraordinarias para asistir a los sectores económicos y a la población afectada por el fuerte temporal que azotó el país.",
+        "El Gobierno anunció nuevas líneas de financiamiento para mipymes afectadas por el temporal, con créditos de hasta G. 50 millones a través del CAH y de hasta G. 9.000 millones mediante la AFD, con tasas y…"
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Habilitan financiamiento para mipymes y mensajes satelitales gratuitos tras el temporal",
+          "url": "https://www.adndigital.com.py/habilitan-financiamiento-para-mipymes-y-mensajes-satelitales-gratuitos-tras-el-temporal",
+          "publishedAt": "2026-12-12T11:41:17.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/captura-de-pantalla-2026-12-12-084053.png"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Créditos para mipymes: tres opciones de financiamiento y cuáles son sus condiciones",
+          "url": "https://5dias.com.py/article/crditos-para-mipymes-tres-opciones-de-financiamiento-y-cules-son-sus-condiciones",
+          "publishedAt": "2026-12-12T08:31:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp-Image-2026-12-11-at-19.45.46-2-1536x1024_20261212_083540.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Gobierno anuncia créditos a mipymes afectadas por temporal que deja 13 muertos en Paraguay",
+          "url": "https://www.abc.com.py/internacionales/2026/12/11/gobierno-anuncia-creditos-a-mipymes-afectadas-por-temporal-que-deja-13-muertos-en-paraguay",
+          "publishedAt": "2026-12-11T23:35:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gobierno prepara créditos de hasta G. 9.000 millones para mipymes afectadas por el temporal",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/11/gobierno-prepara-creditos-de-hasta-g-9000-millones-para-mipymes-afectadas-por-el-temporal",
+          "publishedAt": "2026-12-11T23:15:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/xgtNrQePbp21dW0tJ9A9uW6ilHA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FNPOWXSNDZGILL4ADNY5M2EWKY.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp-Image-2026-12-11-at-19.45.46-2-1536x1024_20261212_083540.jpeg",
+        "credit": "5Días",
+        "articleUrl": "https://5dias.com.py/article/crditos-para-mipymes-tres-opciones-de-financiamiento-y-cules-son-sus-condiciones"
+      },
+      "firstSeenAt": "2026-12-12T06:06:51.952Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-12T16:07:21.693Z",
+      "updatedSlot": "tarde",
+      "score": 17.05
+    },
+    {
+      "id": "ev-1son0rm",
+      "title": "0-0/4-5. Mamelodi fulmina a Palmeiras en los penaltis y se cita con el PSG en la final",
+      "summary": "La falta de puntería del equipo brasileño, que falló lo imperdonable, y las intervenciones de Williams, con dos paradas en la tanda de penaltis a sendos lanzamientos de Gustavo Gómez y Felipe Anderson, coronaron al conjunto sudafricano. En un duelo de portugueses en los banquillos, Miguel Cardoso superó a Abel Ferreira y fulminó al campeón de la Copa Libertadores con un manual de resistencia defensiva.",
+      "keyPoints": [
+        "La falta de puntería del equipo brasileño, que falló lo imperdonable, y las intervenciones de Williams, con dos paradas en la tanda de penaltis a sendos lanzamientos de Gustavo Gómez y Felipe Anderson, coronaron al conjunto…",
+        "El sueño intercontinental de Palmeiras volvió a estrellarse contra la pared.",
+        "El equipo de los paraguayos Gómez, Sosa y Maurício enfrenta hoy al Mamelodi Sundowns.",
+        "Ronwen Williams detuvo dos tiros: uno al paraguayo Gustavo Gómez y otro a Felipe Anderson."
+      ],
+      "category": "deportes",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Batacazo: Mamelodi Sundowns elimina a Palmeiras de la Copa Intercontinental 2026",
+          "url": "https://elnacional.com.py/deportes/batacazo-mamelodi-sundowns-elimina-palmeiras-copa-intercontinental-2026-n116693",
+          "publishedAt": "2026-12-12T20:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1db242644de.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Mamelodi Sundowns tumba a Palmeiras en los penales y cita al PSG en la final",
+          "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/12/mamelodi-sundowns-tumba-a-palmeiras-en-los-penales-y-cita-al-psg-en-la-final",
+          "publishedAt": "2026-12-12T20:31:43.000Z",
+          "image": "https://www.abc.com.py/resizer/2VZWPOshE3RUsBiV41sizU_bJBA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/JOY7LYCVVJDDJI34AAKDTDR27Q.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "0-0/4-5. Mamelodi fulmina a Palmeiras en los penaltis y se cita con el PSG en la final",
+          "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/12/0-04-5-mamelodi-fulmina-a-palmeiras-en-los-penaltis-y-se-cita-con-el-psg-en-la-final",
+          "publishedAt": "2026-12-12T20:15:16.000Z",
+          "image": "https://www.abc.com.py/resizer/tgmz7gnN-fCjb2eM7P42SsYW1Rc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QMLZMUL7NBG2HLRTAYYC5WVAQA.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "0-0. Mamelodi fulmina a Palmeiras en los penaltis y se cita con el PSG en la final",
+          "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/12/0-0-mamelodi-fulmina-a-palmeiras-en-los-penaltis-y-se-cita-con-el-psg-en-la-final",
+          "publishedAt": "2026-12-12T20:15:13.000Z",
+          "image": "https://www.abc.com.py/resizer/tgmz7gnN-fCjb2eM7P42SsYW1Rc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/QMLZMUL7NBG2HLRTAYYC5WVAQA.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "La noche soñada de Florencia",
+          "url": "https://www.ultimahora.com/la-noche-sonada-de-florencia",
+          "publishedAt": "2026-12-12T07:00:00.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Palmeiras, por la final soñada",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/12/palmeiras-por-la-final-sonada",
+          "publishedAt": "2026-12-12T05:35:51.000Z",
+          "image": "https://www.lanacion.com.py/resizer/DnnRmwwssx_LFWoLkg1ntOOOC-I=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/DH4I2IJBFRDFNLTANOQSDMHUEY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "¡Ramón Sosa llevó el guaraní al Palmeiras!",
+          "url": "https://www.lanacion.com.py/lnpop/2026/12/11/ramon-sosa-llevo-el-guarani-al-palmeiras",
+          "publishedAt": "2026-12-11T22:52:18.000Z",
+          "image": "https://www.lanacion.com.py/resizer/6C16F75cZFtHe-6mUBYxMT4Wngk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZQ63DSOAM5AI5BDE55KPQP6TA4.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b1db242644de.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/deportes/batacazo-mamelodi-sundowns-elimina-palmeiras-copa-intercontinental-2026-n116693"
+      },
+      "firstSeenAt": "2026-12-12T06:06:51.952Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-12T23:07:23.488Z",
+      "updatedSlot": "tarde",
+      "score": 15.3
+    },
+    {
+      "id": "ev-0hyp4us",
+      "title": "El cardenal Adalberto Martínez visita a familias damnificadas del Bañado Sur en Asunción",
+      "summary": "El arzobispo de Asunción, cardenal Adalberto Martínez, se interiorizó de la situación que atraviesan las familias afectadas por la crecida del río Paraguay y los embates del fenómeno El Niño durante una visita a una comunidad de la parroquia Cristo Solidario, del Bañado Sur, en Asunción.",
+      "keyPoints": [
+        "El arzobispo de Asunción, cardenal Adalberto Martínez, se interiorizó de la situación que atraviesan las familias afectadas por la crecida del río Paraguay y los embates del fenómeno El Niño durante una visita a una comunidad…",
+        "El cardenal Adalberto Martínez , arzobispo de Asunción, recorrió este sábado 12 de diciembre las zonas más afectadas por las inundaciones en el Bañado Sur , específicamente en el sector de San Cayetano y la parroquia…",
+        "Cuadrillas de la Dirección de Migraciones se sumaron a las tareas de apoyo a los damnificados."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Cardenal Adalberto Martínez recorrió el Bañado Sur y pidió ayuda urgente para damnificados",
+          "url": "https://www.abc.com.py/nacionales/2026/12/12/cardenal-adalberto-martinez-recorrio-el-banado-sur-y-pidio-ayuda-urgente-para-damnificados",
+          "publishedAt": "2026-12-12T22:19:51.000Z",
+          "image": "https://www.abc.com.py/resizer/aLzJ2-oM5GbPc3572wnO6TyGVks=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3K5N7B3P4BDMLMFRZNAHCF7AUQ.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "El cardenal Adalberto Martínez visita a familias damnificadas del Bañado Sur en Asunción",
+          "url": "https://www.ultimahora.com/el-cardenal-adalberto-martinez-visita-a-familias-damnificadas-del-banado-sur-en-asuncion",
+          "publishedAt": "2026-12-12T21:28:12.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Asisten a familias del Bañado Sur",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/asisten-a-familias-del-banado-sur",
+          "publishedAt": "2026-12-12T05:04:49.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gbCdSblNaUJaOElBsjAgNmOhR4k=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OGUW4VPRZFCNXEL4B2BQ67MVWE.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Cuadrillas de Migraciones brindan apoyo a familias damnificadas en el Bañado Sur",
+          "url": "https://www.lanacion.com.py/pais/2026/12/11/cuadrillas-de-migraciones-brindan-apoyo-a-familias-damnificadas-en-el-banado-sur",
+          "publishedAt": "2026-12-11T22:45:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/-lo9EWwi4blegtFm8QqX3ASPVLE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LOXA6XHGCVE5HMIXIAKN56FW54.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/3K5N7B3P4BDMLMFRZNAHCF7AUQ.jpg?auth=b12a6d224cddcf0d227e1d295ee948ebaa50e8b66d2d6264726736ec54ccc3e8&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/12/cardenal-adalberto-martinez-recorrio-el-banado-sur-y-pidio-ayuda-urgente-para-damnificados"
+      },
+      "firstSeenAt": "2026-12-12T06:06:51.952Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-12T23:07:23.488Z",
+      "updatedSlot": "tarde",
+      "score": 14.93
     },
     {
       "id": "ev-1ixwnrp",
@@ -559,7 +730,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T10:15:00.241Z",
       "updatedSlot": "manana",
-      "score": 14.16
+      "score": 13.86
     },
     {
       "id": "ev-08khsrp",
@@ -610,7 +781,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 12.4
+      "score": 12.1
     },
     {
       "id": "ev-0d829ks",
@@ -719,7 +890,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T19:37:14.161Z",
       "updatedSlot": "tarde",
-      "score": 11.76
+      "score": 11.47
     },
     {
       "id": "ev-0wex84s",
@@ -779,7 +950,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T16:07:21.693Z",
       "updatedSlot": "tarde",
-      "score": 11.45
+      "score": 11.16
     },
     {
       "id": "ev-03w3owa",
@@ -829,57 +1000,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T19:37:14.161Z",
       "updatedSlot": "tarde",
-      "score": 10.84
-    },
-    {
-      "id": "ev-1son0rm",
-      "title": "Palmeiras, por la final soñada",
-      "summary": "El equipo de los paraguayos Gómez, Sosa y Maurício enfrenta hoy al Mamelodi Sundowns. El idioma no es una barrera cuando se trata de compartir las costumbres de cada país y eso quedó demostrado en un divertido intercambio protagonizado por el futbolista paraguayo Ramón Sosa.",
-      "keyPoints": [
-        "El equipo de los paraguayos Gómez, Sosa y Maurício enfrenta hoy al Mamelodi Sundowns.",
-        "El idioma no es una barrera cuando se trata de compartir las costumbres de cada país y eso quedó demostrado en un divertido intercambio protagonizado por el futbolista paraguayo Ramón Sosa."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "La noche soñada de Florencia",
-          "url": "https://www.ultimahora.com/la-noche-sonada-de-florencia",
-          "publishedAt": "2026-12-12T07:00:00.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Palmeiras, por la final soñada",
-          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/12/palmeiras-por-la-final-sonada",
-          "publishedAt": "2026-12-12T05:35:51.000Z",
-          "image": "https://www.lanacion.com.py/resizer/DnnRmwwssx_LFWoLkg1ntOOOC-I=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/DH4I2IJBFRDFNLTANOQSDMHUEY.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "¡Ramón Sosa llevó el guaraní al Palmeiras!",
-          "url": "https://www.lanacion.com.py/lnpop/2026/12/11/ramon-sosa-llevo-el-guarani-al-palmeiras",
-          "publishedAt": "2026-12-11T22:52:18.000Z",
-          "image": "https://www.lanacion.com.py/resizer/6C16F75cZFtHe-6mUBYxMT4Wngk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZQ63DSOAM5AI5BDE55KPQP6TA4.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/DH4I2IJBFRDFNLTANOQSDMHUEY.jpg?auth=70df1b371938cc1431d9283f55fa67b0846adb26c9b42b0d2fe8023ccc890ea0&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/12/palmeiras-por-la-final-sonada"
-      },
-      "firstSeenAt": "2026-12-12T06:06:51.952Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-12T10:15:00.241Z",
-      "updatedSlot": "manana",
-      "score": 9.95
+      "score": 10.54
     },
     {
       "id": "ev-13kr2kw",
@@ -930,7 +1051,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-0wkwdrw",
@@ -981,7 +1102,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 9.39
+      "score": 9.09
     },
     {
       "id": "ev-0oe10j2",
@@ -1032,7 +1153,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 9.15
+      "score": 9
     },
     {
       "id": "ev-1wuwqy7",
@@ -1074,7 +1195,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 8.78
+      "score": 8.49
     },
     {
       "id": "ev-1wsrn2e",
@@ -1116,7 +1237,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 8.47
+      "score": 8.18
     },
     {
       "id": "ev-14gg24p",
@@ -1158,7 +1279,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 8.45
+      "score": 8.15
     },
     {
       "id": "ev-0mcg4cr",
@@ -1200,7 +1321,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 8.31
+      "score": 8.02
     },
     {
       "id": "ev-0w5x1vf",
@@ -1326,7 +1447,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T19:37:14.161Z",
       "updatedSlot": "tarde",
-      "score": 7.32
+      "score": 7.03
     },
     {
       "id": "ev-1flsbuv",
@@ -1368,7 +1489,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T16:07:21.693Z",
       "updatedSlot": "tarde",
-      "score": 6.28
+      "score": 5.99
     },
     {
       "id": "ev-1yyxwvj",
@@ -1406,7 +1527,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 5.94
+      "score": 5.65
     },
     {
       "id": "ev-0ub2qhc",
@@ -1448,49 +1569,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 5.8
-    },
-    {
-      "id": "ev-0hyp4us",
-      "title": "Cuadrillas de Migraciones brindan apoyo a familias damnificadas en el Bañado Sur",
-      "summary": "La asistencia se desarrolla en el marco de la emergencia declarada por las inundaciones y los temporales. Cuadrillas de la Dirección de Migraciones se sumaron a las tareas de apoyo a los damnificados.",
-      "keyPoints": [
-        "La asistencia se desarrolla en el marco de la emergencia declarada por las inundaciones y los temporales.",
-        "Cuadrillas de la Dirección de Migraciones se sumaron a las tareas de apoyo a los damnificados."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Asisten a familias del Bañado Sur",
-          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/asisten-a-familias-del-banado-sur",
-          "publishedAt": "2026-12-12T05:04:49.000Z",
-          "image": "https://www.lanacion.com.py/resizer/gbCdSblNaUJaOElBsjAgNmOhR4k=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OGUW4VPRZFCNXEL4B2BQ67MVWE.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Cuadrillas de Migraciones brindan apoyo a familias damnificadas en el Bañado Sur",
-          "url": "https://www.lanacion.com.py/pais/2026/12/11/cuadrillas-de-migraciones-brindan-apoyo-a-familias-damnificadas-en-el-banado-sur",
-          "publishedAt": "2026-12-11T22:45:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/-lo9EWwi4blegtFm8QqX3ASPVLE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LOXA6XHGCVE5HMIXIAKN56FW54.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/LOXA6XHGCVE5HMIXIAKN56FW54.jpg?auth=10a511731218a1d6f17fce07f7cdd4cbabff672229df0ab8de461f0ded56f8b7&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/11/cuadrillas-de-migraciones-brindan-apoyo-a-familias-damnificadas-en-el-banado-sur"
-      },
-      "firstSeenAt": "2026-12-12T06:06:51.952Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-12T06:06:51.952Z",
-      "updatedSlot": "manana",
-      "score": 5.79
+      "score": 5.51
     },
     {
       "id": "ev-1kl1e9c",
@@ -1532,7 +1611,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 5.7
+      "score": 5.4
     },
     {
       "id": "ev-0bex113",
@@ -1574,7 +1653,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-1ozqreg",
@@ -1616,7 +1695,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 5.23
+      "score": 5
     },
     {
       "id": "ev-1wzt3e8",
@@ -1649,7 +1728,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.85
+      "score": 4.56
     },
     {
       "id": "ev-05h9b69",
@@ -1682,7 +1761,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.81
+      "score": 4.52
     },
     {
       "id": "ev-1gui2ul",
@@ -1715,7 +1794,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.79
+      "score": 4.49
     },
     {
       "id": "ev-01s55wp",
@@ -1748,7 +1827,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.78
+      "score": 4.49
     },
     {
       "id": "ev-1dn9arm",
@@ -1781,7 +1860,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.74
+      "score": 4.45
     },
     {
       "id": "ev-07aeynk",
@@ -1814,7 +1893,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.74
+      "score": 4.45
     },
     {
       "id": "ev-0v29xne",
@@ -1847,7 +1926,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.73
+      "score": 4.44
     },
     {
       "id": "ev-087yqke",
@@ -1880,7 +1959,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.73
+      "score": 4.43
     },
     {
       "id": "ev-1i6a7zf",
@@ -1913,7 +1992,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-1ct6rud",
@@ -1946,7 +2025,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-141sb28",
@@ -1979,7 +2058,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0xb18sw",
@@ -2012,7 +2091,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-14x34wu",
@@ -2041,7 +2120,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.36
+      "score": 4.07
     },
     {
       "id": "ev-1fda457",
@@ -2074,7 +2153,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.24
+      "score": 4
     },
     {
       "id": "ev-0zbsl54",
@@ -2103,7 +2182,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-0m7vmkz",
@@ -2183,7 +2262,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 3.91
+      "score": 3.61
     },
     {
       "id": "ev-1htsrft",
@@ -2225,7 +2304,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T16:07:21.693Z",
       "updatedSlot": "tarde",
-      "score": 3.84
+      "score": 3.55
     },
     {
       "id": "ev-0satuj9",
@@ -2263,7 +2342,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 3.18
+      "score": 2.89
     },
     {
       "id": "ev-0fkamxu",
@@ -2296,7 +2375,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 2.33
+      "score": 2.04
     },
     {
       "id": "ev-1v49872",
@@ -2329,7 +2408,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-12T06:06:51.952Z",
       "updatedSlot": "manana",
-      "score": 2.32
+      "score": 2.03
     }
   ],
   "runs": [
@@ -2360,6 +2439,13 @@
       "added": 0,
       "updated": 4,
       "candidates": 4
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-12T23:07:23.488Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 8
     }
   ]
 }

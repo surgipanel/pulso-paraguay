@@ -1,5 +1,37 @@
 [
   {
+    "startedAt": "2026-12-12T23:07:23.488Z",
+    "finishedAt": "2026-12-12T23:09:04.172Z",
+    "edition": "2026-12-12",
+    "slot": "tarde",
+    "ok": true,
+    "error": null,
+    "aiMode": "ia",
+    "model": "claude-haiku-5-5",
+    "articles": 266,
+    "clusters": 227,
+    "candidates": 8,
+    "added": 0,
+    "updated": 6,
+    "eventsTotal": 50,
+    "sourcesOk": 7,
+    "sourcesTotal": 11,
+    "ai": {
+      "mode": "ia",
+      "aiCalls": 0,
+      "aiErrors": [
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chxg3FgfNGozGFLqo2TJR\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chxg3GFA2QTP1itBQFVp6\"}"
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "fallbacks": 8
+    },
+    "forced": false
+  },
+  {
     "startedAt": "2026-12-12T19:37:14.161Z",
     "finishedAt": "2026-12-12T19:38:49.055Z",
     "edition": "2026-12-12",
@@ -2616,37 +2648,6 @@
       "cacheReadTokens": 0,
       "cacheWriteTokens": 0,
       "fallbacks": 60
-    },
-    "forced": false
-  },
-  {
-    "startedAt": "2026-11-28T23:07:21.117Z",
-    "finishedAt": "2026-11-28T23:08:54.473Z",
-    "edition": "2026-11-28",
-    "slot": "tarde",
-    "ok": true,
-    "error": null,
-    "aiMode": "ia",
-    "model": "claude-haiku-5-5",
-    "articles": 249,
-    "clusters": 195,
-    "candidates": 3,
-    "added": 0,
-    "updated": 2,
-    "eventsTotal": 50,
-    "sourcesOk": 7,
-    "sourcesTotal": 11,
-    "ai": {
-      "mode": "ia",
-      "aiCalls": 0,
-      "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWAi4m5q7ze4Fkgz7bTj\"}"
-      ],
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheReadTokens": 0,
-      "cacheWriteTokens": 0,
-      "fallbacks": 3
     },
     "forced": false
   }
