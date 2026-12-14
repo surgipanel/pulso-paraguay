@@ -1,20 +1,20 @@
 {
   "date": "2026-12-14",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-14T16:07:14.318Z",
+  "generatedAt": "2026-12-14T19:37:15.707Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-1lmpjx2",
-      "title": "Meteorología anuncia tormentas severas en gran parte del país",
-      "summary": "La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h. La Dirección de Meteorología actualizó esta siesta su sistema y mantiene la probabilidad de fenómenos de tiempo severo durante la tarde de este domingo.",
+      "title": "Tormentas avanzan hacia Central y amenazan con fuertes ráfagas",
+      "summary": "La Dirección de Meteorología advierte sobre precipitaciones intensas, descargas eléctricas y vientos que podrían rondar los 90 km/h. El pronóstico oficial también contempla lluvias con ocasionales tormentas para Asunción durante esta jornada. La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h.",
       "keyPoints": [
+        "La Dirección de Meteorología advierte sobre precipitaciones intensas, descargas eléctricas y vientos que podrían rondar los 90 km/h.",
         "La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h.",
         "La Dirección de Meteorología actualizó esta siesta su sistema y mantiene la probabilidad de fenómenos de tiempo severo durante la tarde de este domingo.",
-        "La Dirección de Meteorología advierte sobre precipitaciones intensas, descargas eléctricas y vientos que podrían rondar los 90 km/h.",
-        "La Dirección de Meteorología e Hidrología emitió un boletín especial ante el ingreso de un frente de tormentas que afectará a todo el país entre el lunes 14 y el martes 15 de diciembre de 2026…"
+        "Un sistema de tormentas con rápido desarrollo e intensificación afecta desde las primeras horas de esta tarde a gran parte del territorio nacional, según el boletín especial emitido a las 13:44 por la Dirección de Meteorología…"
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Renuevan alerta por tormentas: atención si estás en estas zonas del país",
+          "url": "https://www.abc.com.py/clima/2026/12/14/renuevan-alerta-por-tormentas-atencion-si-estas-en-estas-zonas-del-pais",
+          "publishedAt": "2026-12-14T17:45:45.000Z",
+          "image": "https://www.abc.com.py/resizer/T8jrbu2GOXdHYQq2YgdxuJHSLuA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/G4GR44D26BALZNKXXGRYQRIKRU.jpg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -176,15 +184,15 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/6CHHP4HZYJDYRN4HATBWJYPOLQ.jpg?auth=ba2e66f8a10821777a6d95de9861db5aca231a6ea090ccbf2c18a594ca23e6bb&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/14/meteorologia-anuncia-tormentas-severas-en-gran-parte-del-pais"
+        "url": "https://statics.elnacional.com.py/2023/11/6a7be68fae7b8b9c7e38f7ad882c5c6c.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/tormentas-avanzan-central-amenazan-fuertes-rafagas-n116759"
       },
       "firstSeenAt": "2026-12-14T03:58:48.299Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedAt": "2026-12-14T19:37:15.707Z",
       "updatedSlot": "tarde",
-      "score": 26.95
+      "score": 26.85
     },
     {
       "id": "ev-1dvhb2d",
@@ -251,7 +259,155 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T16:07:14.318Z",
       "updatedSlot": "tarde",
-      "score": 17.75
+      "score": 17.46
+    },
+    {
+      "id": "ev-1dzivp2",
+      "title": "Reclamo por servicios básicos: ministro Baruja quedó en medio de una protesta en Itá",
+      "summary": "El ministro de Obras Públicas, Juan Carlos Baruja, quedó noche en medio de una protesta impulsada por un grupo de pobladores de Itá, departamento Central, quienes, a través de manifestaciones en inmediaciones del peaje de la ciudad, sobre la Ruta PY01, reclamaron el suministro de agua potable y energía eléctrica.",
+      "keyPoints": [
+        "El ministro de Obras Públicas, Juan Carlos Baruja, quedó noche en medio de una protesta impulsada por un grupo de pobladores de Itá, departamento Central, quienes, a través de manifestaciones en inmediaciones del peaje de la…",
+        "Pobladores de Itá retuvieron al ministro Juan Carlos Baruja durante una protesta por los siete días sin energía eléctrica y exigieron la presencia de cuadrillas de la ANDE para restablecer el servicio."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Retienen al ministro Juan Carlos Baruja durante protesta por falta de energía eléctrica en Itá",
+          "url": "https://www.npy.com.py/noticias/nacionales/retienen-al-ministro-juan-carlos-baruja-durante-protesta-por-falta-de-energia-electrica-en-ita",
+          "publishedAt": "2026-12-14T10:30:13.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Reclamo por servicios básicos: ministro Baruja quedó en medio de una protesta en Itá",
+          "url": "https://www.lanacion.com.py/politica/2026/12/14/reclamo-por-servicios-basicos-ministro-baruja-quedo-en-medio-de-una-protesta-en-ita",
+          "publishedAt": "2026-12-14T10:21:21.000Z",
+          "image": "https://www.lanacion.com.py/resizer/yZiQbAx2v-uqmWdDOoHqcg0kRFg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YGINTVQ7FVC7RFWFLWRG2LED3I.jfif"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Itá: vecinos retienen al ministro Baruja y condicionan liberación a reposición de servicios",
+          "url": "https://www.abc.com.py/nacionales/2026/12/13/ita-vecinos-retienen-al-ministro-baruja-y-condicionan-liberacion-a-reposicion-de-servicios",
+          "publishedAt": "2026-12-14T02:50:16.000Z",
+          "image": "https://www.abc.com.py/resizer/mxlMnR5Zfa2Yqp4_rHEG8mBQinQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3OF6QRDEWNAGPOTFZ3XRDLWE4Y.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "VIDEO | Manifestantes retuvieron a Baruja durante protesta pidiendo agua y energía",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/13/video-manifestantes-retuvieron-a-baruja-durante-protesta-pidiendo-agua-y-energia",
+          "publishedAt": "2026-12-14T00:56:36.659Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/XHTOXAZPCJGWBOOH7XGV3KSMAY.jpg?auth=81d34f66916cfd02d1d4f9c3f01761d46f81ba8083ce5a9fdd5be5263951b4da&width=1200&height=630&smart=true"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YGINTVQ7FVC7RFWFLWRG2LED3I.jfif?auth=cc2b821d79dbb585903aa79ccb13f6805d370b6af9d948ff7027c4965bc98b15&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/14/reclamo-por-servicios-basicos-ministro-baruja-quedo-en-medio-de-una-protesta-en-ita"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T19:37:15.707Z",
+      "updatedSlot": "tarde",
+      "score": 17.24
+    },
+    {
+      "id": "ev-0iq4xdq",
+      "title": "Terremoto de magnitud 5,8 sacude el noroeste de China: más de 60 muertos y decenas de heridos",
+      "summary": "Un terremoto de magnitud 5,8 sacudió la provincia de Gansu, en el noroeste de China, y dejó al menos 61 muertos y decenas de heridos. Los equipos de emergencia continúan las tareas de búsqueda y rescate, mientras 41 personas permanecen atrapadas bajo los escombros de edificios derrumbados.",
+      "keyPoints": [
+        "Un terremoto de magnitud 5,8 sacudió la provincia de Gansu, en el noroeste de China, y dejó al menos 61 muertos y decenas de heridos.",
+        "El sismo de magnitud 5,8 sacudió la provincia de Gansu y la región de Ningxia."
+      ],
+      "category": "tecnologia",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Terremoto de magnitud 5,8 sacude el noroeste de China: más de 60 muertos y decenas de heridos",
+          "url": "https://www.adndigital.com.py/terremoto-de-magnitud-58-sacude-el-noroeste-de-china-mas-de-60-muertos-y-decenas-de-heridos",
+          "publishedAt": "2026-12-14T17:45:24.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-14-at-144342.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Al menos 62 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.ultimahora.com/al-menos-62-muertos-por-un-terremoto-de-magnitud-5-8-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T12:04:53.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Aumenta a 62 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-62-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T11:40:12.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Terremoto en China deja al menos 61 muertos y más de 120 heridos en el noroeste del país",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/14/terremoto-en-china-deja-al-menos-61-muertos-y-mas-de-120-heridos-en-el-noroeste-del-pais",
+          "publishedAt": "2026-12-14T10:42:17.000Z",
+          "image": "https://www.lanacion.com.py/resizer/mcLjKYmeklmj_4kQ_GDDtINSWbs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VZKLS2RR5BBTTH4D3UMJDP2VUU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Aumenta a 61 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-61-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T06:00:15.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Aumenta a 39 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-39-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T03:10:11.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Al menos 16 muertos y 66 heridos provoca terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.abc.com.py/internacionales/2026/12/13/al-menos-16-muertos-y-66-heridos-provoca-terremoto-de-magnitud-58-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T02:25:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+          "url": "https://www.abc.com.py/internacionales/2026/12/13/al-menos-16-muertos-por-un-terremoto-de-magnitud-58-en-el-noroeste-de-china",
+          "publishedAt": "2026-12-14T01:25:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-14-at-144342.jpeg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/terremoto-de-magnitud-58-sacude-el-noroeste-de-china-mas-de-60-muertos-y-decenas-de-heridos"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T19:37:15.707Z",
+      "updatedSlot": "tarde",
+      "score": 15.34
     },
     {
       "id": "ev-00wcygf",
@@ -319,90 +475,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T16:07:14.318Z",
       "updatedSlot": "tarde",
-      "score": 14.92
-    },
-    {
-      "id": "ev-0iq4xdq",
-      "title": "Al menos 62 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-      "summary": "El número de personas muertas por el terremoto de magnitud 5,8 que sacudió este lunes el noroeste de China aumentó a 62, mientras que la cifra de heridos ascendió a 129, según el más reciente balance difundido por las autoridades locales.",
-      "keyPoints": [
-        "El número de personas muertas por el terremoto de magnitud 5,8 que sacudió este lunes el noroeste de China aumentó a 62, mientras que la cifra de heridos ascendió a 129, según el más reciente balance…",
-        "El sismo se registró a las 05:13 hora local (21:13 GMT del domingo) en el condado de Huining, perteneciente a la ciudad de Baiyin, en la provincia de Gansu, con epicentro a diez kilómetros de profundidad…",
-        "El sismo de magnitud 5,8 sacudió la provincia de Gansu y la región de Ningxia."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Al menos 62 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.ultimahora.com/al-menos-62-muertos-por-un-terremoto-de-magnitud-5-8-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T12:04:53.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Aumenta a 62 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-62-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T11:40:12.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Terremoto en China deja al menos 61 muertos y más de 120 heridos en el noroeste del país",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/14/terremoto-en-china-deja-al-menos-61-muertos-y-mas-de-120-heridos-en-el-noroeste-del-pais",
-          "publishedAt": "2026-12-14T10:42:17.000Z",
-          "image": "https://www.lanacion.com.py/resizer/mcLjKYmeklmj_4kQ_GDDtINSWbs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VZKLS2RR5BBTTH4D3UMJDP2VUU.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Aumenta a 61 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-61-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T06:00:15.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Aumenta a 39 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.abc.com.py/internacionales/2026/12/14/aumenta-a-39-el-numero-de-muertos-por-el-terremoto-de-magnitud-58-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T03:10:11.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Al menos 16 muertos y 66 heridos provoca terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.abc.com.py/internacionales/2026/12/13/al-menos-16-muertos-y-66-heridos-provoca-terremoto-de-magnitud-58-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T02:25:14.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-          "url": "https://www.abc.com.py/internacionales/2026/12/13/al-menos-16-muertos-por-un-terremoto-de-magnitud-58-en-el-noroeste-de-china",
-          "publishedAt": "2026-12-14T01:25:05.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/VZKLS2RR5BBTTH4D3UMJDP2VUU.jpg?auth=21c6839134b1146f0816ab07978b7bb0f19b6ae5a06dcf7005875245166142ff&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/14/terremoto-en-china-deja-al-menos-61-muertos-y-mas-de-120-heridos-en-el-noroeste-del-pais"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T12:07:12.438Z",
-      "updatedSlot": "manana",
-      "score": 12.16
+      "score": 14.63
     },
     {
       "id": "ev-0th7u1i",
@@ -452,7 +525,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T16:07:14.318Z",
       "updatedSlot": "tarde",
-      "score": 10.92
+      "score": 10.63
     },
     {
       "id": "ev-0qyu2xk",
@@ -502,7 +575,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T16:07:14.318Z",
       "updatedSlot": "tarde",
-      "score": 10.72
+      "score": 10.43
     },
     {
       "id": "ev-19hvq45",
@@ -552,7 +625,49 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T08:07:12.601Z",
       "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.95
+    },
+    {
+      "id": "ev-1u93x31",
+      "title": "Temporal en Paraguay: MEC asegura que los refugios en escuelas son por 48 a 72 horas",
+      "summary": "La medida anunciada por el Ministerio de Educación y Ciencias (MEC) alcanza a instituciones educativas públicas de Asunción y siete departamentos del país —Presidente Hayes, Cordillera, Ñeembucú, San Pedro, Canindeyú, Concepción y Misiones— y busca ofrecer un resguardo seguro inmediato a las familias afectadas.",
+      "keyPoints": [
+        "La medida anunciada por el Ministerio de Educación y Ciencias (MEC) alcanza a instituciones educativas públicas de Asunción y siete departamentos del país —Presidente Hayes, Cordillera, Ñeembucú, San Pedro, Canindeyú, Concepción y Misiones— y busca ofrecer…",
+        "Los espacios seguros se encuentran en Presidente Hayes, San Pedro, Ñeembucú, Cordillera, Misiones, Concepción, Canindeyú y Asunción."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Temporal en Paraguay: MEC asegura que los refugios en escuelas son por 48 a 72 horas",
+          "url": "https://www.abc.com.py/nacionales/2026/12/14/temporal-en-paraguay-mec-aclara-que-los-refugios-en-escuelas-son-por-48-a-72-horas",
+          "publishedAt": "2026-12-14T16:11:42.000Z",
+          "image": "https://www.abc.com.py/resizer/8YnLs3y3GZcWvbbQ83MQCZMROqU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/Y2S7MY4BDFDUZNDVMN23KLDRDA.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Dispondrán de 51 instituciones educativas como espacios seguros",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/dispondran-de-51-instituciones-educativas-como-espacios-seguros",
+          "publishedAt": "2026-12-14T03:45:53.000Z",
+          "image": "https://www.lanacion.com.py/resizer/P8oDyiwoabtO9jN8jBohZ4WKEME=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6EFOURN3JJAXTO53TCHXA5N3II.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/Y2S7MY4BDFDUZNDVMN23KLDRDA.jpg?auth=635b3257fa7aa3385e672104ec8128f3a88449e2d0c1171d72a9a25b807d5fcf&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/14/temporal-en-paraguay-mec-aclara-que-los-refugios-en-escuelas-son-por-48-a-72-horas"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T19:37:15.707Z",
+      "updatedSlot": "tarde",
+      "score": 9.71
     },
     {
       "id": "ev-0kjrgnn",
@@ -603,7 +718,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 9.91
+      "score": 9.62
     },
     {
       "id": "ev-0p19zpm",
@@ -645,49 +760,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.91
-    },
-    {
-      "id": "ev-1dzivp2",
-      "title": "Itá: vecinos retienen al ministro Baruja y condicionan liberación a reposición de servicios",
-      "summary": "La indignación por la prolongada falta de energía eléctrica y agua derivó en una manifestación en la compañía Oculto de Itá , donde el ministro de Obras Públicas, J uan Carlos Baruja , quedó retenido por los pobladores . Los vecinos condicionan la liberación de la zona a una respuesta concreta de las instituciones responsables.",
-      "keyPoints": [
-        "La indignación por la prolongada falta de energía eléctrica y agua derivó en una manifestación en la compañía Oculto de Itá , donde el ministro de Obras Públicas, J uan Carlos Baruja , quedó retenido por…",
-        "Un grupo de manifestantes retuvo al ministro del MOPC, Juan Carlos Baruja, durante una manifestación en la que exigen el restablecimiento de los servicios de energía eléctrica y agua potable."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Itá: vecinos retienen al ministro Baruja y condicionan liberación a reposición de servicios",
-          "url": "https://www.abc.com.py/nacionales/2026/12/13/ita-vecinos-retienen-al-ministro-baruja-y-condicionan-liberacion-a-reposicion-de-servicios",
-          "publishedAt": "2026-12-14T02:50:16.000Z",
-          "image": "https://www.abc.com.py/resizer/mxlMnR5Zfa2Yqp4_rHEG8mBQinQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3OF6QRDEWNAGPOTFZ3XRDLWE4Y.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "VIDEO | Manifestantes retuvieron a Baruja durante protesta pidiendo agua y energía",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/13/video-manifestantes-retuvieron-a-baruja-durante-protesta-pidiendo-agua-y-energia",
-          "publishedAt": "2026-12-14T00:56:36.659Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/XHTOXAZPCJGWBOOH7XGV3KSMAY.jpg?auth=81d34f66916cfd02d1d4f9c3f01761d46f81ba8083ce5a9fdd5be5263951b4da&width=1200&height=630&smart=true"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/3OF6QRDEWNAGPOTFZ3XRDLWE4Y.jpg?auth=df4cfbf45e2c1dcb6a498608cab375069ed2ecb12ac34e4a5de4f0b7683595e9&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/13/ita-vecinos-retienen-al-ministro-baruja-y-condicionan-liberacion-a-reposicion-de-servicios"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T03:58:48.299Z",
-      "updatedSlot": "manana",
-      "score": 8.89
+      "score": 8.62
     },
     {
       "id": "ev-1xgn8ek",
@@ -729,7 +802,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.68
+      "score": 8.39
     },
     {
       "id": "ev-054924x",
@@ -771,7 +844,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.66
+      "score": 8.37
     },
     {
       "id": "ev-1utjm9m",
@@ -813,7 +886,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.59
+      "score": 8.3
     },
     {
       "id": "ev-1x892t6",
@@ -855,7 +928,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.28
+      "score": 8
     },
     {
       "id": "ev-12vr00d",
@@ -906,7 +979,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T12:07:12.438Z",
       "updatedSlot": "manana",
-      "score": 7.57
+      "score": 7.28
     },
     {
       "id": "ev-19l3xpr",
@@ -957,7 +1030,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.99
+      "score": 6.7
     },
     {
       "id": "ev-136buhy",
@@ -999,7 +1072,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T12:07:12.438Z",
       "updatedSlot": "manana",
-      "score": 6.62
+      "score": 6.33
     },
     {
       "id": "ev-1bl4hs3",
@@ -1041,7 +1114,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1mvcedt",
@@ -1083,7 +1156,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1sohe3a",
@@ -1125,7 +1198,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0mz0vy9",
@@ -1167,7 +1240,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1a0bo4s",
@@ -1209,7 +1282,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.7
+      "score": 5.5
     },
     {
       "id": "ev-0ut2mbl",
@@ -1251,7 +1324,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.67
+      "score": 5.5
     },
     {
       "id": "ev-0j21zvi",
@@ -1293,7 +1366,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.67
+      "score": 5.5
     },
     {
       "id": "ev-09smjyo",
@@ -1335,40 +1408,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.47
-    },
-    {
-      "id": "ev-1u93x31",
-      "title": "Dispondrán de 51 instituciones educativas como espacios seguros",
-      "summary": "Los espacios seguros se encuentran en Presidente Hayes, San Pedro, Ñeembucú, Cordillera, Misiones, Concepción, Canindeyú y Asunción.",
-      "keyPoints": [
-        "Los espacios seguros se encuentran en Presidente Hayes, San Pedro, Ñeembucú, Cordillera, Misiones, Concepción, Canindeyú y Asunción."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Dispondrán de 51 instituciones educativas como espacios seguros",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/dispondran-de-51-instituciones-educativas-como-espacios-seguros",
-          "publishedAt": "2026-12-14T03:45:53.000Z",
-          "image": "https://www.lanacion.com.py/resizer/P8oDyiwoabtO9jN8jBohZ4WKEME=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6EFOURN3JJAXTO53TCHXA5N3II.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/6EFOURN3JJAXTO53TCHXA5N3II.jpg?auth=5fb02ad9a3b9bc0e0a55ad6a763a49c433c96d99721cc8e797ed1436f36f2933&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/dispondran-de-51-instituciones-educativas-como-espacios-seguros"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T03:58:48.299Z",
-      "updatedSlot": "manana",
-      "score": 4.97
+      "score": 5.18
     },
     {
       "id": "ev-0bgcfkn",
@@ -1401,7 +1441,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.97
+      "score": 4.68
     },
     {
       "id": "ev-000e34g",
@@ -1434,7 +1474,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.97
+      "score": 4.68
     },
     {
       "id": "ev-0bewvob",
@@ -1467,7 +1507,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.96
+      "score": 4.67
     },
     {
       "id": "ev-0wh05ct",
@@ -1496,7 +1536,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.94
+      "score": 4.65
     },
     {
       "id": "ev-0q5i0eh",
@@ -1529,7 +1569,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-097slhz",
@@ -1562,7 +1602,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-0wisf7o",
@@ -1595,7 +1635,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-04korvk",
@@ -1628,7 +1668,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-148ggpw",
@@ -1661,7 +1701,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-1jp5ii0",
@@ -1694,7 +1734,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-11pusay",
@@ -1723,7 +1763,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-0q1mzjn",
@@ -1752,7 +1792,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-1nb46wm",
@@ -1785,7 +1825,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-0l3a99k",
@@ -1814,7 +1854,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.84
+      "score": 4.55
     },
     {
       "id": "ev-15v0iz3",
@@ -1843,7 +1883,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.58
+      "score": 4.29
     },
     {
       "id": "ev-1588ewu",
@@ -1876,7 +1916,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.57
+      "score": 4.28
     },
     {
       "id": "ev-0l0kset",
@@ -1909,7 +1949,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.57
+      "score": 4.28
     },
     {
       "id": "ev-1uvl33c",
@@ -1942,7 +1982,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.28
+      "score": 4
     },
     {
       "id": "ev-0pj9uzb",
@@ -1975,7 +2015,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.25
+      "score": 4
     },
     {
       "id": "ev-1n04oys",
@@ -2008,7 +2048,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.25
+      "score": 4
     },
     {
       "id": "ev-0lns0a8",
@@ -2041,7 +2081,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-046itr8",
@@ -2074,7 +2114,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.17
+      "score": 4
     },
     {
       "id": "ev-0qe37kd",
@@ -2170,6 +2210,13 @@
       "at": "2026-12-14T16:07:14.318Z",
       "added": 0,
       "updated": 5,
+      "candidates": 9
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-14T19:37:15.707Z",
+      "added": 0,
+      "updated": 4,
       "candidates": 9
     }
   ]
