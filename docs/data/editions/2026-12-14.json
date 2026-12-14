@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-14T12:07:12.438Z",
+  "generatedAt": "2026-12-14T16:07:14.318Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -9,12 +9,12 @@
     {
       "id": "ev-1lmpjx2",
       "title": "Meteorología anuncia tormentas severas en gran parte del país",
-      "summary": "La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h. Meteorología advierte sobre la continuidad de tormentas eléctricas y posibles fenómenos de tiempo severo puntuales durante las primeras horas de este lunes, principalmente en el sur y centro de la Región Oriental.",
+      "summary": "La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h. La Dirección de Meteorología actualizó esta siesta su sistema y mantiene la probabilidad de fenómenos de tiempo severo durante la tarde de este domingo.",
       "keyPoints": [
         "La alerta es para hoy y mañana y se esperan vientos fuertes que podrían alcanzar los 90 km/h.",
-        "Meteorología advierte sobre la continuidad de tormentas eléctricas y posibles fenómenos de tiempo severo puntuales durante las primeras horas de este lunes, principalmente en el sur y centro de la Región Oriental.",
-        "La Dirección de Meteorología e Hidrología (DMH/DINAC) emitió este domingo 13 de diciembre, a las 19:14, un aviso meteorológico puntual ante el desarrollo e intensificación de una celda de tormentas sobre el suroeste de la Región…",
-        "La tercera semana del último mes del año arranca bajo la influencia de un sistema de tormentas que empezó a afectar anoche el departamento de Ñeembucú y sigue desplazándose sobre el territorio nacional."
+        "La Dirección de Meteorología actualizó esta siesta su sistema y mantiene la probabilidad de fenómenos de tiempo severo durante la tarde de este domingo.",
+        "La Dirección de Meteorología advierte sobre precipitaciones intensas, descargas eléctricas y vientos que podrían rondar los 90 km/h.",
+        "La Dirección de Meteorología e Hidrología emitió un boletín especial ante el ingreso de un frente de tormentas que afectará a todo el país entre el lunes 14 y el martes 15 de diciembre de 2026…"
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -23,12 +23,36 @@
       "model": null,
       "sources": [
         {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Tormentas avanzan hacia Central y amenazan con fuertes ráfagas",
+          "url": "https://elnacional.com.py/nacionales/tormentas-avanzan-central-amenazan-fuertes-rafagas-n116759",
+          "publishedAt": "2026-12-14T15:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2023/11/6a7be68fae7b8b9c7e38f7ad882c5c6c.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Zona de tormenta afecta a siete departamentos",
+          "url": "https://www.abc.com.py/clima/2026/12/14/zona-de-tormenta-afecta-a-siete-departamentos",
+          "publishedAt": "2026-12-14T15:18:32.000Z",
+          "image": "https://www.abc.com.py/resizer/2dyvg5AArY8LOphsu55zuKrLQww=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/GKLE7YKMQNDUPBEG2SCFM6UQPM.jpg"
+        },
+        {
           "sourceId": "ultimahora",
           "sourceName": "Última Hora",
           "title": "Severo temporal golpea a Misiones e Itapúa y avanza hacia la capital",
           "url": "https://www.ultimahora.com/severo-temporal-golpea-a-misiones-e-itapua-y-avanza-hacia-la-capital",
           "publishedAt": "2026-12-14T10:25:29.000Z",
           "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Clima en Paraguay: Temporal castiga al sur y amenaza con extenderse a todo el país",
+          "url": "https://elnacional.com.py/nacionales/clima-paraguay-temporal-castiga-sur-amenaza-extenderse-todo-pais-n116727",
+          "publishedAt": "2026-12-14T10:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6ada05186b900.webp"
         },
         {
           "sourceId": "abc",
@@ -158,9 +182,9 @@
       },
       "firstSeenAt": "2026-12-14T03:58:48.299Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-14T12:07:12.438Z",
-      "updatedSlot": "manana",
-      "score": 26.86
+      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedSlot": "tarde",
+      "score": 26.95
     },
     {
       "id": "ev-1dvhb2d",
@@ -169,14 +193,22 @@
       "keyPoints": [
         "Está en el Bloque K del Parque Olímpico, abierto todos los días, de 8:00 a 18:00, inclusive los fines de semana.",
         "El MIC y el Comité Olímpico Paraguayo ponen a disposición un espacio equipado con internet exclusivo, generador eléctrico y mobiliario en el Parque Olímpico.",
-        "El Ministerio de Industria y Comercio y el Comité Olímpico Paraguayo habilitan un espacio gratuito de coworking para 60 emprendedores y Mipymes."
+        "La iniciativa, en alianza con el Comité Olímpico Paraguayo, ofrece conectividad exclusiva, energía de respaldo y espacios equipados para que los negocios puedan seguir operando mientras persistan las dificultades ocasionadas por la emergencia climática."
       ],
-      "category": "economia",
+      "category": "tecnologia",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "MIC habilita espacio de trabajo para mipymes y emprendedores afectados por el temporal",
+          "url": "https://www.lanacion.com.py/foco/2026/12/14/mic-habilita-espacio-de-trabajo-para-mipymes-y-emprendedores-afectados-por-el-temporal",
+          "publishedAt": "2026-12-14T13:06:42.000Z",
+          "image": "https://www.lanacion.com.py/resizer/jgl8tTOes3eN0keB6tSQKYUhzfg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PUHWQ2HL6RGQBOEMX23WVPWUW4.jpg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -217,9 +249,77 @@
       },
       "firstSeenAt": "2026-12-14T03:58:48.299Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-14T12:07:12.438Z",
-      "updatedSlot": "manana",
-      "score": 17.88
+      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedSlot": "tarde",
+      "score": 17.75
+    },
+    {
+      "id": "ev-00wcygf",
+      "title": "Caso Ueno: instalan equipos para extraer datos de los tres teléfonos de Santiago Peña",
+      "summary": "Ante la presencia del juez penal de garantías especializado contra el crimen organizado, Osmar Legal, se procedió este lunes a la instalación de los equipos técnicos a ser utilizados para la extracción de datos de los tres teléfonos celulares correspondientes al destituido expresidente de la República, Santiago Peña, en el marco de la causa judicial Ueno Bank.",
+      "keyPoints": [
+        "Ante la presencia del juez penal de garantías especializado contra el crimen organizado, Osmar Legal, se procedió este lunes a la instalación de los equipos técnicos a ser utilizados para la extracción de datos de los…",
+        "El juez Osmar Legal supervisa la diligencia técnica para acceder al contenido del teléfono del expresidente, imputado en la causa Ueno.",
+        "Tras postergarse por el temporal, esta mañana se inicia la extracción de datos de los tres iPhone de Santiago Peña ante el juez Osmar Legal, en el marco del caso Ueno Bank.",
+        "Los peritos de la Fiscalía iniciaron hoy el proceso de extracción de datos de los 3 celulares que fueron incautados al ex presidente Santiago Peña como parte de la investigación penal en su contra y de…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Por fin se sabrá qué datos contienen los celulares incautados al ex presidente Peña",
+          "url": "https://www.adndigital.com.py/por-fin-se-sabra-que-datos-contienen-los-celulares-incautados-al-ex-presidente-pena",
+          "publishedAt": "2026-12-14T15:10:17.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Video: realizan extracción de datos del teléfono celular de Santiago Peña",
+          "url": "https://elnacional.com.py/politica/video-realizan-extraccion-datos-telefono-celular-santiago-pena-n116752",
+          "publishedAt": "2026-12-14T15:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b005915d56a2.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Ueno: instalan equipos para extraer datos de los tres teléfonos de Santiago Peña",
+          "url": "https://www.lanacion.com.py/politica/2026/12/14/caso-ueno-instalan-equipos-para-extraer-datos-de-los-tres-telefonos-de-santiago-pena",
+          "publishedAt": "2026-12-14T14:09:03.000Z",
+          "image": "https://www.lanacion.com.py/resizer/BjibapqESLTouvI2AgsPA2uWq8Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2M3KD6W2VFWFFJWZYVK4FF4JQ.jfif"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Inician peritaje de tres aparatos telefónicos de Santiago Peña",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/inician-peritaje-de-tres-aparatos-telefonicos-de-santiago-pena",
+          "publishedAt": "2026-12-14T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/rQePin-SsGabHcnfeXM_poO3btY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JJAUSHHNPFC6JKO4AJTO343H5U.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Este lunes inicia peritaje de los tres teléfonos de Santiago Peña",
+          "url": "https://www.lanacion.com.py/politica/2026/12/13/este-lunes-inicia-peritaje-de-los-tres-telefonos-de-santiago-pena",
+          "publishedAt": "2026-12-13T19:02:03.000Z",
+          "image": "https://www.lanacion.com.py/resizer/MaPvBiIQEHGxrTImRvAL3-3i0oM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5JSVPB3A3JHA7ER3U6PAQDZ7RY.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/O2M3KD6W2VFWFFJWZYVK4FF4JQ.jfif?auth=1d330cac58bc5a4f7b1a367a32970e337eb681bf99b1adb910b743bc61c75d56&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/14/caso-ueno-instalan-equipos-para-extraer-datos-de-los-tres-telefonos-de-santiago-pena"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedSlot": "tarde",
+      "score": 14.92
     },
     {
       "id": "ev-0iq4xdq",
@@ -302,7 +402,107 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T12:07:12.438Z",
       "updatedSlot": "manana",
-      "score": 12.5
+      "score": 12.16
+    },
+    {
+      "id": "ev-0th7u1i",
+      "title": "ANR ya distribuyó más de 1.600 artículos de ayuda y 1.010 platos de comida tras el temporal",
+      "summary": "ASUNCIÓN- La Asociación Nacional Republicana (ANR) ya distribuyó 1.651 artículos de ayuda humanitaria y 1.010 platos de comida a través de seccionales coloradas y otros puntos de Asunción y el departamento Central, en el marco de la asistencia a familias afectadas por el temporal.",
+      "keyPoints": [
+        "ASUNCIÓN- La Asociación Nacional Republicana (ANR) ya distribuyó 1.651 artículos de ayuda humanitaria y 1.010 platos de comida a través de seccionales coloradas y otros puntos de Asunción y el departamento Central, en el marco de…",
+        "Actualmente, son 750 los damnificados refugiados en 6 seccionales coloradas 5, 14, 23, 27, 44 y 45."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "ANR ya distribuyó más de 1.600 artículos de ayuda y 1.010 platos de comida tras el temporal",
+          "url": "https://www.adndigital.com.py/anr-ya-distribuyo-mas-de-1-600-articulos-de-ayuda-y-1-010-platos-de-comida-tras-el-temporal",
+          "publishedAt": "2026-12-14T15:10:12.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-14-at-113211-1024x682.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Preparan 1.000 platos de comida para afectados",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/preparan-1000-platos-de-comida-para-afectados",
+          "publishedAt": "2026-12-14T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FVZgHjYbhCHx4JYmt3p8iMUJ4Wg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2P6P6RDX4JHDTHXVYWKEREVHUE.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "ANR prepara más de 1.000 platos de comida para familias damnificadas por las inundaciones",
+          "url": "https://www.adndigital.com.py/anr-prepara-mas-de-1-000-platos-de-comida-para-familias-damnificadas-por-las-inundaciones",
+          "publishedAt": "2026-12-13T14:38:17.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-112634.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-14-at-113211-1024x682.jpeg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/anr-ya-distribuyo-mas-de-1-600-articulos-de-ayuda-y-1-010-platos-de-comida-tras-el-temporal"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedSlot": "tarde",
+      "score": 10.92
+    },
+    {
+      "id": "ev-0qyu2xk",
+      "title": "Bomberos de Naranjal asisten a los afectados por la crecida",
+      "summary": "Paramédicos del Cuerpo de Bomberos de Naranjal viajaron hasta Asunción para brindar asistencia a las familias afectadas por la crecida del río Paraguay. Los… Voluntarios brindaron asistencia humanitaria proveyendo agua potable en dos barrios afectados.",
+      "keyPoints": [
+        "Paramédicos del Cuerpo de Bomberos de Naranjal viajaron hasta Asunción para brindar asistencia a las familias afectadas por la crecida del río Paraguay.",
+        "Voluntarios brindaron asistencia humanitaria proveyendo agua potable en dos barrios afectados."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "vanguardia",
+          "sourceName": "Vanguardia",
+          "title": "Bomberos de Naranjal asisten a los afectados por la crecida",
+          "url": "https://diariovanguardia.com.py/bomberos-de-naranjal-asisten-a-los-afectados-por-la-crecida",
+          "publishedAt": "2026-12-14T12:47:06.000Z",
+          "image": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-5-B-2-edited-1024x907.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Bomberos proveyeron agua a la ciudadanía",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/14/bomberos-proveyeron-agua-a-la-ciudadania",
+          "publishedAt": "2026-12-14T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ccWU97vHsoe9pcvHVzukUk8rqMs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RBPHQKJHJNDCJFCRQNHWFTL7LQ.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Bomberos de Ñemby brindaron asistencia humanitaria, proveyendo agua potable",
+          "url": "https://www.lanacion.com.py/pais/2026/12/13/bomberos-de-nemby-brindaron-asistencia-humanitaria-proveyendo-agua-potable",
+          "publishedAt": "2026-12-13T21:06:18.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7cvhh11LtEqhS6-emLc9VyTYpCk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4URMPUDOEFHWDIWF4F2WAUXIRE.jfif"
+        }
+      ],
+      "image": {
+        "url": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-5-B-2-edited-1024x907.jpg",
+        "credit": "Vanguardia",
+        "articleUrl": "https://diariovanguardia.com.py/bomberos-de-naranjal-asisten-a-los-afectados-por-la-crecida"
+      },
+      "firstSeenAt": "2026-12-14T03:58:48.299Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-14T16:07:14.318Z",
+      "updatedSlot": "tarde",
+      "score": 10.72
     },
     {
       "id": "ev-19hvq45",
@@ -352,7 +552,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T08:07:12.601Z",
       "updatedSlot": "manana",
-      "score": 10.57
+      "score": 10.24
     },
     {
       "id": "ev-0kjrgnn",
@@ -403,49 +603,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 10.24
-    },
-    {
-      "id": "ev-0th7u1i",
-      "title": "ANR prepara más de 1.000 platos de comida para familias damnificadas por las inundaciones",
-      "summary": "La Asociación Nacional Republicana (ANR) organiza una jornada de asistencia alimentaria para unas 750 personas damnificadas por la crecida del río Paraguay, quienes actualmente se encuentran refugiadas en seis seccionales coloradas. La iniciativa fue impulsada por el presidente de la Junta de Gobierno, Horacio Cartes, y contempla la preparación de más de 1.000 platos de …",
-      "keyPoints": [
-        "La Asociación Nacional Republicana (ANR) organiza una jornada de asistencia alimentaria para unas 750 personas damnificadas por la crecida del río Paraguay, quienes actualmente se encuentran refugiadas en seis seccionales coloradas.",
-        "Actualmente, son 750 los damnificados refugiados en 6 seccionales coloradas 5, 14, 23, 27, 44 y 45."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Preparan 1.000 platos de comida para afectados",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/preparan-1000-platos-de-comida-para-afectados",
-          "publishedAt": "2026-12-14T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/FVZgHjYbhCHx4JYmt3p8iMUJ4Wg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2P6P6RDX4JHDTHXVYWKEREVHUE.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "ANR prepara más de 1.000 platos de comida para familias damnificadas por las inundaciones",
-          "url": "https://www.adndigital.com.py/anr-prepara-mas-de-1-000-platos-de-comida-para-familias-damnificadas-por-las-inundaciones",
-          "publishedAt": "2026-12-13T14:38:17.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-112634.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-13-at-112634.jpeg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/anr-prepara-mas-de-1-000-platos-de-comida-para-familias-damnificadas-por-las-inundaciones"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T03:58:48.299Z",
-      "updatedSlot": "manana",
-      "score": 9.24
+      "score": 9.91
     },
     {
       "id": "ev-0p19zpm",
@@ -487,7 +645,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-1dzivp2",
@@ -529,7 +687,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 9.23
+      "score": 8.89
     },
     {
       "id": "ev-1xgn8ek",
@@ -571,7 +729,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 9.02
+      "score": 8.68
     },
     {
       "id": "ev-054924x",
@@ -613,7 +771,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 9
+      "score": 8.66
     },
     {
       "id": "ev-1utjm9m",
@@ -655,7 +813,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.92
+      "score": 8.59
     },
     {
       "id": "ev-1x892t6",
@@ -697,7 +855,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 8.61
+      "score": 8.28
     },
     {
       "id": "ev-12vr00d",
@@ -748,7 +906,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T12:07:12.438Z",
       "updatedSlot": "manana",
-      "score": 7.91
+      "score": 7.57
     },
     {
       "id": "ev-19l3xpr",
@@ -799,7 +957,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 7.32
+      "score": 6.99
     },
     {
       "id": "ev-136buhy",
@@ -841,49 +999,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T12:07:12.438Z",
       "updatedSlot": "manana",
-      "score": 6.95
-    },
-    {
-      "id": "ev-00wcygf",
-      "title": "Este lunes inicia peritaje de los tres teléfonos de Santiago Peña",
-      "summary": "Este lunes 14 de diciembre a las 9:30 se encuentra previsto el inicio del peritaje de los tres teléfonos incautados del destituido expresidente de la República, Santiago Peña, quien se encuentra recluido desde el pasado mes de noviembre en el marco de la causa judicial Ueno Bank.",
-      "keyPoints": [
-        "Este lunes 14 de diciembre a las 9:30 se encuentra previsto el inicio del peritaje de los tres teléfonos incautados del destituido expresidente de la República, Santiago Peña, quien se encuentra recluido desde el pasado mes…",
-        "Tras postergarse por el temporal, esta mañana se inicia la extracción de datos de los tres iPhone de Santiago Peña ante el juez Osmar Legal, en el marco del caso Ueno Bank."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Inician peritaje de tres aparatos telefónicos de Santiago Peña",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/14/inician-peritaje-de-tres-aparatos-telefonicos-de-santiago-pena",
-          "publishedAt": "2026-12-14T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/rQePin-SsGabHcnfeXM_poO3btY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JJAUSHHNPFC6JKO4AJTO343H5U.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Este lunes inicia peritaje de los tres teléfonos de Santiago Peña",
-          "url": "https://www.lanacion.com.py/politica/2026/12/13/este-lunes-inicia-peritaje-de-los-tres-telefonos-de-santiago-pena",
-          "publishedAt": "2026-12-13T19:02:03.000Z",
-          "image": "https://www.lanacion.com.py/resizer/MaPvBiIQEHGxrTImRvAL3-3i0oM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5JSVPB3A3JHA7ER3U6PAQDZ7RY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/5JSVPB3A3JHA7ER3U6PAQDZ7RY.jpg?auth=ebb27cd4f4d9813730df4a0cee9dffa7b5a40a83923e64c32a173ea97fec1c36&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/13/este-lunes-inicia-peritaje-de-los-tres-telefonos-de-santiago-pena"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T03:58:48.299Z",
-      "updatedSlot": "manana",
-      "score": 6.24
+      "score": 6.62
     },
     {
       "id": "ev-1bl4hs3",
@@ -925,7 +1041,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1mvcedt",
@@ -967,7 +1083,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1sohe3a",
@@ -1009,7 +1125,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-0mz0vy9",
@@ -1051,49 +1167,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.24
-    },
-    {
-      "id": "ev-0qyu2xk",
-      "title": "Bomberos de Ñemby brindaron asistencia humanitaria, proveyendo agua potable",
-      "summary": "Los bomberos de la Décimo Quinta Compañía (K15) de Ñemby, liderados por su capitán, Hernán Díaz Añazco, impulsaron una asistencia humanitaria con la provisión de agua potable a pobladores de los barrios Mbokayaty y Rincón, quienes quedaron sin la provisión del líquido vital por varios días, tras el fuerte temporal registrado el pasado 8 de diciembre que dejó 12 fallecidos y diversos destrozos en varios puntos del país, principalmente en la ciudad de Asunción y el departamento Central.",
-      "keyPoints": [
-        "Los bomberos de la Décimo Quinta Compañía (K15) de Ñemby, liderados por su capitán, Hernán Díaz Añazco, impulsaron una asistencia humanitaria con la provisión de agua potable a pobladores de los barrios Mbokayaty y Rincón, quienes…",
-        "Voluntarios brindaron asistencia humanitaria proveyendo agua potable en dos barrios afectados."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Bomberos proveyeron agua a la ciudadanía",
-          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/14/bomberos-proveyeron-agua-a-la-ciudadania",
-          "publishedAt": "2026-12-14T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/ccWU97vHsoe9pcvHVzukUk8rqMs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RBPHQKJHJNDCJFCRQNHWFTL7LQ.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Bomberos de Ñemby brindaron asistencia humanitaria, proveyendo agua potable",
-          "url": "https://www.lanacion.com.py/pais/2026/12/13/bomberos-de-nemby-brindaron-asistencia-humanitaria-proveyendo-agua-potable",
-          "publishedAt": "2026-12-13T21:06:18.000Z",
-          "image": "https://www.lanacion.com.py/resizer/7cvhh11LtEqhS6-emLc9VyTYpCk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4URMPUDOEFHWDIWF4F2WAUXIRE.jfif"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/4URMPUDOEFHWDIWF4F2WAUXIRE.jfif?auth=79df81961918b8826d58e85819b61cec55ac76b78ede27b4fdfe7d561f3e0f63&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/13/bomberos-de-nemby-brindaron-asistencia-humanitaria-proveyendo-agua-potable"
-      },
-      "firstSeenAt": "2026-12-14T03:58:48.299Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-14T03:58:48.299Z",
-      "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1a0bo4s",
@@ -1135,7 +1209,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6.04
+      "score": 5.7
     },
     {
       "id": "ev-0ut2mbl",
@@ -1177,7 +1251,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6
+      "score": 5.67
     },
     {
       "id": "ev-0j21zvi",
@@ -1219,7 +1293,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 6
+      "score": 5.67
     },
     {
       "id": "ev-09smjyo",
@@ -1261,7 +1335,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.81
+      "score": 5.47
     },
     {
       "id": "ev-1u93x31",
@@ -1294,7 +1368,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.97
     },
     {
       "id": "ev-0bgcfkn",
@@ -1327,7 +1401,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.97
     },
     {
       "id": "ev-000e34g",
@@ -1360,7 +1434,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.97
     },
     {
       "id": "ev-0bewvob",
@@ -1393,7 +1467,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.96
     },
     {
       "id": "ev-0wh05ct",
@@ -1422,7 +1496,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.27
+      "score": 4.94
     },
     {
       "id": "ev-0q5i0eh",
@@ -1455,7 +1529,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.25
+      "score": 4.91
     },
     {
       "id": "ev-097slhz",
@@ -1488,7 +1562,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0wisf7o",
@@ -1521,7 +1595,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-04korvk",
@@ -1554,7 +1628,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-148ggpw",
@@ -1587,7 +1661,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-1jp5ii0",
@@ -1620,7 +1694,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-11pusay",
@@ -1649,7 +1723,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0q1mzjn",
@@ -1678,7 +1752,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-1nb46wm",
@@ -1711,7 +1785,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0l3a99k",
@@ -1740,7 +1814,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 5.18
+      "score": 4.84
     },
     {
       "id": "ev-15v0iz3",
@@ -1769,7 +1843,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.58
     },
     {
       "id": "ev-1588ewu",
@@ -1802,7 +1876,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.57
     },
     {
       "id": "ev-0l0kset",
@@ -1835,7 +1909,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.57
     },
     {
       "id": "ev-1uvl33c",
@@ -1868,7 +1942,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.61
+      "score": 4.28
     },
     {
       "id": "ev-0pj9uzb",
@@ -1901,7 +1975,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.58
+      "score": 4.25
     },
     {
       "id": "ev-1n04oys",
@@ -1934,7 +2008,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.58
+      "score": 4.25
     },
     {
       "id": "ev-0lns0a8",
@@ -1967,7 +2041,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.54
+      "score": 4.2
     },
     {
       "id": "ev-046itr8",
@@ -2000,7 +2074,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.5
+      "score": 4.17
     },
     {
       "id": "ev-0qe37kd",
@@ -2033,7 +2107,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-0zdskjg",
@@ -2066,7 +2140,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-14T03:58:48.299Z",
       "updatedSlot": "manana",
-      "score": 4.09
+      "score": 4
     }
   ],
   "runs": [
@@ -2090,6 +2164,13 @@
       "added": 0,
       "updated": 6,
       "candidates": 8
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-14T16:07:14.318Z",
+      "added": 0,
+      "updated": 5,
+      "candidates": 9
     }
   ]
 }
