@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-17T12:07:19.478Z",
+  "generatedAt": "2026-12-17T16:07:24.280Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -104,7 +104,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 26.85
+      "score": 26.52
     },
     {
       "id": "ev-09l8815",
@@ -194,14 +194,16 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 23.93
+      "score": 23.59
     },
     {
       "id": "ev-1fync0c",
       "title": "Senado aprueba destinar el 2% de los royalties a la asistencia de damnificados",
       "summary": "La Cámara de Senadores dio media sanción al proyecto de ley que plantea destinar el 2% de los ingresos provenientes de los royalties y las compensaciones de Itaipú y Yacyretá al financiamiento de un programa nacional de asistencia alimentaria para las familias afectadas por temporales e inundaciones.",
       "keyPoints": [
-        "La Cámara de Senadores dio media sanción al proyecto de ley que plantea destinar el 2% de los ingresos provenientes de los royalties y las compensaciones de Itaipú y Yacyretá al financiamiento de un programa nacional…"
+        "La Cámara de Senadores dio media sanción al proyecto de ley que plantea destinar el 2% de los ingresos provenientes de los royalties y las compensaciones de Itaipú y Yacyretá al financiamiento de un programa nacional…",
+        "La propuesta se centra en varios modalidades de asistencia para los afectados como entrega de kits de alimentos, provisión de comidas en albergues y comedores comunitarios.",
+        "La Ley N.º 7757 establece 30 días de emergencia y permite destinar la mitad de los royalties municipales a reparar daños."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -209,6 +211,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Promulgan emergencia nacional por temporales y habilitan uso de royalties para asistir a afectados",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/promulgan-emergencia-nacional-por-temporales-y-habilitan-uso-de-royalties-para-asistir-a-afectados",
+          "publishedAt": "2026-12-17T12:09:06.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7ajpDhA1xMQthYtH3XBtFptjJXw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IYRVELSWUZGEDLZ6T6RGW224WE.jpeg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -273,9 +283,9 @@
       },
       "firstSeenAt": "2026-12-17T03:10:36.460Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-17T12:07:19.478Z",
-      "updatedSlot": "manana",
-      "score": 20.91
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 20.67
     },
     {
       "id": "ev-0yq4dee",
@@ -343,7 +353,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 20.91
+      "score": 20.58
     },
     {
       "id": "ev-04jqujz",
@@ -418,7 +428,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 20.73
+      "score": 20.4
     },
     {
       "id": "ev-0q1xenz",
@@ -494,7 +504,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 17.87
+      "score": 17.54
     },
     {
       "id": "ev-1wvdl5e",
@@ -561,7 +571,65 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 17.8
+      "score": 17.47
+    },
+    {
+      "id": "ev-19jeddg",
+      "title": "Gobierno conforma equipo técnico ante el avance de El Niño",
+      "summary": "En medio de la emergencia climática que golpea a gran parte del territorio nacional, el Gobierno dispuso la conformación de una mesa técnica hidroclimática integrada por especialistas nacionales e internacionales, con el propósito de fortalecer los mecanismos de vigilancia, anticipar fenómenos meteorológicos severos y emitir alertas tempranas a la población.",
+      "keyPoints": [
+        "En medio de la emergencia climática que golpea a gran parte del territorio nacional, el Gobierno dispuso la conformación de una mesa técnica hidroclimática integrada por especialistas nacionales e internacionales, con el propósito de fortalecer los…",
+        "Paraguay crea una mesa técnica hidroclimática para coordinar los trabajos de vigilancia, predicción y alerta temprana ante el actual escenario de crecida de los ríos y las condiciones climáticas previstas para los próximos meses."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay crea una mesa técnica hidroclimática para alertas tempranas sobre eventos severos",
+          "url": "https://www.lanacion.com.py/pais/2026/12/17/paraguay-crea-una-mesa-tecnica-hidroclimatica-para-alertas-tempranas-sobre-eventos-severos",
+          "publishedAt": "2026-12-17T12:26:54.000Z",
+          "image": "https://www.lanacion.com.py/resizer/SaFxdCVa5x-InynclLIBXEJkmpg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6IQVV5ER3JGKZBL6X4TQRWLDCY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Crean una mesa técnica hidroclimática para dar alertas a la ciudadanía sobre el fenómeno “El Niño”",
+          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/16/audio-crean-una-mesa-tecnica-hidroclimatica-para-dar-alertas-a-la-ciudadania-sobre-el-fenomeno-el-nino",
+          "publishedAt": "2026-12-17T00:53:51.000Z",
+          "image": "https://www.abc.com.py/resizer/JJDouDpRH5i98DQXztsV1-jrinE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/TA6N2HJ7CBB23PJLTTFQEFGS6U.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay instala mesa técnica para anticipar riesgos ante la emergencia climática",
+          "url": "https://www.lanacion.com.py/politica/2026/12/16/paraguay-instala-mesa-tecnica-para-anticipar-riesgos-ante-la-emergencia-climatica",
+          "publishedAt": "2026-12-16T20:51:38.000Z",
+          "image": "https://www.lanacion.com.py/resizer/koiAi8Y1dg2vouXyeDgTzrFiUqo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6AXEG7FHL5HIRPKJJE5ABQHJXM.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Gobierno conforma equipo técnico ante el avance de El Niño",
+          "url": "https://elnacional.com.py/politica/gobierno-conforma-equipo-tecnico-avance-nino-n116872",
+          "publishedAt": "2026-12-16T18:31:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b22d92a33642.webp"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b22d92a33642.webp",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/gobierno-conforma-equipo-tecnico-avance-nino-n116872"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 14.69
     },
     {
       "id": "ev-1ww1zce",
@@ -621,7 +689,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 14.85
+      "score": 14.52
     },
     {
       "id": "ev-1xl56h4",
@@ -681,7 +749,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 14.24
+      "score": 13.91
     },
     {
       "id": "ev-0kvlhv8",
@@ -757,7 +825,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 14.24
+      "score": 13.91
     },
     {
       "id": "ev-0hbdtwm",
@@ -808,16 +876,17 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 13.07
+      "score": 12.73
     },
     {
-      "id": "ev-19jeddg",
-      "title": "AUDIO: Crean una mesa técnica hidroclimática para dar alertas a la ciudadanía sobre el fenómeno “El Niño”",
-      "summary": "ABC Cardinal 730 AM · 16 12 2026 02 Periodísticamente - Eduardo Mingo, director de Meteorología e Hidrología de la Dinac Por disposición del presidente de la República, se conformó una Mesa Técnica Hidroclimática que reúne a especialistas nacionales e internacionales con el objetivo de fortalecer la vigilancia, la predicción y los sistemas de alerta temprana ante la emergencia climática que afecta a distintas regiones del país.",
+      "id": "ev-04okx5x",
+      "title": "Habilitan seis puntos para recibir ayuda destinada a familias damnificadas en Asunción",
+      "summary": "ASUNCIÓN- La Municipalidad de Asunción habilitó seis dependencias para recibir donaciones destinadas a las familias perjudicadas por la emergencia. La campaña busca reunir alimentos, productos de higiene, medicamentos, abrigos, prendas de vestir y otros artículos de primera necesidad para reforzar la asistencia en las zonas afectadas.",
       "keyPoints": [
-        "ABC Cardinal 730 AM · 16 12 2026 02 Periodísticamente - Eduardo Mingo, director de Meteorología e Hidrología de la Dinac",
-        "Por disposición del presidente de la República, se conformó una Mesa Técnica Hidroclimática que reúne a especialistas nacionales e internacionales con el objetivo de fortalecer la vigilancia, la predicción y los sistemas de alerta temprana ante…",
-        "En medio de la emergencia climática que golpea a gran parte del territorio nacional, el Gobierno dispuso la conformación de una mesa técnica hidroclimática integrada por especialistas nacionales e internacionales, con el propósito de fortalecer los…"
+        "ASUNCIÓN- La Municipalidad de Asunción habilitó seis dependencias para recibir donaciones destinadas a las familias perjudicadas por la emergencia.",
+        "La Municipalidad recibe alimentos, medicamentos, ropa y artículos de higiene, además de convocar a voluntarios para las tareas de asistencia.",
+        "Paraguay pide mantener por un año más la tarifa vigente de Itaipú; Asunción habilita seis centros de acopio para asistir a familias afectadas por la emergencia; Gobierno aprueba un préstamo de USD 150 millones del Banco…",
+        "El proyecto de Dalia Estigarribia plantea autonomía energética de hasta 72 horas para evitar cortes de agua ante emergencias eléctricas."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -826,40 +895,138 @@
       "model": null,
       "sources": [
         {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Crean una mesa técnica hidroclimática para dar alertas a la ciudadanía sobre el fenómeno “El Niño”",
-          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/16/audio-crean-una-mesa-tecnica-hidroclimatica-para-dar-alertas-a-la-ciudadania-sobre-el-fenomeno-el-nino",
-          "publishedAt": "2026-12-17T00:53:51.000Z",
-          "image": "https://www.abc.com.py/resizer/JJDouDpRH5i98DQXztsV1-jrinE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/TA6N2HJ7CBB23PJLTTFQEFGS6U.jpg"
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 17 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/17/ln-pm-edicion-del-17-de-diciembre",
+          "publishedAt": "2026-12-17T15:29:49.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FHJ3nuVImcrbxFDOFlL5uBhXfFQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RKTY4QLJXFBFTPWDVT22I7FJSU.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Habilitan seis puntos para recibir ayuda destinada a familias damnificadas en Asunción",
+          "url": "https://www.adndigital.com.py/habilitan-seis-puntos-para-recibir-ayuda-destinada-a-familias-damnificadas-en-asuncion",
+          "publishedAt": "2026-12-17T12:26:59.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-090801-819x1024.jpeg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Paraguay instala mesa técnica para anticipar riesgos ante la emergencia climática",
-          "url": "https://www.lanacion.com.py/politica/2026/12/16/paraguay-instala-mesa-tecnica-para-anticipar-riesgos-ante-la-emergencia-climatica",
-          "publishedAt": "2026-12-16T20:51:38.000Z",
-          "image": "https://www.lanacion.com.py/resizer/koiAi8Y1dg2vouXyeDgTzrFiUqo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6AXEG7FHL5HIRPKJJE5ABQHJXM.jpeg"
+          "title": "Gobierno aprueba un préstamo de USD 150 millones del Banco Mundial para impulsar el empleo",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/17/gobierno-aprueba-un-prestamo-de-usd-150-millones-del-banco-mundial-para-impulsar-el-empleo",
+          "publishedAt": "2026-12-17T12:03:13.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Dl1Az_ROcxXTmK5WZ-3zIikCNCY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YGD6BVMFTZELBBBDLGSEND2HGQ.jpg"
         },
         {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Gobierno conforma equipo técnico ante el avance de El Niño",
-          "url": "https://elnacional.com.py/politica/gobierno-conforma-equipo-tecnico-avance-nino-n116872",
-          "publishedAt": "2026-12-16T18:31:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b22d92a33642.webp"
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Asunción habilita seis centros de acopio para asistir a familias afectadas por la emergencia",
+          "url": "https://www.lanacion.com.py/pais/2026/12/17/asuncion-habilita-seis-centros-de-acopio-para-asistir-a-familias-afectadas-por-la-emergencia",
+          "publishedAt": "2026-12-17T10:49:58.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7ub2BJ9ZEobPytqi3dK4Tl3-uXY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LNQFGD5SRRAPBOXKR7BFVYT2VU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Plantean crear un fondo de garantías para proteger los ahorros de socios de cooperativas",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/plantean-crear-un-fondo-de-garantias-para-proteger-los-ahorros-de-socios-de-cooperativas",
+          "publishedAt": "2026-12-17T10:19:37.000Z",
+          "image": "https://www.lanacion.com.py/resizer/mRIqI8ZQ2vsjZWlpbo90AMzSnHE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ADX4JKZ34NFBFPFSJTQJ7IZDOE.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Buscan obligar a aguateras a contar con generadores para evitar cortes de agua",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/buscan-obligar-a-aguateras-a-contar-con-generadores-para-evitar-cortes-de-agua",
+          "publishedAt": "2026-12-17T10:18:08.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XpdyCx33uMdgxm-zvSvCvC2lE_0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6ULOU566RBDI5CSGQDHONBZ7UI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
+          "url": "https://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas",
+          "publishedAt": "2026-12-17T09:07:01.000Z",
+          "image": "https://www.lanacion.com.py/resizer/rsXpq81moB13WPcfJT-DQBLEAm0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZQM66MSLYBA7HJHSMMNP5ZHW34.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Itaipú y la Diócesis de Ciudad del Este supervisan la restauración de la Catedral San Blas",
+          "url": "https://www.adndigital.com.py/itaipu-y-la-diocesis-de-ciudad-del-este-supervisan-la-restauracion-de-la-catedral-san-blas",
+          "publishedAt": "2026-12-16T21:30:41.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-172053-1-300x225.jpeg"
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/TA6N2HJ7CBB23PJLTTFQEFGS6U.jpg?auth=8f7c51121f029398a56e6dc36c9c4eee040fa3031134db3a398f3ae0f89be90f&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/730am/periodisticamente/2026/12/16/audio-crean-una-mesa-tecnica-hidroclimatica-para-dar-alertas-a-la-ciudadania-sobre-el-fenomeno-el-nino"
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-090801-819x1024.jpeg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/habilitan-seis-puntos-para-recibir-ayuda-destinada-a-familias-damnificadas-en-asuncion"
       },
       "firstSeenAt": "2026-12-17T03:10:36.460Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-17T03:10:36.460Z",
-      "updatedSlot": "manana",
-      "score": 13.06
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 11.95
+    },
+    {
+      "id": "ev-0jwjj8x",
+      "title": "América concentra el 84 % del volumen de las exportaciones paraguayas",
+      "summary": "Los envíos respaldados por certificados de origen alcanzaron 1.267.883 toneladas y tuvieron como principal destino al continente americano, con compras por USD 600 millones. Brasil, Argentina y Chile lideraron los mercados compradores de productos nacionales. Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen totalizaron 1.267.883 toneladas.",
+      "keyPoints": [
+        "Los envíos respaldados por certificados de origen alcanzaron 1.267.883 toneladas y tuvieron como principal destino al continente americano, con compras por USD 600 millones.",
+        "Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen totalizaron 1.267.883 toneladas."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "América concentra el 84 % del volumen de las exportaciones paraguayas",
+          "url": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas",
+          "publishedAt": "2026-12-17T12:50:10.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Qp2YWTRZyR4Dj7KTuaaZ3W6ixLY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/U46SVUUWCFFFVM4UCPJL35JSSM.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Envíos alcanzaron USD 820 millones",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/envios-alcanzaron-usd-820-millones",
+          "publishedAt": "2026-12-17T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/lG2fTSPHMA1lX_9PiESFnbq0j0Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XSM54NHZVNFMFBVTWUUCK3OA6I.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Exportaciones superaron los US$ 800 millones en noviembre",
+          "url": "https://5dias.com.py/article/exportaciones-superaron-los-us-800-millones-en-noviembre",
+          "publishedAt": "2026-12-16T16:00:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/5068-Comercio-exterior-Que-son-los-terminos-de-intercambio_20261216_160927.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Exportaciones certificadas superaron los USD 800 millones en noviembre",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/16/exportaciones-certificadas-superaron-los-usd-800-millones-en-noviembre",
+          "publishedAt": "2026-12-16T14:01:47.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Xb_A4CxVkT6TVXE5H8K1-uWBUS4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/76EZXG6MQND3BLYWICLXLX723I.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/U46SVUUWCFFFVM4UCPJL35JSSM.jpg?auth=f4b3cfdf91062289ccf7ed671283d8bb986dcd4899ae806ee9ae2d9b6b010713&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 11.73
     },
     {
       "id": "ev-1klpux4",
@@ -927,7 +1094,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 11.97
+      "score": 11.64
     },
     {
       "id": "ev-19fxqdz",
@@ -987,7 +1154,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 11.24
+      "score": 10.91
     },
     {
       "id": "ev-0rjt9y8",
@@ -1037,7 +1204,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 10.92
+      "score": 10.59
     },
     {
       "id": "ev-08bjtz4",
@@ -1088,7 +1255,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 10.74
+      "score": 10.41
     },
     {
       "id": "ev-00ypfx9",
@@ -1139,57 +1306,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 10.24
-    },
-    {
-      "id": "ev-0jwjj8x",
-      "title": "Exportaciones certificadas superaron los USD 800 millones en noviembre",
-      "summary": "Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen alcanzaron USD 820 millones durante noviembre, con un volumen total de 1.267.883 toneladas, de acuerdo con los registros de la Ventanilla Única de Exportación (VUE), dependiente del Ministerio de Industria y Comercio (MIC).",
-      "keyPoints": [
-        "Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen alcanzaron USD 820 millones durante noviembre, con un volumen total de 1.267.883 toneladas, de acuerdo con los registros de la Ventanilla Única de Exportación (VUE)…",
-        "Los envíos alcanzaron los US$ 820 millones y superaron 1,2 millones de toneladas."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Envíos alcanzaron USD 820 millones",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/envios-alcanzaron-usd-820-millones",
-          "publishedAt": "2026-12-17T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/lG2fTSPHMA1lX_9PiESFnbq0j0Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XSM54NHZVNFMFBVTWUUCK3OA6I.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Exportaciones superaron los US$ 800 millones en noviembre",
-          "url": "https://5dias.com.py/article/exportaciones-superaron-los-us-800-millones-en-noviembre",
-          "publishedAt": "2026-12-16T16:00:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/5068-Comercio-exterior-Que-son-los-terminos-de-intercambio_20261216_160927.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Exportaciones certificadas superaron los USD 800 millones en noviembre",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/16/exportaciones-certificadas-superaron-los-usd-800-millones-en-noviembre",
-          "publishedAt": "2026-12-16T14:01:47.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Xb_A4CxVkT6TVXE5H8K1-uWBUS4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/76EZXG6MQND3BLYWICLXLX723I.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/76EZXG6MQND3BLYWICLXLX723I.png?auth=ab1e8d8ecc8cb8672cdf5617c5f316928e41ed63f611597e5587ae3a2d523df1&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/16/exportaciones-certificadas-superaron-los-usd-800-millones-en-noviembre"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T03:10:36.460Z",
-      "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.91
     },
     {
       "id": "ev-0mzokzr",
@@ -1240,7 +1357,56 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.91
+    },
+    {
+      "id": "ev-0fjdkc1",
+      "title": "Inician el pago de aguinaldo en la función pública",
+      "summary": "Más de 752.000 personas recibirán los desembolsos del decimotercer salario y el sueldo de diciembre.",
+      "keyPoints": [
+        "Más de 752.000 personas recibirán los desembolsos del decimotercer salario y el sueldo de diciembre."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Inician el pago de aguinaldo en la función pública",
+          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/17/inician-el-pago-de-aguinaldo-en-la-funcion-publica",
+          "publishedAt": "2026-12-17T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/C0QbhN4elC_jRdsAfGQoLBMHrE8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2KTH7ZUGNARJOC34AIAGKYRH4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Inician el pago de aguinaldo en la función pública",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/inician-el-pago-de-aguinaldo-en-la-funcion-publica",
+          "publishedAt": "2026-12-17T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/C0QbhN4elC_jRdsAfGQoLBMHrE8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2KTH7ZUGNARJOC34AIAGKYRH4.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Inicia hoy el pago de aguinaldos en la función pública",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/16/inicia-hoy-el-pago-de-aguinaldos-en-la-funcion-publica",
+          "publishedAt": "2026-12-16T09:40:29.439Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/OHB5ZTV5TRE2VNKBMTHUDTOEIM.jpg?auth=4306250770fe884c1cec80bab5e6f84f4867a7b62696c07aea21898dc4559c24&width=1200&height=630&smart=true"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/O2KTH7ZUGNARJOC34AIAGKYRH4.jpg?auth=217a513a9417a3e5c3ad984d48cb14b2dc758d00aee04844ed9c85f6fb7fc7a7&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/inician-el-pago-de-aguinaldo-en-la-funcion-publica"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 9.91
     },
     {
       "id": "ev-1pauvas",
@@ -1291,91 +1457,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.87
-    },
-    {
-      "id": "ev-04okx5x",
-      "title": "Itaipú y la Diócesis de Ciudad del Este supervisan la restauración de la Catedral San Blas",
-      "summary": "Directivos paraguayos de Itaipú Binacional y el obispo de la Diócesis de Ciudad del Este, monseñor Pedro Collar, inspeccionaron este miércoles 16 de diciembre los trabajos de restauración de la Catedral San Blas, afectada por un incendio ocurrido en febrero pasado.",
-      "keyPoints": [
-        "Directivos paraguayos de Itaipú Binacional y el obispo de la Diócesis de Ciudad del Este, monseñor Pedro Collar, inspeccionaron este miércoles 16 de diciembre los trabajos de restauración de la Catedral San Blas, afectada por un…",
-        "Las obras avanzan tras el incendio de febrero e incluyen mejoras eléctricas, protección contra incendios y recuperación de la fachada."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
-          "url": "https://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas",
-          "publishedAt": "2026-12-17T09:07:01.000Z",
-          "image": "https://www.lanacion.com.py/resizer/rsXpq81moB13WPcfJT-DQBLEAm0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZQM66MSLYBA7HJHSMMNP5ZHW34.jpeg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Itaipú y la Diócesis de Ciudad del Este supervisan la restauración de la Catedral San Blas",
-          "url": "https://www.adndigital.com.py/itaipu-y-la-diocesis-de-ciudad-del-este-supervisan-la-restauracion-de-la-catedral-san-blas",
-          "publishedAt": "2026-12-16T21:30:41.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-172053-1-300x225.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-172053-1-300x225.jpeg",
-        "credit": "ADN Digital",
-        "articleUrl": "https://www.adndigital.com.py/itaipu-y-la-diocesis-de-ciudad-del-este-supervisan-la-restauracion-de-la-catedral-san-blas"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T12:07:19.478Z",
-      "updatedSlot": "manana",
-      "score": 9.75
-    },
-    {
-      "id": "ev-0fjdkc1",
-      "title": "Inicia hoy el pago de aguinaldos en la función pública",
-      "summary": "Este miércoles comienzan a cobrar sus aguinaldos los empleados del sector público. A partir del lunes pagarán los haberes a los jubilados y beneficiarios de los programas sociales. Más de 752.000 personas recibirán los desembolsos del decimotercer salario y el sueldo de diciembre.",
-      "keyPoints": [
-        "Este miércoles comienzan a cobrar sus aguinaldos los empleados del sector público.",
-        "Más de 752.000 personas recibirán los desembolsos del decimotercer salario y el sueldo de diciembre."
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Inician el pago de aguinaldo en la función pública",
-          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/17/inician-el-pago-de-aguinaldo-en-la-funcion-publica",
-          "publishedAt": "2026-12-17T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/C0QbhN4elC_jRdsAfGQoLBMHrE8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2KTH7ZUGNARJOC34AIAGKYRH4.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Inicia hoy el pago de aguinaldos en la función pública",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/16/inicia-hoy-el-pago-de-aguinaldos-en-la-funcion-publica",
-          "publishedAt": "2026-12-16T09:40:29.439Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/OHB5ZTV5TRE2VNKBMTHUDTOEIM.jpg?auth=4306250770fe884c1cec80bab5e6f84f4867a7b62696c07aea21898dc4559c24&width=1200&height=630&smart=true"
-        }
-      ],
-      "image": {
-        "url": "https://www.lanacion.com.py/resizer/v2/OHB5ZTV5TRE2VNKBMTHUDTOEIM.jpg?auth=4306250770fe884c1cec80bab5e6f84f4867a7b62696c07aea21898dc4559c24&width=1200&height=630&smart=true",
-        "credit": "HOY",
-        "articleUrl": "https://www.hoy.com.py/nacionales/2026/12/16/inicia-hoy-el-pago-de-aguinaldos-en-la-funcion-publica"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T03:10:36.460Z",
-      "updatedSlot": "manana",
-      "score": 9.24
+      "score": 9.54
     },
     {
       "id": "ev-0pu1mme",
@@ -1417,7 +1499,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-0tw79vz",
@@ -1459,7 +1541,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T08:07:13.551Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-14pcrr9",
@@ -1501,7 +1583,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.01
+      "score": 8.68
     },
     {
       "id": "ev-0lvx854",
@@ -1539,7 +1621,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.94
+      "score": 8.61
     },
     {
       "id": "ev-0ff31nt",
@@ -1581,7 +1663,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.58
     },
     {
       "id": "ev-0obzy8x",
@@ -1623,7 +1705,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.88
+      "score": 8.54
     },
     {
       "id": "ev-04qi4i2",
@@ -1665,7 +1747,56 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.82
+      "score": 8.49
+    },
+    {
+      "id": "ev-0fnlfz2",
+      "title": "Ya son 232 los presos políticos liberados tras el indulto en Venezuela, según Foro Penal",
+      "summary": "Hasta las 10.00 hora local (14.00 GMT) la ONG mantenía un listado de 232 personas, en las que figuraban 212 venezolanos, 6 colombianos, 6 colombo-venezolanos, 2 hispanovenezolanos, 2 italo-venezolanos, 1 cubano, 1 venezolano con nacionalidad portuguesa, otro con nacionalidad chipriota y 1 guyanés.",
+      "keyPoints": [
+        "Hasta las 10.00 hora local (14.00 GMT) la ONG mantenía un listado de 232 personas, en las que figuraban 212 venezolanos, 6 colombianos, 6 colombo-venezolanos, 2 hispanovenezolanos, 2 italo-venezolanos, 1 cubano, 1 venezolano con nacionalidad portuguesa…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ya son 232 los presos políticos liberados tras el indulto en Venezuela, según Foro Penal",
+          "url": "https://www.abc.com.py/internacionales/2026/12/17/ya-son-232-los-presos-politicos-liberados-tras-el-indulto-en-venezuela-segun-foro-penal",
+          "publishedAt": "2026-12-17T15:30:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ya son 229 los presos políticos liberados tras el indulto en Venezuela, según Foro Penal",
+          "url": "https://www.abc.com.py/internacionales/2026/12/16/ya-son-229-los-presos-politicos-liberados-tras-el-indulto-en-venezuela-segun-foro-penal",
+          "publishedAt": "2026-12-17T02:25:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "vanguardia",
+          "sourceName": "Vanguardia",
+          "title": "Foro Penal confirmó la liberación de 103 presos políticos en Venezuela",
+          "url": "https://diariovanguardia.com.py/foro-penal-confirmo-la-liberacion-de-103-presos-politicos-en-venezuela",
+          "publishedAt": "2026-12-16T12:04:30.000Z",
+          "image": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-9B-1.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-9B-1.jpg",
+        "credit": "Vanguardia",
+        "articleUrl": "https://diariovanguardia.com.py/foro-penal-confirmo-la-liberacion-de-103-presos-politicos-en-venezuela"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T16:07:24.280Z",
+      "updatedSlot": "tarde",
+      "score": 8.45
     },
     {
       "id": "ev-00gojbm",
@@ -1707,7 +1838,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.77
+      "score": 8.44
     },
     {
       "id": "ev-13z3vgb",
@@ -1749,49 +1880,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.52
-    },
-    {
-      "id": "ev-0fnlfz2",
-      "title": "Ya son 229 los presos políticos liberados tras el indulto en Venezuela, según Foro Penal",
-      "summary": "Hasta las 20:00 hora local (00:00 GMT del jueves) la ONG mantenía un listado de casi 230 personas, en las que figuraban 210 venezolanos, seis colombianos, seis colombos-venezolanos, dos hispanovenezolanos, dos italo-venezolanos, un cubano, un venezolano con nacionalidad portuguesa y otro con nacionalidad chipriota.",
-      "keyPoints": [
-        "Hasta las 20:00 hora local (00:00 GMT del jueves) la ONG mantenía un listado de casi 230 personas, en las que figuraban 210 venezolanos, seis colombianos, seis colombos-venezolanos, dos hispanovenezolanos, dos italo-venezolanos, un cubano, un venezolano…",
-        "Venezuela comenzó a liberar presos políticos, tras el indulto anunciado por la presidenta encargada Delcy Rodríguez."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Ya son 229 los presos políticos liberados tras el indulto en Venezuela, según Foro Penal",
-          "url": "https://www.abc.com.py/internacionales/2026/12/16/ya-son-229-los-presos-politicos-liberados-tras-el-indulto-en-venezuela-segun-foro-penal",
-          "publishedAt": "2026-12-17T02:25:09.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "vanguardia",
-          "sourceName": "Vanguardia",
-          "title": "Foro Penal confirmó la liberación de 103 presos políticos en Venezuela",
-          "url": "https://diariovanguardia.com.py/foro-penal-confirmo-la-liberacion-de-103-presos-politicos-en-venezuela",
-          "publishedAt": "2026-12-16T12:04:30.000Z",
-          "image": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-9B-1.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://diariovanguardia.com.py/wp-content/uploads/2026/12/PAG-9B-1.jpg",
-        "credit": "Vanguardia",
-        "articleUrl": "https://diariovanguardia.com.py/foro-penal-confirmo-la-liberacion-de-103-presos-politicos-en-venezuela"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T03:10:36.460Z",
-      "updatedSlot": "manana",
-      "score": 6.69
+      "score": 8.19
     },
     {
       "id": "ev-10jg39b",
@@ -1829,7 +1918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.55
+      "score": 6.22
     },
     {
       "id": "ev-00gz1su",
@@ -1871,7 +1960,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-12pidp5",
@@ -1913,7 +2002,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-0johz72",
@@ -1955,7 +2044,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-01hqygw",
@@ -1997,7 +2086,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.14
+      "score": 5.8
     },
     {
       "id": "ev-046y1mg",
@@ -2039,7 +2128,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.07
+      "score": 5.73
     },
     {
       "id": "ev-0tvjumo",
@@ -2081,7 +2170,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.46
+      "score": 5.12
     },
     {
       "id": "ev-0azfmoh",
@@ -2114,7 +2203,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0dhwqqb",
@@ -2147,7 +2236,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-10kjl6y",
@@ -2176,7 +2265,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.21
+      "score": 4.88
     },
     {
       "id": "ev-0aj8txs",
@@ -2205,7 +2294,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.97
+      "score": 4.64
     },
     {
       "id": "ev-1s2sk3j",
@@ -2238,7 +2327,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.67
+      "score": 4.34
     },
     {
       "id": "ev-1h5nwby",
@@ -2271,7 +2360,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.45
+      "score": 4.11
     },
     {
       "id": "ev-099zglk",
@@ -2304,7 +2393,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.12
+      "score": 4
     },
     {
       "id": "ev-1vpd0cp",
@@ -2337,7 +2426,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.04
+      "score": 4
     },
     {
       "id": "ev-0g2xvsj",
@@ -2375,7 +2464,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 3.46
+      "score": 3.12
     },
     {
       "id": "ev-1jj90nf",
@@ -2404,7 +2493,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 2.73
+      "score": 2.4
     },
     {
       "id": "ev-15rmoul",
@@ -2433,7 +2522,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 2.73
+      "score": 2.39
     }
   ],
   "runs": [
@@ -2457,6 +2546,13 @@
       "added": 0,
       "updated": 11,
       "candidates": 12
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-17T16:07:24.280Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 11
     }
   ]
 }
