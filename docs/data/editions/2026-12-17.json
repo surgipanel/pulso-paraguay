@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-17T16:07:24.280Z",
+  "generatedAt": "2026-12-17T19:37:11.794Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -104,7 +104,98 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 26.52
+      "score": 26.23
+    },
+    {
+      "id": "ev-04jqujz",
+      "title": "Temporal: ANDE recuperó el servicio eléctrico para 540.000 clientes y quedan 10.000 pendientes",
+      "summary": "La institución mantiene 170 cuadrillas y 650 técnicos para normalizar los 10.000 suministros pendientes y ejecutar obras en albergues temporales. Unos 540.000 clientes ya recuperaron el suministro eléctrico de los 550.000 afectados en Asunción y el área metropolitana. Persisten los reclamos en barrios de la capital y ciudades de Central, principalmente por daños en columnas y transformadores.",
+      "keyPoints": [
+        "La institución mantiene 170 cuadrillas y 650 técnicos para normalizar los 10.000 suministros pendientes y ejecutar obras en albergues temporales.",
+        "Unos 540.000 clientes ya recuperaron el suministro eléctrico de los 550.000 afectados en Asunción y el área metropolitana.",
+        "La ANDE prevé completar la totalidad de los trabajos de reposición del suministro eléctrico pendientes para la noche de este jueves."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Esta noche terminarían de atender todos los reclamos por el temporal, según ANDE",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/17/esta-noche-terminarian-de-atender-todos-los-reclamos-por-el-temporal-segun-ande",
+          "publishedAt": "2026-12-17T19:14:22.275Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/FUKQOH65NVENNA575Y7APNHWPQ.jpg?auth=adec7df32862ca36564c146569a416f4c7c3ac4ae0fdd4c9c97f48921dfdf410&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ANDE aún debe restablecer el servicio a 10.000 usuarios tras la tormenta",
+          "url": "https://elnacional.com.py/nacionales/ande-aun-debe-restablecer-servicio-10000-usuarios-tras-tormenta-n116893",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1c022228d89.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Temporal: ANDE recuperó el servicio eléctrico para 540.000 clientes y quedan 10.000 pendientes",
+          "url": "https://www.lanacion.com.py/pais/2026/12/17/temporal-ande-recupero-el-servicio-electrico-para-540000-clientes-y-quedan-10000-pendientes",
+          "publishedAt": "2026-12-17T08:51:56.000Z",
+          "image": "https://www.lanacion.com.py/resizer/eJAMNPgLrvDc6jYH-UxTCDMlcyY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NR3QDJLWO5EKXGQXK4F66MTIDM.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "ANDE: quedan 10.000 clientes sin luz, pero Yacyretá no se suma al operativo de reposición",
+          "url": "https://www.abc.com.py/economia/2026/12/16/ande-quedan-10000-clientes-sin-luz-pero-yacyreta-no-se-suma-al-operativo-de-reposicion",
+          "publishedAt": "2026-12-16T21:41:16.000Z",
+          "image": "https://www.abc.com.py/resizer/J8Fj9nClyoAY1oKyzJffZNw3Yko=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XDCOZ5RNKRALTNOGMRR4UK6QRQ.jpg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "ANDE: unos 10.000 usuarios siguen sin energía eléctrica",
+          "url": "https://www.telefuturo.com.py/ande-unos-10-000-usuarios-siguen-sin-energia-electrica",
+          "publishedAt": "2026-12-16T18:58:58.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "ANDE informa que 10.000 clientes siguen sin energía eléctrica tras el temporal",
+          "url": "https://www.npy.com.py/noticias/nacionales/ande-informa-que-10-000-clientes-siguen-sin-energia-electrica-tras-el-temporal",
+          "publishedAt": "2026-12-16T17:03:00.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Para el jueves, la Ande espera reponer el servicio a los 10.000 clientes sin energía eléctrica",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica",
+          "publishedAt": "2026-12-16T15:16:52.000Z",
+          "image": "https://www.lanacion.com.py/resizer/6-GSAYybdLj2ekUC0C8lHaX1gKc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PWKRKIENRFHTFF2FU2L5XPDYG4.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ANDE reconoce que todavía hay usuarios sin luz y pide registrar reclamos para agilizar asistencia",
+          "url": "https://elnacional.com.py/nacionales/ande-reconoce-todavia-hay-usuarios-luz-pide-registrar-reclamos-agilizar-asistencia-n116831",
+          "publishedAt": "2026-12-16T11:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b1c021e393f8.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/NR3QDJLWO5EKXGQXK4F66MTIDM.jpg?auth=8959e671777a3fbc8928a50377118b755488e19765e6f495a3ce32e5cd311c57&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/17/temporal-ande-recupero-el-servicio-electrico-para-540000-clientes-y-quedan-10000-pendientes"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T19:37:11.794Z",
+      "updatedSlot": "tarde",
+      "score": 23.97
     },
     {
       "id": "ev-09l8815",
@@ -194,7 +285,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 23.59
+      "score": 23.3
     },
     {
       "id": "ev-1fync0c",
@@ -285,7 +376,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T16:07:24.280Z",
       "updatedSlot": "tarde",
-      "score": 20.67
+      "score": 20.38
     },
     {
       "id": "ev-0yq4dee",
@@ -353,82 +444,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 20.58
-    },
-    {
-      "id": "ev-04jqujz",
-      "title": "ANDE informa que 10.000 clientes siguen sin energía eléctrica tras el temporal",
-      "summary": "La Administración Nacional de Electricidad (ANDE) informó que cerca de 10.000 clientes continúan sin energía eléctrica tras el temporal. El presidente Félix Sosa aseguró que las tareas proseguirán hasta normalizar el suministro y estimó que el servicio estará restablecido al 100% este jueves 17, si las condiciones climáticas lo permiten.",
-      "keyPoints": [
-        "La Administración Nacional de Electricidad (ANDE) informó que cerca de 10.000 clientes continúan sin energía eléctrica tras el temporal.",
-        "La institución restableció el servicio al 98 % de los clientes afectados por la tormenta del 8 de diciembre.",
-        "La institución mantiene 170 cuadrillas y 650 técnicos para normalizar los 10.000 suministros pendientes y ejecutar obras en albergues temporales."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Temporal: ANDE recuperó el servicio eléctrico para 540.000 clientes y quedan 10.000 pendientes",
-          "url": "https://www.lanacion.com.py/pais/2026/12/17/temporal-ande-recupero-el-servicio-electrico-para-540000-clientes-y-quedan-10000-pendientes",
-          "publishedAt": "2026-12-17T08:51:56.000Z",
-          "image": "https://www.lanacion.com.py/resizer/eJAMNPgLrvDc6jYH-UxTCDMlcyY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NR3QDJLWO5EKXGQXK4F66MTIDM.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "ANDE: quedan 10.000 clientes sin luz, pero Yacyretá no se suma al operativo de reposición",
-          "url": "https://www.abc.com.py/economia/2026/12/16/ande-quedan-10000-clientes-sin-luz-pero-yacyreta-no-se-suma-al-operativo-de-reposicion",
-          "publishedAt": "2026-12-16T21:41:16.000Z",
-          "image": "https://www.abc.com.py/resizer/J8Fj9nClyoAY1oKyzJffZNw3Yko=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XDCOZ5RNKRALTNOGMRR4UK6QRQ.jpg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "ANDE: unos 10.000 usuarios siguen sin energía eléctrica",
-          "url": "https://www.telefuturo.com.py/ande-unos-10-000-usuarios-siguen-sin-energia-electrica",
-          "publishedAt": "2026-12-16T18:58:58.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "npy",
-          "sourceName": "NPY",
-          "title": "ANDE informa que 10.000 clientes siguen sin energía eléctrica tras el temporal",
-          "url": "https://www.npy.com.py/noticias/nacionales/ande-informa-que-10-000-clientes-siguen-sin-energia-electrica-tras-el-temporal",
-          "publishedAt": "2026-12-16T17:03:00.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Para el jueves, la Ande espera reponer el servicio a los 10.000 clientes sin energía eléctrica",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica",
-          "publishedAt": "2026-12-16T15:16:52.000Z",
-          "image": "https://www.lanacion.com.py/resizer/6-GSAYybdLj2ekUC0C8lHaX1gKc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PWKRKIENRFHTFF2FU2L5XPDYG4.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "ANDE reconoce que todavía hay usuarios sin luz y pide registrar reclamos para agilizar asistencia",
-          "url": "https://elnacional.com.py/nacionales/ande-reconoce-todavia-hay-usuarios-luz-pide-registrar-reclamos-agilizar-asistencia-n116831",
-          "publishedAt": "2026-12-16T11:20:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b1c021e393f8.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/NR3QDJLWO5EKXGQXK4F66MTIDM.jpg?auth=8959e671777a3fbc8928a50377118b755488e19765e6f495a3ce32e5cd311c57&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/17/temporal-ande-recupero-el-servicio-electrico-para-540000-clientes-y-quedan-10000-pendientes"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T12:07:19.478Z",
-      "updatedSlot": "manana",
-      "score": 20.4
+      "score": 20.29
     },
     {
       "id": "ev-0q1xenz",
@@ -504,7 +520,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 17.54
+      "score": 17.25
     },
     {
       "id": "ev-1wvdl5e",
@@ -571,7 +587,73 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 17.47
+      "score": 17.18
+    },
+    {
+      "id": "ev-0jwjj8x",
+      "title": "Envíos bajo certificado de origen totalizaron más de USD 800 millones en noviembre",
+      "summary": "El Ministerio de Industria y Comercio (MIC) informó que las exportaciones paraguayas amparadas por certificado de origen sumaron más de USD 800 millones en noviembre, con un volumen de 1.267.883 toneladas, según datos de la Ventanilla Única de Exportación (VUE).",
+      "keyPoints": [
+        "El Ministerio de Industria y Comercio (MIC) informó que las exportaciones paraguayas amparadas por certificado de origen sumaron más de USD 800 millones en noviembre, con un volumen de 1.267.883 toneladas, según datos de la Ventanilla…",
+        "Los envíos respaldados por certificados de origen alcanzaron 1.267.883 toneladas y tuvieron como principal destino al continente americano, con compras por USD 600 millones."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Envíos bajo certificado de origen totalizaron más de USD 800 millones en noviembre",
+          "url": "https://www.ultimahora.com/envios-bajo-certificado-de-origen-totalizaron-mas-de-usd-800-millones-en-noviembre",
+          "publishedAt": "2026-12-17T18:41:17.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "América concentra el 84 % del volumen de las exportaciones paraguayas",
+          "url": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas",
+          "publishedAt": "2026-12-17T12:50:10.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Qp2YWTRZyR4Dj7KTuaaZ3W6ixLY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/U46SVUUWCFFFVM4UCPJL35JSSM.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Envíos alcanzaron USD 820 millones",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/envios-alcanzaron-usd-820-millones",
+          "publishedAt": "2026-12-17T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/lG2fTSPHMA1lX_9PiESFnbq0j0Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XSM54NHZVNFMFBVTWUUCK3OA6I.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Exportaciones superaron los US$ 800 millones en noviembre",
+          "url": "https://5dias.com.py/article/exportaciones-superaron-los-us-800-millones-en-noviembre",
+          "publishedAt": "2026-12-16T16:00:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/5068-Comercio-exterior-Que-son-los-terminos-de-intercambio_20261216_160927.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Exportaciones certificadas superaron los USD 800 millones en noviembre",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/16/exportaciones-certificadas-superaron-los-usd-800-millones-en-noviembre",
+          "publishedAt": "2026-12-16T14:01:47.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Xb_A4CxVkT6TVXE5H8K1-uWBUS4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/76EZXG6MQND3BLYWICLXLX723I.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/U46SVUUWCFFFVM4UCPJL35JSSM.jpg?auth=f4b3cfdf91062289ccf7ed671283d8bb986dcd4899ae806ee9ae2d9b6b010713&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T19:37:11.794Z",
+      "updatedSlot": "tarde",
+      "score": 14.92
     },
     {
       "id": "ev-19jeddg",
@@ -629,7 +711,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T16:07:24.280Z",
       "updatedSlot": "tarde",
-      "score": 14.69
+      "score": 14.4
     },
     {
       "id": "ev-1ww1zce",
@@ -689,7 +771,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 14.52
+      "score": 14.23
     },
     {
       "id": "ev-1xl56h4",
@@ -749,7 +831,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 13.91
+      "score": 13.62
     },
     {
       "id": "ev-0kvlhv8",
@@ -825,7 +907,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 13.91
+      "score": 13.62
     },
     {
       "id": "ev-0hbdtwm",
@@ -876,7 +958,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 12.73
+      "score": 12.44
     },
     {
       "id": "ev-04okx5x",
@@ -968,65 +1050,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T16:07:24.280Z",
       "updatedSlot": "tarde",
-      "score": 11.95
-    },
-    {
-      "id": "ev-0jwjj8x",
-      "title": "América concentra el 84 % del volumen de las exportaciones paraguayas",
-      "summary": "Los envíos respaldados por certificados de origen alcanzaron 1.267.883 toneladas y tuvieron como principal destino al continente americano, con compras por USD 600 millones. Brasil, Argentina y Chile lideraron los mercados compradores de productos nacionales. Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen totalizaron 1.267.883 toneladas.",
-      "keyPoints": [
-        "Los envíos respaldados por certificados de origen alcanzaron 1.267.883 toneladas y tuvieron como principal destino al continente americano, con compras por USD 600 millones.",
-        "Las exportaciones paraguayas realizadas bajo el régimen de Certificado de Origen totalizaron 1.267.883 toneladas."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "América concentra el 84 % del volumen de las exportaciones paraguayas",
-          "url": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas",
-          "publishedAt": "2026-12-17T12:50:10.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Qp2YWTRZyR4Dj7KTuaaZ3W6ixLY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/U46SVUUWCFFFVM4UCPJL35JSSM.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Envíos alcanzaron USD 820 millones",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/envios-alcanzaron-usd-820-millones",
-          "publishedAt": "2026-12-17T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/lG2fTSPHMA1lX_9PiESFnbq0j0Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/XSM54NHZVNFMFBVTWUUCK3OA6I.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Exportaciones superaron los US$ 800 millones en noviembre",
-          "url": "https://5dias.com.py/article/exportaciones-superaron-los-us-800-millones-en-noviembre",
-          "publishedAt": "2026-12-16T16:00:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/5068-Comercio-exterior-Que-son-los-terminos-de-intercambio_20261216_160927.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Exportaciones certificadas superaron los USD 800 millones en noviembre",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/16/exportaciones-certificadas-superaron-los-usd-800-millones-en-noviembre",
-          "publishedAt": "2026-12-16T14:01:47.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Xb_A4CxVkT6TVXE5H8K1-uWBUS4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/76EZXG6MQND3BLYWICLXLX723I.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/U46SVUUWCFFFVM4UCPJL35JSSM.jpg?auth=f4b3cfdf91062289ccf7ed671283d8bb986dcd4899ae806ee9ae2d9b6b010713&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/foco/2026/12/17/america-concentra-el-84-del-volumen-de-las-exportaciones-paraguayas"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T16:07:24.280Z",
-      "updatedSlot": "tarde",
-      "score": 11.73
+      "score": 11.66
     },
     {
       "id": "ev-1klpux4",
@@ -1094,7 +1118,56 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 11.64
+      "score": 11.35
+    },
+    {
+      "id": "ev-0ff31nt",
+      "title": "Sobres del Poder: “Estoy empezando una nueva vida”, dice Casco tras declarar en Fiscalía",
+      "summary": "Tras declarar hoy ante el Ministerio Público, el coronel Carlos Alberto Casco brindó más detalles sobre el caso de “Los Sobres del Poder” y el uso del polígrafo en el marco de la causa que implica al preso expresidente Santiago Peña y su familia.",
+      "keyPoints": [
+        "Tras declarar hoy ante el Ministerio Público, el coronel Carlos Alberto Casco brindó más detalles sobre el caso de “Los Sobres del Poder” y el uso del polígrafo en el marco de la causa que implica…"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Sobres del Poder: “Estoy empezando una nueva vida”, dice Casco tras declarar en Fiscalía",
+          "url": "https://www.abc.com.py/policiales/2026/12/17/sobres-del-poder-estoy-empezando-una-nueva-vida-dice-casco-tras-declarar-en-fiscalia",
+          "publishedAt": "2026-12-17T18:07:26.000Z",
+          "image": "https://www.abc.com.py/resizer/PFgyI6gkPSM2IY0eskviUG49waU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/54DXFG4SRBCLTICTTZ3ZK4SY3U.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Caso Santiago Peña: Fiscalía detalla estado y avances de la investigación",
+          "url": "https://www.abc.com.py/policiales/2026/12/16/caso-santiago-pena-fiscalia-detalla-estado-y-avances-de-la-investigacion",
+          "publishedAt": "2026-12-16T23:03:25.000Z",
+          "image": "https://www.abc.com.py/resizer/GVotLlrr3dAXiIxZdifV7bGv2tE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/YNDVRWBVKVDFPA4VFO4OO72CIY.jpg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Caso Peña: Fiscalía no descarta nuevas imputaciones y afirma que la causa sigue abierta",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/16/caso-pena-fiscalia-no-descarta-nuevas-imputaciones-y-afirma-que-la-causa-sigue-abierta",
+          "publishedAt": "2026-12-16T20:07:34.858Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/E4A6AJWSRVCC5OSXO4F442AOS4.jpg?auth=adc36be937bb88b4ef15939dc0add58b86d5e8ec113f0d2f9d0e5db5887b3660&width=1200&height=630&smart=true"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/54DXFG4SRBCLTICTTZ3ZK4SY3U.jpg?auth=c92162a239ce61c05994d75833c5ff299ab1e7d72d27a9790f2bb1ce4baa2c2d&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/policiales/2026/12/17/sobres-del-poder-estoy-empezando-una-nueva-vida-dice-casco-tras-declarar-en-fiscalia"
+      },
+      "firstSeenAt": "2026-12-17T03:10:36.460Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-17T19:37:11.794Z",
+      "updatedSlot": "tarde",
+      "score": 10.88
     },
     {
       "id": "ev-19fxqdz",
@@ -1154,7 +1227,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 10.91
+      "score": 10.62
     },
     {
       "id": "ev-0rjt9y8",
@@ -1204,7 +1277,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T12:07:19.478Z",
       "updatedSlot": "manana",
-      "score": 10.59
+      "score": 10.3
     },
     {
       "id": "ev-08bjtz4",
@@ -1255,7 +1328,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 10.41
+      "score": 10.12
     },
     {
       "id": "ev-00ypfx9",
@@ -1306,7 +1379,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.91
+      "score": 9.62
     },
     {
       "id": "ev-0mzokzr",
@@ -1357,7 +1430,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.91
+      "score": 9.62
     },
     {
       "id": "ev-0fjdkc1",
@@ -1406,7 +1479,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T16:07:24.280Z",
       "updatedSlot": "tarde",
-      "score": 9.91
+      "score": 9.62
     },
     {
       "id": "ev-1pauvas",
@@ -1457,7 +1530,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 9.54
+      "score": 9.25
     },
     {
       "id": "ev-0pu1mme",
@@ -1499,7 +1572,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.62
     },
     {
       "id": "ev-0tw79vz",
@@ -1541,7 +1614,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T08:07:13.551Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.62
     },
     {
       "id": "ev-14pcrr9",
@@ -1583,7 +1656,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.68
+      "score": 8.39
     },
     {
       "id": "ev-0lvx854",
@@ -1621,49 +1694,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.61
-    },
-    {
-      "id": "ev-0ff31nt",
-      "title": "Caso Santiago Peña: Fiscalía detalla estado y avances de la investigación",
-      "summary": "En el marco del caso del expresidente Santiago Peña y Ueno Bank, el Ministerio Público se encuentra en la etapa preparatoria de la investigación, la cual tiene una duración de seis meses y puede prorrogarse por otros seis meses, según detalló el fiscal Christian Benítez.",
-      "keyPoints": [
-        "En el marco del caso del expresidente Santiago Peña y Ueno Bank, el Ministerio Público se encuentra en la etapa preparatoria de la investigación, la cual tiene una duración de seis meses y puede prorrogarse por…",
-        "El fiscal Christian Benítez sostuvo que el Ministerio Público mantiene abierta la investigación vinculada al expresidente Santiago Peña y su entorno familiar."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Caso Santiago Peña: Fiscalía detalla estado y avances de la investigación",
-          "url": "https://www.abc.com.py/policiales/2026/12/16/caso-santiago-pena-fiscalia-detalla-estado-y-avances-de-la-investigacion",
-          "publishedAt": "2026-12-16T23:03:25.000Z",
-          "image": "https://www.abc.com.py/resizer/GVotLlrr3dAXiIxZdifV7bGv2tE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/YNDVRWBVKVDFPA4VFO4OO72CIY.jpg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Caso Peña: Fiscalía no descarta nuevas imputaciones y afirma que la causa sigue abierta",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/16/caso-pena-fiscalia-no-descarta-nuevas-imputaciones-y-afirma-que-la-causa-sigue-abierta",
-          "publishedAt": "2026-12-16T20:07:34.858Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/E4A6AJWSRVCC5OSXO4F442AOS4.jpg?auth=adc36be937bb88b4ef15939dc0add58b86d5e8ec113f0d2f9d0e5db5887b3660&width=1200&height=630&smart=true"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/YNDVRWBVKVDFPA4VFO4OO72CIY.jpg?auth=749735358be722e91e2c6c7d03a89ddbc086f373e787851f2471577d1c182d37&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/policiales/2026/12/16/caso-santiago-pena-fiscalia-detalla-estado-y-avances-de-la-investigacion"
-      },
-      "firstSeenAt": "2026-12-17T03:10:36.460Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-17T03:10:36.460Z",
-      "updatedSlot": "manana",
-      "score": 8.58
+      "score": 8.32
     },
     {
       "id": "ev-0obzy8x",
@@ -1705,7 +1736,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.54
+      "score": 8.25
     },
     {
       "id": "ev-04qi4i2",
@@ -1747,7 +1778,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.49
+      "score": 8.2
     },
     {
       "id": "ev-0fnlfz2",
@@ -1796,7 +1827,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T16:07:24.280Z",
       "updatedSlot": "tarde",
-      "score": 8.45
+      "score": 8.16
     },
     {
       "id": "ev-00gojbm",
@@ -1838,7 +1869,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.44
+      "score": 8.15
     },
     {
       "id": "ev-13z3vgb",
@@ -1880,7 +1911,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 8.19
+      "score": 8
     },
     {
       "id": "ev-10jg39b",
@@ -1918,7 +1949,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 6.22
+      "score": 5.93
     },
     {
       "id": "ev-00gz1su",
@@ -1960,7 +1991,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-12pidp5",
@@ -2002,7 +2033,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0johz72",
@@ -2044,7 +2075,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-01hqygw",
@@ -2086,7 +2117,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.8
+      "score": 5.51
     },
     {
       "id": "ev-046y1mg",
@@ -2128,7 +2159,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.73
+      "score": 5.44
     },
     {
       "id": "ev-0tvjumo",
@@ -2170,7 +2201,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 5.12
+      "score": 5
     },
     {
       "id": "ev-0azfmoh",
@@ -2203,7 +2234,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-0dhwqqb",
@@ -2236,7 +2267,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-10kjl6y",
@@ -2265,7 +2296,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.88
+      "score": 4.59
     },
     {
       "id": "ev-0aj8txs",
@@ -2294,7 +2325,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.64
+      "score": 4.34
     },
     {
       "id": "ev-1s2sk3j",
@@ -2327,7 +2358,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.34
+      "score": 4.04
     },
     {
       "id": "ev-1h5nwby",
@@ -2360,7 +2391,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-099zglk",
@@ -2464,7 +2495,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 3.12
+      "score": 2.83
     },
     {
       "id": "ev-1jj90nf",
@@ -2493,7 +2524,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 2.4
+      "score": 2.11
     },
     {
       "id": "ev-15rmoul",
@@ -2522,7 +2553,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-17T03:10:36.460Z",
       "updatedSlot": "manana",
-      "score": 2.39
+      "score": 2.1
     }
   ],
   "runs": [
@@ -2553,6 +2584,13 @@
       "added": 0,
       "updated": 6,
       "candidates": 11
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-17T19:37:11.794Z",
+      "added": 0,
+      "updated": 3,
+      "candidates": 9
     }
   ]
 }
