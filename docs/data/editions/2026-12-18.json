@@ -1,20 +1,20 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-18T16:07:27.363Z",
+  "generatedAt": "2026-12-18T19:37:31.712Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-12bzjw2",
-      "title": "Meteorología anuncia tormentas y ráfagas puntuales de hasta 100 km/h desde esta tarde",
-      "summary": "El sistema ingresará desde el sur y avanzará hacia el centro y norte del país, con lluvias prolongadas y vientos localizados. La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes. Los fenómenos podrían desarrollarse rápidamente durante las primeras horas de la tarde.",
+      "title": "¿Qué departamentos están bajo alerta por tormentas este viernes?",
+      "summary": "La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes. Los fenómenos podrían desarrollarse rápidamente durante las primeras horas de la tarde. De acuerdo con el reporte de la Dirección de Meteorología e Hidrología (DMH), el fenómeno esperado consiste en lluvias con tormentas eléctricas moderadas y ráfagas de vientos de moderadas a fuertes, todas de carácter puntual y breve.",
       "keyPoints": [
-        "El sistema ingresará desde el sur y avanzará hacia el centro y norte del país, con lluvias prolongadas y vientos localizados.",
         "La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes.",
-        "Los pronósticos meteorológicos proyectan lluvias y tormentas importantes en Paraguay durante este fin de semana, con vientos que - según advirtió ayer la Dirección de Meteorología e Hidrología - podrían alcanzar e incluso superar los 100…",
-        "La Dirección de Meteorología emitió una alerta por tormentas eléctricas de rápida intensificación y corta duración que afectarán a 12 departamentos del país en las primeras horas de la tarde de este viernes."
+        "De acuerdo con el reporte de la Dirección de Meteorología e Hidrología (DMH), el fenómeno esperado consiste en lluvias con tormentas eléctricas moderadas y ráfagas de vientos de moderadas a fuertes, todas de carácter puntual y…",
+        "Eduardo Mingo advirtió que las lluvias, fuertes ráfagas de viento y descargas eléctricas comenzarán a afectar al país desde este viernes.",
+        "El sistema ingresará desde el sur y avanzará hacia el centro y norte del país, con lluvias prolongadas y vientos localizados."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "¡Atención! 12 departamentos están ahora en zona de tormentas severas",
+          "url": "https://www.abc.com.py/clima/2026/12/18/atencion-12-departamentos-estan-ahora-en-zona-de-tormentas-severas",
+          "publishedAt": "2026-12-18T16:46:01.000Z",
+          "image": null
+        },
         {
           "sourceId": "ultimahora",
           "sourceName": "Última Hora",
@@ -160,15 +168,106 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/AO67DTTY4BC4JPW3NXMYLZUNKE.jpeg?auth=349ce9c26aa48d223608956003d0469face18cddd303713c0e8b288f87c68e31&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/18/meteorologia-anuncia-tormentas-y-rafagas-puntuales-de-hasta-100-kmh-desde-esta-tarde"
+        "url": "https://statics.elnacional.com.py/2026/10/6ada04ef10458.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/que-departamentos-estan-alerta-tormentas-viernes-n116981"
       },
       "firstSeenAt": "2026-12-18T08:07:19.780Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-18T16:07:27.363Z",
+      "updatedAt": "2026-12-18T19:37:31.712Z",
       "updatedSlot": "tarde",
-      "score": 29.99
+      "score": 29.76
+    },
+    {
+      "id": "ev-1nznbd4",
+      "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
+      "summary": "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva, terminará aceptando la propuesta del Paraguay, consistente en extender por un año más el costo de la tarifa de la entidad binacional acordada en el abril del año 2024 el cual equivale a USD 19,28 por kW/mes.",
+      "keyPoints": [
+        "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva…",
+        "El equipo negociador paraguayo propuso extender por un año el acuerdo operativo vigente, que contempla una tarifa de USD 19,28.",
+        "A menos de dos semanas de que venza el entendimiento de 2024, Marco Riquelme, jefe del equipo negociador paraguayo, advierte que Itaipú podría arrancar 2027 sin tarifa y sin presupuesto."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Itaipú: El Gobierno espera la respuesta de Brasil la próxima semana",
+          "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana",
+          "publishedAt": "2026-12-18T19:08:52.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
+          "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b25300c14a72.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
+          "url": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928",
+          "publishedAt": "2026-12-18T11:18:21.000Z",
+          "image": "https://www.lanacion.com.py/resizer/n81VKjcwB_iwZe2rw1BSjDpFXvQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BE5M65YIRJBRVI25H2ME3WAWME.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Itaipú: Paraguay reconoce diferencias técnicas con Brasil y busca una prórroga",
+          "url": "https://www.adndigital.com.py/itaipu-paraguay-reconoce-diferencias-tecnicas-con-brasil-y-busca-una-prorroga",
+          "publishedAt": "2026-12-18T11:06:08.000Z",
+          "image": "https://s.w.org/images/core/emoji/11/72x72/1f4de.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay pide a Brasil mantener por un año más la tarifa vigente",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/paraguay-pide-a-brasil-mantener-por-un-ano-mas-la-tarifa-vigente",
+          "publishedAt": "2026-12-18T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FdumibfjLvKhD519kgWnoFHjYuI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EYNKJBODVNBDDNCWOYAUNY6B7E.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay propone mantener tarifa de USD 19,28 en Itaipú durante todo el 2027",
+          "url": "https://elnacional.com.py/politica/paraguay-propone-mantener-tarifa-usd-1928-itaipu-durante-todo-2027-n116917",
+          "publishedAt": "2026-12-17T16:10:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6addc31184ede.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu",
+          "publishedAt": "2026-12-17T14:48:57.000Z",
+          "image": "https://www.lanacion.com.py/resizer/mIt6Gi--6OJfnWNshX7ClxYWmpc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4BHBQO7OQ5DRRL3KSVZVMPSHUU.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Paraguay propone mantener la tarifa de us$ 19,28 durante todo 2027",
+          "url": "https://5dias.com.py/article/paraguay-propone-mantener-la-tarifa-de-us-1928-durante-todo-2027",
+          "publishedAt": "2026-12-17T14:43:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp_Image_2026-12-17_at_11.54.21_20261217_144728.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BE5M65YIRJBRVI25H2ME3WAWME.jpg?auth=88802e842669e9f9b5377271d83f1e2f50109e4b8af4f292e5f36b460394f006&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928"
+      },
+      "firstSeenAt": "2026-12-18T08:07:19.780Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-18T19:37:31.712Z",
+      "updatedSlot": "tarde",
+      "score": 20.96
     },
     {
       "id": "ev-0fmcq5o",
@@ -266,7 +365,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T16:07:27.363Z",
       "updatedSlot": "tarde",
-      "score": 20.66
+      "score": 20.36
     },
     {
       "id": "ev-1a3y081",
@@ -342,91 +441,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 19.91
-    },
-    {
-      "id": "ev-1nznbd4",
-      "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
-      "summary": "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva, terminará aceptando la propuesta del Paraguay, consistente en extender por un año más el costo de la tarifa de la entidad binacional acordada en el abril del año 2024 el cual equivale a USD 19,28 por kW/mes.",
-      "keyPoints": [
-        "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva…",
-        "El equipo negociador paraguayo propuso extender por un año el acuerdo operativo vigente, que contempla una tarifa de USD 19,28.",
-        "Nuestro país solicita extender por un año más el acuerdo alcanzado en 2024 que vence el próximo 31 de diciembre.",
-        "ASUNCIÓN- Paraguay y Brasil todavía no lograron ponerse de acuerdo sobre cómo calcular el costo de la energía de Itaipú, por lo que el Gobierno paraguayo propone extender durante todo el 2027 las condiciones del entendimiento…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
-          "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
-          "publishedAt": "2026-12-18T14:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b25300c14a72.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
-          "url": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928",
-          "publishedAt": "2026-12-18T11:18:21.000Z",
-          "image": "https://www.lanacion.com.py/resizer/n81VKjcwB_iwZe2rw1BSjDpFXvQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BE5M65YIRJBRVI25H2ME3WAWME.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Itaipú: Paraguay reconoce diferencias técnicas con Brasil y busca una prórroga",
-          "url": "https://www.adndigital.com.py/itaipu-paraguay-reconoce-diferencias-tecnicas-con-brasil-y-busca-una-prorroga",
-          "publishedAt": "2026-12-18T11:06:08.000Z",
-          "image": "https://s.w.org/images/core/emoji/11/72x72/1f4de.png"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paraguay pide a Brasil mantener por un año más la tarifa vigente",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/paraguay-pide-a-brasil-mantener-por-un-ano-mas-la-tarifa-vigente",
-          "publishedAt": "2026-12-18T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/FdumibfjLvKhD519kgWnoFHjYuI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EYNKJBODVNBDDNCWOYAUNY6B7E.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay propone mantener tarifa de USD 19,28 en Itaipú durante todo el 2027",
-          "url": "https://elnacional.com.py/politica/paraguay-propone-mantener-tarifa-usd-1928-itaipu-durante-todo-2027-n116917",
-          "publishedAt": "2026-12-17T16:10:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/10/6addc31184ede.png"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
-          "url": "https://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu",
-          "publishedAt": "2026-12-17T14:48:57.000Z",
-          "image": "https://www.lanacion.com.py/resizer/mIt6Gi--6OJfnWNshX7ClxYWmpc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4BHBQO7OQ5DRRL3KSVZVMPSHUU.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Paraguay propone mantener la tarifa de us$ 19,28 durante todo 2027",
-          "url": "https://5dias.com.py/article/paraguay-propone-mantener-la-tarifa-de-us-1928-durante-todo-2027",
-          "publishedAt": "2026-12-17T14:43:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp_Image_2026-12-17_at_11.54.21_20261217_144728.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BE5M65YIRJBRVI25H2ME3WAWME.jpg?auth=88802e842669e9f9b5377271d83f1e2f50109e4b8af4f292e5f36b460394f006&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928"
-      },
-      "firstSeenAt": "2026-12-18T08:07:19.780Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-18T16:07:27.363Z",
-      "updatedSlot": "tarde",
-      "score": 17.82
+      "score": 19.62
     },
     {
       "id": "ev-1o92j1i",
@@ -502,7 +517,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 16.91
+      "score": 16.62
     },
     {
       "id": "ev-0cnrve0",
@@ -552,7 +567,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 13.52
+      "score": 13.22
     },
     {
       "id": "ev-1gsmss9",
@@ -612,7 +627,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 11.57
+      "score": 11.28
     },
     {
       "id": "ev-0zuvap0",
@@ -672,7 +687,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 10.91
+      "score": 10.62
     },
     {
       "id": "ev-0ff9gjq",
@@ -722,7 +737,48 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 10.41
+      "score": 10.11
+    },
+    {
+      "id": "ev-0ootnzh",
+      "title": "Estudio posiciona a Paraguay como el destino más recomendado para invertir",
+      "summary": "Paraguay se posicionó como el destino de inversión más recomendado de América Latina en el Índice Internacional de Riesgo País 2026. Con 77 % de opiniones favorables, encabezó la clasificación de un estudio que evaluó 18 economías, entre ellas España y Portugal.",
+      "keyPoints": [
+        "Paraguay se posicionó como el destino de inversión más recomendado de América Latina en el Índice Internacional de Riesgo País 2026."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Estudio posiciona a Paraguay como el destino más recomendado para invertir",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/18/estudio-posiciona-a-paraguay-como-el-destino-mas-recomendado-para-invertir",
+          "publishedAt": "2026-12-18T17:00:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/p4HoOdCt5DjZogFPDoHXLsdTT3Y=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/D6RPPUYAZ5DGJCVKYCZT57LDXU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Paraguay se posiciona como el destino más atractivo para invertir",
+          "url": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir",
+          "publishedAt": "2026-12-18T04:00:01.000Z",
+          "image": "https://www.abc.com.py/resizer/2b47ro5chr9x7od9OYX_xjNdOCk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CW7DHZWFTFEMXGTDH4BW5PBIWQ.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/D6RPPUYAZ5DGJCVKYCZT57LDXU.jpg?auth=700e60ff870fb49287efdedbb4f3e6f17848b88c6f0a0a63aa1d432a474b7a88&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/18/estudio-posiciona-a-paraguay-como-el-destino-mas-recomendado-para-invertir"
+      },
+      "firstSeenAt": "2026-12-18T08:07:19.780Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-18T19:37:31.712Z",
+      "updatedSlot": "tarde",
+      "score": 9.78
     },
     {
       "id": "ev-0rl0jy4",
@@ -773,7 +829,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 9.91
+      "score": 9.62
     },
     {
       "id": "ev-1ste3wl",
@@ -824,7 +880,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 9.4
+      "score": 9.1
     },
     {
       "id": "ev-15cztjf",
@@ -866,7 +922,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.62
     },
     {
       "id": "ev-0ymowsy",
@@ -908,7 +964,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.69
+      "score": 8.4
     },
     {
       "id": "ev-0u3oa96",
@@ -950,7 +1006,56 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
+    },
+    {
+      "id": "ev-1r3uydb",
+      "title": "Jueza de EE.UU. pospone decisión sobre inmunidad de Maduro y Flores",
+      "summary": "La jueza federal en Estados Unidos a cargo del caso del depuesto presidente de Venezuela, Nicolás Maduro, y su esposa, Cilia Flores, pospuso su decisión sobre las peticiones de inmunidad soberana de ambos detenidos, tras cuestionar los argumentos de las defensas y de la Fiscalía.",
+      "keyPoints": [
+        "La jueza federal en Estados Unidos a cargo del caso del depuesto presidente de Venezuela, Nicolás Maduro, y su esposa, Cilia Flores, pospuso su decisión sobre las peticiones de inmunidad soberana de ambos detenidos, tras cuestionar…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Jueza de EE.UU. pospone decisión sobre inmunidad de Maduro y Flores",
+          "url": "https://www.adndigital.com.py/jueza-de-ee-uu-pospone-decision-sobre-inmunidad-de-maduro-y-flores",
+          "publishedAt": "2026-12-18T17:28:48.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Maduro reclama inmunidad",
+          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/18/maduro-reclama-inmunidad",
+          "publishedAt": "2026-12-18T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/K9hydXImQEdwwRRvfiuGx-W7HXg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M6JMUXMDZJGQDJUKZ4MRTFEDMU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Maduro reclama inmunidad ante una nueva jueza en Nueva York",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/17/maduro-reclama-inmunidad-ante-una-nueva-jueza-en-nueva-york",
+          "publishedAt": "2026-12-17T23:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/o3rGYwOlRhobtmXGWYQfU9YrMYk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/72MVTZML2NFPFJ575B5UH6ZH4Q.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/72MVTZML2NFPFJ575B5UH6ZH4Q.jpg?auth=47556429a8a0a592b87d6e20d4bb7b8ab9bc6ea24ebe751f2c58a77980091e57&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/17/maduro-reclama-inmunidad-ante-una-nueva-jueza-en-nueva-york"
+      },
+      "firstSeenAt": "2026-12-18T08:07:19.780Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-18T19:37:31.712Z",
+      "updatedSlot": "tarde",
+      "score": 8.32
     },
     {
       "id": "ev-0ojlqjp",
@@ -992,7 +1097,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.5
+      "score": 8.21
     },
     {
       "id": "ev-0ffh78x",
@@ -1034,7 +1139,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.46
+      "score": 8.17
     },
     {
       "id": "ev-0mvzke7",
@@ -1076,7 +1181,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.32
+      "score": 8.03
     },
     {
       "id": "ev-0h3gpyy",
@@ -1118,7 +1223,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.3
+      "score": 8.01
     },
     {
       "id": "ev-0ufx7dw",
@@ -1160,7 +1265,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.26
+      "score": 8
     },
     {
       "id": "ev-0725x2z",
@@ -1202,7 +1307,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.21
+      "score": 8
     },
     {
       "id": "ev-0771i8g",
@@ -1244,7 +1349,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.05
+      "score": 8
     },
     {
       "id": "ev-1aphela",
@@ -1412,7 +1517,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.01
+      "score": 5.72
     },
     {
       "id": "ev-0ggii8o",
@@ -1454,7 +1559,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0pvvi84",
@@ -1496,7 +1601,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1kb15qv",
@@ -1538,7 +1643,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1p74k5a",
@@ -1580,7 +1685,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1qn6wi1",
@@ -1622,7 +1727,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0iylol9",
@@ -1664,7 +1769,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.9
+      "score": 5.61
     },
     {
       "id": "ev-0mdsovc",
@@ -1693,7 +1798,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.95
     },
     {
       "id": "ev-064bw2q",
@@ -1722,7 +1827,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.06
+      "score": 4.77
     },
     {
       "id": "ev-1eb9qm4",
@@ -1751,7 +1856,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.05
+      "score": 4.75
     },
     {
       "id": "ev-0mvy67w",
@@ -1784,7 +1889,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0r0090s",
@@ -1813,7 +1918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1sla8yr",
@@ -1846,7 +1951,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1u60shj",
@@ -1879,40 +1984,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.99
-    },
-    {
-      "id": "ev-0ootnzh",
-      "title": "Paraguay se posiciona como el destino más atractivo para invertir",
-      "summary": "El estudio, que consultó a 1.649 especialistas y contempló 584 entrevistas en profundidad, incluyó dos mediciones realizadas en junio y noviembre de 2026. Paraguay encabezó la clasificación de noviembre con un 77% de recomendaciones favorables, seguido de República Dominicana y Chile, ambos con un 68%, y Perú con un 64%.",
-      "keyPoints": [
-        "El estudio, que consultó a 1.649 especialistas y contempló 584 entrevistas en profundidad, incluyó dos mediciones realizadas en junio y noviembre de 2026."
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Paraguay se posiciona como el destino más atractivo para invertir",
-          "url": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir",
-          "publishedAt": "2026-12-18T04:00:01.000Z",
-          "image": "https://www.abc.com.py/resizer/2b47ro5chr9x7od9OYX_xjNdOCk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CW7DHZWFTFEMXGTDH4BW5PBIWQ.png"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/CW7DHZWFTFEMXGTDH4BW5PBIWQ.png?auth=dda3b179760c3efad2298be204146aee922236b22bea33e498e6511eb4ef731e&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir"
-      },
-      "firstSeenAt": "2026-12-18T08:07:19.780Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-18T08:07:19.780Z",
-      "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0yjm2wt",
@@ -1945,7 +2017,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0glgecp",
@@ -1974,7 +2046,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.76
+      "score": 4.47
     },
     {
       "id": "ev-1rlt12b",
@@ -2007,7 +2079,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.69
+      "score": 4.4
     },
     {
       "id": "ev-1fl7rf6",
@@ -2036,7 +2108,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.69
+      "score": 4.4
     },
     {
       "id": "ev-0j0240p",
@@ -2107,7 +2179,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.75
+      "score": 3.46
     },
     {
       "id": "ev-0tvcp0k",
@@ -2145,48 +2217,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.62
-    },
-    {
-      "id": "ev-1r3uydb",
-      "title": "Maduro reclama inmunidad ante una nueva jueza en Nueva York",
-      "summary": "El depuesto presidente venezolano Nicolás Maduro y su esposa, Cilia Flores, reclamaron el jueves inmunidad ante una nueva jueza federal en Nueva York, tras la muerte del magistrado que supervisaba los preparativos de su juicio en Estados Unidos por narcotráfico y tortura.",
-      "keyPoints": [
-        "El depuesto presidente venezolano Nicolás Maduro y su esposa, Cilia Flores, reclamaron el jueves inmunidad ante una nueva jueza federal en Nueva York, tras la muerte del magistrado que supervisaba los preparativos de su juicio en…"
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Maduro reclama inmunidad",
-          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/18/maduro-reclama-inmunidad",
-          "publishedAt": "2026-12-18T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/K9hydXImQEdwwRRvfiuGx-W7HXg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M6JMUXMDZJGQDJUKZ4MRTFEDMU.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Maduro reclama inmunidad ante una nueva jueza en Nueva York",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/17/maduro-reclama-inmunidad-ante-una-nueva-jueza-en-nueva-york",
-          "publishedAt": "2026-12-17T23:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/o3rGYwOlRhobtmXGWYQfU9YrMYk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/72MVTZML2NFPFJ575B5UH6ZH4Q.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/72MVTZML2NFPFJ575B5UH6ZH4Q.jpg?auth=47556429a8a0a592b87d6e20d4bb7b8ab9bc6ea24ebe751f2c58a77980091e57&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/17/maduro-reclama-inmunidad-ante-una-nueva-jueza-en-nueva-york"
-      },
-      "firstSeenAt": "2026-12-18T08:07:19.780Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-18T08:07:19.780Z",
-      "updatedSlot": "manana",
-      "score": 3.41
+      "score": 3.33
     },
     {
       "id": "ev-0xq1cfe",
@@ -2224,7 +2255,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.34
+      "score": 3.05
     },
     {
       "id": "ev-0u0iq39",
@@ -2253,7 +2284,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 2.82
+      "score": 2.53
     },
     {
       "id": "ev-11ft0zs",
@@ -2286,7 +2317,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 2.41
+      "score": 2.12
     }
   ],
   "runs": [
@@ -2310,6 +2341,13 @@
       "added": 0,
       "updated": 3,
       "candidates": 6
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-18T19:37:31.712Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 7
     }
   ]
 }
