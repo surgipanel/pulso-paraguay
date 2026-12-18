@@ -1,20 +1,20 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-18T12:07:18.758Z",
+  "generatedAt": "2026-12-18T16:07:27.363Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-12bzjw2",
-      "title": "Anuncian lluvias y tormentas eléctricas para el fin de semana en Ciudad del Este",
-      "summary": "Según el reporte actualizado a las 05:00 de este viernes, la temperatura mínima prevista para hoy es de 21 °C, mientras que la máxima alcanzaría los 30 °C . Los vientos soplarán del noreste. Para el sábado 19 se espera un ambiente cálido y húmedo, con cielo mayormente nublado, vientos variables que posteriormente cambiarán al noreste y lluvias con tormentas eléctricas.",
+      "title": "Meteorología anuncia tormentas y ráfagas puntuales de hasta 100 km/h desde esta tarde",
+      "summary": "El sistema ingresará desde el sur y avanzará hacia el centro y norte del país, con lluvias prolongadas y vientos localizados. La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes. Los fenómenos podrían desarrollarse rápidamente durante las primeras horas de la tarde.",
       "keyPoints": [
-        "Según el reporte actualizado a las 05:00 de este viernes, la temperatura mínima prevista para hoy es de 21 °C, mientras que la máxima alcanzaría los 30 °C .",
-        "abccolor · 18 12 2026 LPM - Eduardo Mingo, Dir. de Meteorología",
-        "abccolor · 18 12 2026 LPM - Ing.",
-        "En su pronóstico de este viernes, la Dirección de Meteorología e Hidrología anticipa una jornada calurosa y húmeda con cielos mayormente nublados, vientos variables y altas probabilidades de lluvias y ocasionales tormentas eléctricas en la mayor…"
+        "El sistema ingresará desde el sur y avanzará hacia el centro y norte del país, con lluvias prolongadas y vientos localizados.",
+        "La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes.",
+        "Los pronósticos meteorológicos proyectan lluvias y tormentas importantes en Paraguay durante este fin de semana, con vientos que - según advirtió ayer la Dirección de Meteorología e Hidrología - podrían alcanzar e incluso superar los 100…",
+        "La Dirección de Meteorología emitió una alerta por tormentas eléctricas de rápida intensificación y corta duración que afectarán a 12 departamentos del país en las primeras horas de la tarde de este viernes."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,46 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Activan alerta de tormentas puntuales y de corta duración para 12 departamentos",
+          "url": "https://www.ultimahora.com/activan-alerta-de-tormentas-puntuales-de-corta-duracion-para-12-departamentos-este-viernes",
+          "publishedAt": "2026-12-18T16:00:23.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "¿Qué departamentos están bajo alerta por tormentas este viernes?",
+          "url": "https://elnacional.com.py/nacionales/que-departamentos-estan-alerta-tormentas-viernes-n116981",
+          "publishedAt": "2026-12-18T15:43:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6ada04ef10458.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Meteorología anuncia tormentas y ráfagas puntuales de hasta 100 km/h desde esta tarde",
+          "url": "https://www.lanacion.com.py/pais/2026/12/18/meteorologia-anuncia-tormentas-y-rafagas-puntuales-de-hasta-100-kmh-desde-esta-tarde",
+          "publishedAt": "2026-12-18T13:36:27.000Z",
+          "image": "https://www.lanacion.com.py/resizer/nChUaGVTRYmsWXmIS27XBDUPOd8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AO67DTTY4BC4JPW3NXMYLZUNKE.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Se viene otra noche de tormentas; advierten sobre fuertes ráfagas y mucha lluvia",
+          "url": "https://www.adndigital.com.py/se-viene-otra-noche-de-tormentas-advierten-sobre-fuertes-rafagas-y-mucha-lluvia",
+          "publishedAt": "2026-12-18T13:00:38.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2025/12/eduardo-mingo-1024x683.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Tras los daños del último temporal, alertan por nuevas tormentas en Paraguay",
+          "url": "https://elnacional.com.py/nacionales/tras-danos-ultimo-temporal-alertan-nuevas-tormentas-paraguay-n116952",
+          "publishedAt": "2026-12-18T12:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/04/69de4f003c4ac.jpeg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -71,6 +111,14 @@
           "image": "https://www.abc.com.py/resizer/t4ccggRN-O5FeqcQJyur6LovSsk=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/RDJHQTQT6BDTPHKZGZHN2APL7I.jpg"
         },
         {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Alertan sobre lluvias intensas y ráfagas de hasta 100 km/h",
+          "url": "https://www.npy.com.py/noticias/nacionales/alertan-sobre-lluvias-intensas-y-rafagas-de-hasta-100-km-h",
+          "publishedAt": "2026-12-18T09:38:49.000Z",
+          "image": null
+        },
+        {
           "sourceId": "abc",
           "sourceName": "ABC Color",
           "title": "Clima en Paraguay: Fin de semana traería lluvias y tormentas intensas",
@@ -112,15 +160,113 @@
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/RDJHQTQT6BDTPHKZGZHN2APL7I.jpg?auth=625f520bdcff41ea08c977b7dc876fe4e6c5a665536b0d8efb5900fba019e4f0&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/este/2026/12/18/anuncian-lluvias-y-tormentas-electricas-para-el-fin-de-semana-en-ciudad-del-este"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/AO67DTTY4BC4JPW3NXMYLZUNKE.jpeg?auth=349ce9c26aa48d223608956003d0469face18cddd303713c0e8b288f87c68e31&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/18/meteorologia-anuncia-tormentas-y-rafagas-puntuales-de-hasta-100-kmh-desde-esta-tarde"
       },
       "firstSeenAt": "2026-12-18T08:07:19.780Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-18T12:07:18.758Z",
-      "updatedSlot": "manana",
-      "score": 21
+      "updatedAt": "2026-12-18T16:07:27.363Z",
+      "updatedSlot": "tarde",
+      "score": 29.99
+    },
+    {
+      "id": "ev-0fmcq5o",
+      "title": "Ueno Bank: juez otorgó arresto domiciliario a hermano de Miguel Vázquez",
+      "summary": "El juez de Delitos Económicos Rodrigo Estigarribia Benítez decretó el arresto domiciliario para Guillermo Vázquez Muniagurria, hermano de Miguel Vázquez, en el marco del proceso penal que investiga el vaciamiento de Ueno Bank, causa en la que la Fiscalía imputó a más de 30 personas.",
+      "keyPoints": [
+        "El juez de Delitos Económicos Rodrigo Estigarribia Benítez decretó el arresto domiciliario para Guillermo Vázquez Muniagurria, hermano de Miguel Vázquez, en el marco del proceso penal que investiga el vaciamiento de Ueno Bank, causa en la…",
+        "Guillermo Vázquez Muniagurria está procesado por cuatro supuestos hechos punibles."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Hermano de Miguel Vázquez cumplirá arresto domiciliario por causa de vaciamiento de Ueno",
+          "url": "https://elnacional.com.py/politica/hermano-miguel-vazquez-cumplira-arresto-domiciliario-causa-vaciamiento-ueno-n116945",
+          "publishedAt": "2026-12-18T12:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b250e716d79a.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ueno Bank: juez otorgó arresto domiciliario a hermano de Miguel Vázquez",
+          "url": "https://www.lanacion.com.py/judiciales/2026/12/17/ueno-bank-juez-otorgo-arresto-domiciliario-a-hermano-de-miguel-vazquez",
+          "publishedAt": "2026-12-18T00:05:15.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ckDl3tf38ZEXHZyvIVsslYGBtcA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MFK4F35T5VCR5K7MCZP4CDGAAI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ahorristas de Ueno se manifiestan y buscan llegar a Mburuvicha Róga",
+          "url": "https://www.abc.com.py/policiales/2026/12/17/video-ahorristas-de-ueno-bank-denuncian-bloqueo-policial-frente-a-mburuvicha-roga",
+          "publishedAt": "2026-12-17T23:48:42.000Z",
+          "image": "https://www.abc.com.py/resizer/s1etFbmBTW9PXgvdoeyiJUgHgBc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NTY54AMASBFA5NUK2SHMIWT6SQ.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Caso Ueno: juez otorga libertad ambulatoria a directivos de empresas vinculadas al Grupo Vázquez",
+          "url": "https://www.abc.com.py/policiales/2026/12/17/caso-ueno-juez-otorga-libertad-ambulatoria-a-directivos-de-empresas-vinculadas-al-grupo-vazquez",
+          "publishedAt": "2026-12-17T23:14:59.000Z",
+          "image": "https://www.abc.com.py/resizer/2zCX1LWmnyMbiXTpCtahHMJnr9U=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2YVO47OHZRBVVKL4FD6RSADODY.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Gobierno instala mesa de seguimiento con grandes ahorristas de Ueno Bank",
+          "url": "https://www.adndigital.com.py/gobierno-instala-mesa-de-seguimiento-con-grandes-ahorristas-de-ueno-bank",
+          "publishedAt": "2026-12-17T21:50:10.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-184929.jpeg"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Ahorristas de Ueno Bank y Ejecutivo buscan recuperar hasta G. 1.000 millones por cliente",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/17/ahorristas-de-ueno-bank-y-ejecutivo-buscan-recuperar-hasta-g-1000-millones-por-cliente",
+          "publishedAt": "2026-12-17T20:37:53.296Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/OGFZWXLLFJCZDK2CEAMAKCJHWU.jpg?auth=2bdef62ccf335c35ab06266e2d7817c147c85e96c8f353b122e24c0d7e6399ea&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "hoy",
+          "sourceName": "HOY",
+          "title": "Hermano de Miguel Vázquez obtiene arresto domiciliario",
+          "url": "https://www.hoy.com.py/nacionales/2026/12/17/hermano-de-miguel-vazquez-obtiene-arresto-domiciliario",
+          "publishedAt": "2026-12-17T20:30:53.446Z",
+          "image": "https://www.lanacion.com.py/resizer/v2/PRBEJJNYWVCPTDVQGN7GGQKY5A.jfif?auth=19153bd73addef159ec72ff96e0c432eb2cf2e8f7485349a82b6aee40b264d49&width=1200&height=630&smart=true"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ejecutivo y ahorristas conforman mesa para monitorear la recuperación de fondos",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/ejecutivo-y-ahorristas-conforman-mesa-para-monitorear-la-recuperacion-de-fondos",
+          "publishedAt": "2026-12-17T19:57:26.000Z",
+          "image": "https://www.lanacion.com.py/resizer/f4mmA-ZOuSf_0OWcTdhv3MnK_Xk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JFMV7QYR7FCZ7E2ZNUYYKOX4GI.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Juez concede libertad ambulatoria a tres imputados en el caso Ueno Bank",
+          "url": "https://www.adndigital.com.py/juez-concede-libertad-ambulatoria-a-tres-imputados-en-el-caso-ueno-bank",
+          "publishedAt": "2026-12-17T19:05:47.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-160417.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/MFK4F35T5VCR5K7MCZP4CDGAAI.jpg?auth=c0f18c53ab44228c293e82b4b6565949f0cc2ff85d01d7edaad1ad5d84a499be&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/judiciales/2026/12/17/ueno-bank-juez-otorgo-arresto-domiciliario-a-hermano-de-miguel-vazquez"
+      },
+      "firstSeenAt": "2026-12-18T08:07:19.780Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-18T16:07:27.363Z",
+      "updatedSlot": "tarde",
+      "score": 20.66
     },
     {
       "id": "ev-1a3y081",
@@ -196,7 +342,91 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 20.24
+      "score": 19.91
+    },
+    {
+      "id": "ev-1nznbd4",
+      "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
+      "summary": "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva, terminará aceptando la propuesta del Paraguay, consistente en extender por un año más el costo de la tarifa de la entidad binacional acordada en el abril del año 2024 el cual equivale a USD 19,28 por kW/mes.",
+      "keyPoints": [
+        "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva…",
+        "El equipo negociador paraguayo propuso extender por un año el acuerdo operativo vigente, que contempla una tarifa de USD 19,28.",
+        "Nuestro país solicita extender por un año más el acuerdo alcanzado en 2024 que vence el próximo 31 de diciembre.",
+        "ASUNCIÓN- Paraguay y Brasil todavía no lograron ponerse de acuerdo sobre cómo calcular el costo de la energía de Itaipú, por lo que el Gobierno paraguayo propone extender durante todo el 2027 las condiciones del entendimiento…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
+          "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b25300c14a72.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
+          "url": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928",
+          "publishedAt": "2026-12-18T11:18:21.000Z",
+          "image": "https://www.lanacion.com.py/resizer/n81VKjcwB_iwZe2rw1BSjDpFXvQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BE5M65YIRJBRVI25H2ME3WAWME.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Itaipú: Paraguay reconoce diferencias técnicas con Brasil y busca una prórroga",
+          "url": "https://www.adndigital.com.py/itaipu-paraguay-reconoce-diferencias-tecnicas-con-brasil-y-busca-una-prorroga",
+          "publishedAt": "2026-12-18T11:06:08.000Z",
+          "image": "https://s.w.org/images/core/emoji/11/72x72/1f4de.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay pide a Brasil mantener por un año más la tarifa vigente",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/paraguay-pide-a-brasil-mantener-por-un-ano-mas-la-tarifa-vigente",
+          "publishedAt": "2026-12-18T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FdumibfjLvKhD519kgWnoFHjYuI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EYNKJBODVNBDDNCWOYAUNY6B7E.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay propone mantener tarifa de USD 19,28 en Itaipú durante todo el 2027",
+          "url": "https://elnacional.com.py/politica/paraguay-propone-mantener-tarifa-usd-1928-itaipu-durante-todo-2027-n116917",
+          "publishedAt": "2026-12-17T16:10:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6addc31184ede.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
+          "url": "https://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu",
+          "publishedAt": "2026-12-17T14:48:57.000Z",
+          "image": "https://www.lanacion.com.py/resizer/mIt6Gi--6OJfnWNshX7ClxYWmpc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4BHBQO7OQ5DRRL3KSVZVMPSHUU.jpg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Paraguay propone mantener la tarifa de us$ 19,28 durante todo 2027",
+          "url": "https://5dias.com.py/article/paraguay-propone-mantener-la-tarifa-de-us-1928-durante-todo-2027",
+          "publishedAt": "2026-12-17T14:43:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp_Image_2026-12-17_at_11.54.21_20261217_144728.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BE5M65YIRJBRVI25H2ME3WAWME.jpg?auth=88802e842669e9f9b5377271d83f1e2f50109e4b8af4f292e5f36b460394f006&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928"
+      },
+      "firstSeenAt": "2026-12-18T08:07:19.780Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-18T16:07:27.363Z",
+      "updatedSlot": "tarde",
+      "score": 17.82
     },
     {
       "id": "ev-1o92j1i",
@@ -272,166 +502,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 17.24
-    },
-    {
-      "id": "ev-0fmcq5o",
-      "title": "Ueno Bank: juez otorgó arresto domiciliario a hermano de Miguel Vázquez",
-      "summary": "El juez de Delitos Económicos Rodrigo Estigarribia Benítez decretó el arresto domiciliario para Guillermo Vázquez Muniagurria, hermano de Miguel Vázquez, en el marco del proceso penal que investiga el vaciamiento de Ueno Bank, causa en la que la Fiscalía imputó a más de 30 personas.",
-      "keyPoints": [
-        "El juez de Delitos Económicos Rodrigo Estigarribia Benítez decretó el arresto domiciliario para Guillermo Vázquez Muniagurria, hermano de Miguel Vázquez, en el marco del proceso penal que investiga el vaciamiento de Ueno Bank, causa en la…",
-        "El vicepresidente de la República, Antonio Barrios, encabezó una reunión con representantes de ahorristas de Ueno Bank cuyos depósitos superan los 40 salarios mínimos, con el propósito de informar sobre el proceso de resolución de la…",
-        "Representantes de ahorristas de Ueno Bank con depósitos superiores a 40 salarios mínimos conformaron una mesa de trabajo con el Ejecutivo para monitorear la resolución del banco y proyectan recuperar hasta G. 1.000 millones por depositante…",
-        "El juez penal de garantías Rodrigo Estigarribia otorgó libertad ambulatoria a tres procesados en el marco de la investigación del caso Ueno Bank."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ueno Bank: juez otorgó arresto domiciliario a hermano de Miguel Vázquez",
-          "url": "https://www.lanacion.com.py/judiciales/2026/12/17/ueno-bank-juez-otorgo-arresto-domiciliario-a-hermano-de-miguel-vazquez",
-          "publishedAt": "2026-12-18T00:05:15.000Z",
-          "image": "https://www.lanacion.com.py/resizer/ckDl3tf38ZEXHZyvIVsslYGBtcA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MFK4F35T5VCR5K7MCZP4CDGAAI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Ahorristas de Ueno se manifiestan y buscan llegar a Mburuvicha Róga",
-          "url": "https://www.abc.com.py/policiales/2026/12/17/video-ahorristas-de-ueno-bank-denuncian-bloqueo-policial-frente-a-mburuvicha-roga",
-          "publishedAt": "2026-12-17T23:48:42.000Z",
-          "image": "https://www.abc.com.py/resizer/s1etFbmBTW9PXgvdoeyiJUgHgBc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NTY54AMASBFA5NUK2SHMIWT6SQ.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Caso Ueno: juez otorga libertad ambulatoria a directivos de empresas vinculadas al Grupo Vázquez",
-          "url": "https://www.abc.com.py/policiales/2026/12/17/caso-ueno-juez-otorga-libertad-ambulatoria-a-directivos-de-empresas-vinculadas-al-grupo-vazquez",
-          "publishedAt": "2026-12-17T23:14:59.000Z",
-          "image": "https://www.abc.com.py/resizer/2zCX1LWmnyMbiXTpCtahHMJnr9U=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2YVO47OHZRBVVKL4FD6RSADODY.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Gobierno instala mesa de seguimiento con grandes ahorristas de Ueno Bank",
-          "url": "https://www.adndigital.com.py/gobierno-instala-mesa-de-seguimiento-con-grandes-ahorristas-de-ueno-bank",
-          "publishedAt": "2026-12-17T21:50:10.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-184929.jpeg"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Ahorristas de Ueno Bank y Ejecutivo buscan recuperar hasta G. 1.000 millones por cliente",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/17/ahorristas-de-ueno-bank-y-ejecutivo-buscan-recuperar-hasta-g-1000-millones-por-cliente",
-          "publishedAt": "2026-12-17T20:37:53.296Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/OGFZWXLLFJCZDK2CEAMAKCJHWU.jpg?auth=2bdef62ccf335c35ab06266e2d7817c147c85e96c8f353b122e24c0d7e6399ea&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "hoy",
-          "sourceName": "HOY",
-          "title": "Hermano de Miguel Vázquez obtiene arresto domiciliario",
-          "url": "https://www.hoy.com.py/nacionales/2026/12/17/hermano-de-miguel-vazquez-obtiene-arresto-domiciliario",
-          "publishedAt": "2026-12-17T20:30:53.446Z",
-          "image": "https://www.lanacion.com.py/resizer/v2/PRBEJJNYWVCPTDVQGN7GGQKY5A.jfif?auth=19153bd73addef159ec72ff96e0c432eb2cf2e8f7485349a82b6aee40b264d49&width=1200&height=630&smart=true"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ejecutivo y ahorristas conforman mesa para monitorear la recuperación de fondos",
-          "url": "https://www.lanacion.com.py/politica/2026/12/17/ejecutivo-y-ahorristas-conforman-mesa-para-monitorear-la-recuperacion-de-fondos",
-          "publishedAt": "2026-12-17T19:57:26.000Z",
-          "image": "https://www.lanacion.com.py/resizer/f4mmA-ZOuSf_0OWcTdhv3MnK_Xk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JFMV7QYR7FCZ7E2ZNUYYKOX4GI.jpeg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Juez concede libertad ambulatoria a tres imputados en el caso Ueno Bank",
-          "url": "https://www.adndigital.com.py/juez-concede-libertad-ambulatoria-a-tres-imputados-en-el-caso-ueno-bank",
-          "publishedAt": "2026-12-17T19:05:47.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-160417.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/MFK4F35T5VCR5K7MCZP4CDGAAI.jpg?auth=c0f18c53ab44228c293e82b4b6565949f0cc2ff85d01d7edaad1ad5d84a499be&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/judiciales/2026/12/17/ueno-bank-juez-otorgo-arresto-domiciliario-a-hermano-de-miguel-vazquez"
-      },
-      "firstSeenAt": "2026-12-18T08:07:19.780Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-18T08:07:19.780Z",
-      "updatedSlot": "manana",
-      "score": 17
-    },
-    {
-      "id": "ev-1nznbd4",
-      "title": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
-      "summary": "El equipo negociador paraguayo de la entidad Itaipú realizó este jueves una conferencia de prensa con la finalidad de comunicar la decisión del gobierno del presidente de la República, Pedro Alliana, consistente en mantener el costo vigente de la tarifa en la binacional equivalente a USD 19,28 por kW-mes.",
-      "keyPoints": [
-        "El equipo negociador paraguayo de la entidad Itaipú realizó este jueves una conferencia de prensa con la finalidad de comunicar la decisión del gobierno del presidente de la República, Pedro Alliana, consistente en mantener el costo…",
-        "Nuestro país solicita extender por un año más el acuerdo alcanzado en 2024 que vence el próximo 31 de diciembre.",
-        "El ministro de Industria y Comercio (MIC) y jefe del equipo negociador paraguayo en el ámbito de la Itaipú, Marco Riquelme, expresó su confianza en que el gobierno del mandatario brasiñelo Luiz Inácio Lula da Silva…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
-          "url": "https://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928",
-          "publishedAt": "2026-12-18T11:18:21.000Z",
-          "image": "https://www.lanacion.com.py/resizer/n81VKjcwB_iwZe2rw1BSjDpFXvQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BE5M65YIRJBRVI25H2ME3WAWME.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paraguay pide a Brasil mantener por un año más la tarifa vigente",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/paraguay-pide-a-brasil-mantener-por-un-ano-mas-la-tarifa-vigente",
-          "publishedAt": "2026-12-18T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/FdumibfjLvKhD519kgWnoFHjYuI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EYNKJBODVNBDDNCWOYAUNY6B7E.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay propone mantener tarifa de USD 19,28 en Itaipú durante todo el 2027",
-          "url": "https://elnacional.com.py/politica/paraguay-propone-mantener-tarifa-usd-1928-itaipu-durante-todo-2027-n116917",
-          "publishedAt": "2026-12-17T16:10:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/10/6addc31184ede.png"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
-          "url": "https://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu",
-          "publishedAt": "2026-12-17T14:48:57.000Z",
-          "image": "https://www.lanacion.com.py/resizer/mIt6Gi--6OJfnWNshX7ClxYWmpc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4BHBQO7OQ5DRRL3KSVZVMPSHUU.jpg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Paraguay propone mantener la tarifa de us$ 19,28 durante todo 2027",
-          "url": "https://5dias.com.py/article/paraguay-propone-mantener-la-tarifa-de-us-1928-durante-todo-2027",
-          "publishedAt": "2026-12-17T14:43:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/WhatsApp_Image_2026-12-17_at_11.54.21_20261217_144728.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/4BHBQO7OQ5DRRL3KSVZVMPSHUU.jpg?auth=fde3244e5bd1f83d71e9e1a8586681dd6d0c5368aee28380b370613192c37c04&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu"
-      },
-      "firstSeenAt": "2026-12-18T08:07:19.780Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-18T12:07:18.758Z",
-      "updatedSlot": "manana",
-      "score": 14.93
+      "score": 16.91
     },
     {
       "id": "ev-0cnrve0",
@@ -481,7 +552,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 13.85
+      "score": 13.52
     },
     {
       "id": "ev-1gsmss9",
@@ -541,7 +612,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 11.91
+      "score": 11.57
     },
     {
       "id": "ev-0zuvap0",
@@ -601,7 +672,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 11.24
+      "score": 10.91
     },
     {
       "id": "ev-0ff9gjq",
@@ -651,7 +722,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T12:07:18.758Z",
       "updatedSlot": "manana",
-      "score": 10.74
+      "score": 10.41
     },
     {
       "id": "ev-0rl0jy4",
@@ -702,7 +773,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.91
     },
     {
       "id": "ev-1ste3wl",
@@ -753,7 +824,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 9.73
+      "score": 9.4
     },
     {
       "id": "ev-15cztjf",
@@ -795,7 +866,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-0ymowsy",
@@ -837,7 +908,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 9.02
+      "score": 8.69
     },
     {
       "id": "ev-0u3oa96",
@@ -879,7 +950,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.95
+      "score": 8.62
     },
     {
       "id": "ev-0ojlqjp",
@@ -921,7 +992,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.83
+      "score": 8.5
     },
     {
       "id": "ev-0ffh78x",
@@ -963,7 +1034,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.8
+      "score": 8.46
     },
     {
       "id": "ev-0mvzke7",
@@ -1005,7 +1076,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.65
+      "score": 8.32
     },
     {
       "id": "ev-0h3gpyy",
@@ -1047,7 +1118,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.63
+      "score": 8.3
     },
     {
       "id": "ev-0ufx7dw",
@@ -1089,7 +1160,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.59
+      "score": 8.26
     },
     {
       "id": "ev-0725x2z",
@@ -1131,7 +1202,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.55
+      "score": 8.21
     },
     {
       "id": "ev-0771i8g",
@@ -1173,7 +1244,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.38
+      "score": 8.05
     },
     {
       "id": "ev-1aphela",
@@ -1215,7 +1286,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.32
+      "score": 8
     },
     {
       "id": "ev-0vud7wu",
@@ -1257,7 +1328,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.17
+      "score": 8
     },
     {
       "id": "ev-0p7t9m4",
@@ -1299,7 +1370,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 8.13
+      "score": 8
     },
     {
       "id": "ev-17et4mt",
@@ -1341,7 +1412,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.35
+      "score": 6.01
     },
     {
       "id": "ev-0ggii8o",
@@ -1383,7 +1454,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-0pvvi84",
@@ -1425,7 +1496,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1kb15qv",
@@ -1467,7 +1538,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1p74k5a",
@@ -1509,7 +1580,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1qn6wi1",
@@ -1551,7 +1622,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-0iylol9",
@@ -1593,7 +1664,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 6.23
+      "score": 5.9
     },
     {
       "id": "ev-0mdsovc",
@@ -1622,7 +1693,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.24
     },
     {
       "id": "ev-064bw2q",
@@ -1651,7 +1722,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.39
+      "score": 5.06
     },
     {
       "id": "ev-1eb9qm4",
@@ -1680,7 +1751,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.38
+      "score": 5.05
     },
     {
       "id": "ev-0mvy67w",
@@ -1713,7 +1784,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0r0090s",
@@ -1742,7 +1813,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-1sla8yr",
@@ -1775,7 +1846,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-1u60shj",
@@ -1808,7 +1879,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0ootnzh",
@@ -1841,7 +1912,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0yjm2wt",
@@ -1874,7 +1945,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0glgecp",
@@ -1903,7 +1974,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.09
+      "score": 4.76
     },
     {
       "id": "ev-1rlt12b",
@@ -1936,7 +2007,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.03
+      "score": 4.69
     },
     {
       "id": "ev-1fl7rf6",
@@ -1965,7 +2036,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 4.69
     },
     {
       "id": "ev-0j0240p",
@@ -1998,7 +2069,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.19
+      "score": 4
     },
     {
       "id": "ev-0illzyv",
@@ -2036,7 +2107,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 4.08
+      "score": 3.75
     },
     {
       "id": "ev-0tvcp0k",
@@ -2074,7 +2145,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.96
+      "score": 3.62
     },
     {
       "id": "ev-1r3uydb",
@@ -2115,7 +2186,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.74
+      "score": 3.41
     },
     {
       "id": "ev-0xq1cfe",
@@ -2153,7 +2224,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.68
+      "score": 3.34
     },
     {
       "id": "ev-0u0iq39",
@@ -2182,7 +2253,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 3.16
+      "score": 2.82
     },
     {
       "id": "ev-11ft0zs",
@@ -2215,7 +2286,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-18T08:07:19.780Z",
       "updatedSlot": "manana",
-      "score": 2.74
+      "score": 2.41
     }
   ],
   "runs": [
@@ -2231,6 +2302,13 @@
       "at": "2026-12-18T12:07:18.758Z",
       "added": 0,
       "updated": 5,
+      "candidates": 6
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-18T16:07:27.363Z",
+      "added": 0,
+      "updated": 3,
       "candidates": 6
     }
   ]
