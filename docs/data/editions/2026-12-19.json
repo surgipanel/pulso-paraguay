@@ -1,20 +1,20 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-19T12:07:32.244Z",
+  "generatedAt": "2026-12-19T16:07:17.531Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-10ginl0",
-      "title": "Anuncian sábado con lluvias, tormentas eléctricas y máxima de 27 °C",
-      "summary": "La jornada de este sábado 19 se presenta con lluvias y tormentas eléctricas en gran parte del país, concentradas principalmente en el centro y norte de ambas regiones. Según el reporte de la Dirección de Meteorología, las precipitaciones serían intensas en cortos periodos de tiempo durante el día y tenderían a debilitarse en horas de la tarde-noche.",
+      "title": "Sábado inestable por lluvias, con amenaza de tormenta severa para Asunción y 10 departamentos",
+      "summary": "La condición inestable del tiempo se mantendrá este sábado en el centro y norte de las regiones Oriental y Occidental, mientras que una alerta vigente de la Dirección de Meteorología advierte sobre un sistema severo de tormenta para Asunción y 10 departamentos en horas de la mañana.",
       "keyPoints": [
-        "La jornada de este sábado 19 se presenta con lluvias y tormentas eléctricas en gran parte del país, concentradas principalmente en el centro y norte de ambas regiones.",
-        "abccolor · 19 12 2026 CONTACTO CIUDADANO - Araceli Fernández, Meteorología",
-        "Para este sábado 19 de diciembre se prevé una jornada cálida y húmeda, con temperaturas que oscilarán entre los 20 °C y 27 °C.",
-        "La Dirección de Meteorología advierte sobre lluvias con tormentas eléctricas moderadas y ráfagas de viento moderadas a fuertes."
+        "La condición inestable del tiempo se mantendrá este sábado en el centro y norte de las regiones Oriental y Occidental, mientras que una alerta vigente de la Dirección de Meteorología advierte sobre un sistema severo de…",
+        "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, en la jornada de ayer un sistema de tormentas ingresó al territorio nacional ocasionando precipitaciones significativas, principalmente en los departamentos del centro y sur de la región Oriental…",
+        "El sistema ingresó al país durante el viernes y afectó principalmente al centro y sur de la Región Oriental.",
+        "La Dirección de Meteorología anuncia el ingreso de un sistema de tormentas que comenzará a afectar al sur de la Región Oriental y se extenderá a otras zonas del país durante este sábado 19."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "¡Atención! Ocho departamentos están ahora en zona de tormentas",
+          "url": "https://www.abc.com.py/clima/2026/12/19/atencion-ocho-departamentos-estan-ahora-en-zona-de-tormentas",
+          "publishedAt": "2026-12-19T13:27:29.000Z",
+          "image": null
+        },
         {
           "sourceId": "ultimahora",
           "sourceName": "Última Hora",
@@ -55,6 +63,14 @@
           "image": null
         },
         {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Lluvias y tormentas eléctricas en el gran parte del país para el fin de semana",
+          "url": "https://www.adndigital.com.py/lluvias-y-tormentas-electricas-en-el-gran-parte-del-pais-para-el-fin-de-semana",
+          "publishedAt": "2026-12-19T10:34:26.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/09/lluvias.jpg"
+        },
+        {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
           "title": "Clima en Paraguay: nueva alerta de tormentas y fuertes ráfagas de viento para este sábado",
@@ -69,6 +85,14 @@
           "url": "https://www.abc.com.py/clima/2026/12/19/anuncian-sabado-con-lluvias-tormentas-electricas-y-maxima-de-27-c",
           "publishedAt": "2026-12-19T09:39:46.000Z",
           "image": "https://www.abc.com.py/resizer/RQZ7DIdAc3F8g8kwolyTrXtOG1c=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/DB427ERM45HCXAUDDHAE34GX3U.jpeg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Tormenta dejó lluvias de hasta 130 milímetros y ráfagas cercanas a 90 km/h",
+          "url": "https://5dias.com.py/article/tormenta-dej-lluvias-de-hasta-130-milmetros-y-rfagas-cercanas-a-90-kmh",
+          "publishedAt": "2026-12-19T08:53:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/mapa_tormenta_panoramico_paises_20261219_090817.jpg"
         },
         {
           "sourceId": "abc",
@@ -104,15 +128,72 @@
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/DB427ERM45HCXAUDDHAE34GX3U.jpeg?auth=6e7686d772e48325c163f8d9a71b70f8cdfdfb6b4261c7ecb2ec01e2ab5755fb&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/clima/2026/12/19/anuncian-sabado-con-lluvias-tormentas-electricas-y-maxima-de-27-c"
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2021/09/lluvias.jpg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/lluvias-y-tormentas-electricas-en-el-gran-parte-del-pais-para-el-fin-de-semana"
       },
       "firstSeenAt": "2026-12-19T08:07:35.046Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-19T12:07:32.244Z",
-      "updatedSlot": "manana",
-      "score": 14.99
+      "updatedAt": "2026-12-19T16:07:17.531Z",
+      "updatedSlot": "tarde",
+      "score": 20.78
+    },
+    {
+      "id": "ev-1p9dhv2",
+      "title": "Paraguay registra 110 víctimas de violencia familiar por día, según datos del Ministerio Público",
+      "summary": "Los registros fiscales contabilizan 38.654 víctimas hasta el 18 de diciembre de 2026, por encima del promedio diario de los últimos años.",
+      "keyPoints": [
+        "Los registros fiscales contabilizan 38.654 víctimas hasta el 18 de diciembre de 2026, por encima del promedio diario de los últimos años."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay registra 110 víctimas de violencia familiar por día, según datos del Ministerio Público",
+          "url": "https://www.lanacion.com.py/pais/2026/12/19/paraguay-registra-110-victimas-de-violencia-familiar-por-dia-segun-datos-del-ministerio-publico",
+          "publishedAt": "2026-12-19T12:57:07.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gfE7n_CWbBS1Ti7ZWIosuppuIhw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/TY4IUYUYMJCFJCI6FMSCURW34E.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Fiscalía atendió en promedio 110 víctimas de violencia familiar por día en 2026",
+          "url": "https://www.abc.com.py/policiales/2026/12/18/fiscalia-atendio-en-promedio-110-victimas-de-violencia-familiar-por-dia-en-2026",
+          "publishedAt": "2026-12-19T00:05:55.000Z",
+          "image": "https://www.abc.com.py/resizer/EsB8mdo3ZSfZaOUceCniDjBhgXg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XKWDLWXP4JGKZLHFX5E62QHJNM.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Paraguay registra 110 casos de violencia familiar por día durante 2026, dice la Fiscalía",
+          "url": "https://www.abc.com.py/internacionales/2026/12/18/paraguay-registra-110-casos-de-violencia-familiar-por-dia-durante-2026-dice-la-fiscalia",
+          "publishedAt": "2026-12-18T23:35:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Violencia familiar registra 110 víctimas por día durante 2026",
+          "url": "https://www.adndigital.com.py/violencia-familiar-registra-110-victimas-por-dia-durante-2026",
+          "publishedAt": "2026-12-18T19:23:06.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/TY4IUYUYMJCFJCI6FMSCURW34E.jpg?auth=7f92499c0129e5d46c6b81da867495b2d233369c81c68b218334fbb728489abb&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/19/paraguay-registra-110-victimas-de-violencia-familiar-por-dia-segun-datos-del-ministerio-publico"
+      },
+      "firstSeenAt": "2026-12-19T08:07:35.046Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-19T16:07:17.531Z",
+      "updatedSlot": "tarde",
+      "score": 14.74
     },
     {
       "id": "ev-0nqiins",
@@ -172,7 +253,107 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 14.24
+      "score": 13.91
+    },
+    {
+      "id": "ev-07k77ri",
+      "title": "Condenan a cuatro años de cárcel a exdirector de TV Pública por documentos falsos",
+      "summary": "El empresario y exdirector de Paraguay TV, Cristian César Turrini Ayala, recibió una nueva sentencia condenatoria. Un Tribunal de Sentencia le impuso cuatro años de prisión al declararlo responsable de la producción de documentos no auténticos, en una causa relacionada con un proyecto habitacional previsto en Hernandarias, Alto Paraná.",
+      "keyPoints": [
+        "El empresario y exdirector de Paraguay TV, Cristian César Turrini Ayala, recibió una nueva sentencia condenatoria.",
+        "La Justicia condenó a cuatro años de pena privativa de libertad a Cristian César Turrini Ayala, exdirector de la TV Pública, por un caso relacionado con la obtención de recursos estatales mediante la presentación de documentos…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Exdirector de TV Pública recibe condena de cuatro años",
+          "url": "https://elnacional.com.py/politica/exdirector-tv-publica-recibe-condena-cuatro-anos-n117008",
+          "publishedAt": "2026-12-19T13:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b265b34a0386.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Condenan a cuatro años de cárcel a exdirector de TV Pública por documentos falsos",
+          "url": "https://www.adndigital.com.py/condenan-a-cuatro-anos-de-carcel-a-exdirector-de-tv-publica-por-documentos-falsos",
+          "publishedAt": "2026-12-18T21:00:59.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Condenan a 4 años de cárcel a Cristian Turrini por producción de documentos no auténticos",
+          "url": "https://www.lanacion.com.py/judiciales/2026/12/18/condenan-a-4-anos-de-carcel-a-cristian-turrini-por-produccion-de-documentos-no-autenticos",
+          "publishedAt": "2026-12-18T20:13:16.000Z",
+          "image": "https://www.lanacion.com.py/resizer/nEvVa7M2jYH6VhPftFiwBRCJDXk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YIPLXEIZAJH7BL7V4F7UZQI5UQ.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-180017.jpeg",
+        "credit": "ADN Digital",
+        "articleUrl": "https://www.adndigital.com.py/condenan-a-cuatro-anos-de-carcel-a-exdirector-de-tv-publica-por-documentos-falsos"
+      },
+      "firstSeenAt": "2026-12-19T08:07:35.046Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-19T16:07:17.531Z",
+      "updatedSlot": "tarde",
+      "score": 13.78
+    },
+    {
+      "id": "ev-0n3kftz",
+      "title": "Jóvenes podrán declarar su domicilio electoral desde marzo hasta julio de 2027",
+      "summary": "El TSJE y el Ministerio de Educación coordinarán acciones en instituciones educativas para facilitar el trámite a los jóvenes inscriptos automáticamente en el Registro Cívico Permanente que aún no tienen un local de votación asignado. Jóvenes que cumplen 18 años podrán actualizar su domicilio y elegir dónde votar hasta el 31 de julio de 2027.",
+      "keyPoints": [
+        "El TSJE y el Ministerio de Educación coordinarán acciones en instituciones educativas para facilitar el trámite a los jóvenes inscriptos automáticamente en el Registro Cívico Permanente que aún no tienen un local de votación asignado.",
+        "Jóvenes que cumplen 18 años podrán actualizar su domicilio y elegir dónde votar hasta el 31 de julio de 2027."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Jóvenes podrán declarar su domicilio electoral desde marzo hasta julio de 2027",
+          "url": "https://elnacional.com.py/politica/jovenes-podran-declarar-su-domicilio-electoral-marzo-julio-2027-n116996",
+          "publishedAt": "2026-12-19T12:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b254c76e32a4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Jóvenes podrán actualizar datos hasta para elecciones",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/jovenes-podran-actualizar-datos-hasta-para-elecciones",
+          "publishedAt": "2026-12-19T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/QwsNlirYFGKlxuZWuc0WJRI00b8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MEIBX2WQGJGCXCYMA7IOZNLXAQ.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Jóvenes que no podrán votar: TSJE y MEC no cruzan datos, pero hablan de trabajo “coordinado”",
+          "url": "https://www.abc.com.py/politica/2026/12/18/jovenes-que-no-podran-votar-tsje-y-mec-no-cruzan-datos-pero-hablan-de-trabajo-coordinado",
+          "publishedAt": "2026-12-18T22:59:59.000Z",
+          "image": "https://www.abc.com.py/resizer/AtgWzVF2FyI1P3UP61YF6F0dSO0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CQDFKA4A3JGWVF5FOITRV2UKME.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b254c76e32a4.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/jovenes-podran-declarar-su-domicilio-electoral-marzo-julio-2027-n116996"
+      },
+      "firstSeenAt": "2026-12-19T08:07:35.046Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-19T16:07:17.531Z",
+      "updatedSlot": "tarde",
+      "score": 13.66
     },
     {
       "id": "ev-1icapdm",
@@ -222,7 +403,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 13.82
+      "score": 13.49
     },
     {
       "id": "ev-0kkxvng",
@@ -273,7 +454,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 12.71
+      "score": 12.37
     },
     {
       "id": "ev-0by1rmz",
@@ -341,7 +522,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 11.24
+      "score": 10.91
     },
     {
       "id": "ev-1a76xe8",
@@ -400,7 +581,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 11.05
+      "score": 10.72
     },
     {
       "id": "ev-1901mkr",
@@ -456,7 +637,48 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 10.5
+      "score": 10.17
+    },
+    {
+      "id": "ev-0ti0mgm",
+      "title": "Kusuví lleva a escena las historias del público en dos funciones de teatro espontáneo",
+      "summary": "El grupo de teatro espontáneo Kusuví presenta este sábado 19 y el domingo 20 de diciembre, en Espacio E, dos funciones de \"Del cuerpo a la escena\", una propuesta de creación colectiva en la que las experiencias, emociones y recuerdos de los espectadores se convierten en materia de representación teatral.",
+      "keyPoints": [
+        "El grupo de teatro espontáneo Kusuví presenta este sábado 19 y el domingo 20 de diciembre, en Espacio E, dos funciones de \"Del cuerpo a la escena\", una propuesta de creación colectiva en la que las…"
+      ],
+      "category": "cultura",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Kusuví lleva a escena las historias del público en dos funciones de teatro espontáneo",
+          "url": "https://elnacional.com.py/agenda-cultural/kusuvi-lleva-escena-historias-publico-dos-funciones-teatro-espontaneo-n117024",
+          "publishedAt": "2026-12-19T15:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b26a6ed6bb22.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Teatro espontáneo: Kusuví invita al público a compartir sus historias y llevarlas a escena",
+          "url": "https://www.lanacion.com.py/espectaculo/2026/12/18/teatro-espontaneo-kusuvi-invita-al-publico-a-compartir-sus-historias-y-llevarlas-a-escena",
+          "publishedAt": "2026-12-18T22:22:31.000Z",
+          "image": "https://www.lanacion.com.py/resizer/lqOSblTnISHvm98IX9EDYYRQ4XY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LF3HVI5EA5BRRBJYU2FZKP32S4.JPG"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b26a6ed6bb22.jpeg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/agenda-cultural/kusuvi-lleva-escena-historias-publico-dos-funciones-teatro-espontaneo-n117024"
+      },
+      "firstSeenAt": "2026-12-19T08:07:35.046Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-19T16:07:17.531Z",
+      "updatedSlot": "tarde",
+      "score": 9.96
     },
     {
       "id": "ev-0p0nueq",
@@ -507,100 +729,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 10.24
-    },
-    {
-      "id": "ev-1p9dhv2",
-      "title": "Violencia familiar registra 110 víctimas por día durante 2026",
-      "summary": "El Ministerio Público contabilizó 38.654 víctimas de violencia familiar entre el 1 de enero y el 18 de diciembre de este año, lo que equivale a un promedio de 110 personas por jornada. El indicador supera el registrado en 2025, cuando se atendieron 104 víctimas por día, de acuerdo con los datos de la Dirección …",
-      "keyPoints": [
-        "El Ministerio Público contabilizó 38.654 víctimas de violencia familiar entre el 1 de enero y el 18 de diciembre de este año, lo que equivale a un promedio de 110 personas por jornada.",
-        "En una nota de prensa, la Fiscalía paraguaya indicó que, en total, atendió a 38.654 víctimas de violencia familiar entre enero y esta jornada, que se traducen en unas 110 víctimas por día, aunque sin ofrecer…",
-        "La Fiscalía atendió un total de 38.654 víctimas de violencia familiar en Paraguay entre enero y el 18 de diciembre de 2026 , según informó la Dirección de Transparencia y Acceso a la Información del Ministerio…"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Fiscalía atendió en promedio 110 víctimas de violencia familiar por día en 2026",
-          "url": "https://www.abc.com.py/policiales/2026/12/18/fiscalia-atendio-en-promedio-110-victimas-de-violencia-familiar-por-dia-en-2026",
-          "publishedAt": "2026-12-19T00:05:55.000Z",
-          "image": "https://www.abc.com.py/resizer/EsB8mdo3ZSfZaOUceCniDjBhgXg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/XKWDLWXP4JGKZLHFX5E62QHJNM.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Paraguay registra 110 casos de violencia familiar por día durante 2026, dice la Fiscalía",
-          "url": "https://www.abc.com.py/internacionales/2026/12/18/paraguay-registra-110-casos-de-violencia-familiar-por-dia-durante-2026-dice-la-fiscalia",
-          "publishedAt": "2026-12-18T23:35:10.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Violencia familiar registra 110 víctimas por día durante 2026",
-          "url": "https://www.adndigital.com.py/violencia-familiar-registra-110-victimas-por-dia-durante-2026",
-          "publishedAt": "2026-12-18T19:23:06.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/XKWDLWXP4JGKZLHFX5E62QHJNM.jpg?auth=0a23faaaa48406e88a728d5d9a12415669506110f8a59f551b328e6da2372367&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/policiales/2026/12/18/fiscalia-atendio-en-promedio-110-victimas-de-violencia-familiar-por-dia-en-2026"
-      },
-      "firstSeenAt": "2026-12-19T08:07:35.046Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-19T08:07:35.046Z",
-      "updatedSlot": "manana",
-      "score": 10
-    },
-    {
-      "id": "ev-0n3kftz",
-      "title": "Jóvenes que no podrán votar: TSJE y MEC no cruzan datos, pero hablan de trabajo “coordinado”",
-      "summary": "Según la Organización de los Estados Americanos (OEA), unos 187.000 jóvenes con 18 años recién cumplidos no pudieron ejercer su derecho al voto en las pasadas elecciones municipales —y tampoco podrían hacerlo en 2028— debido a que la Justicia Electoral no “puede” consignar su lugar de residencia por tener bases de datos desactualizadas.",
-      "keyPoints": [
-        "Según la Organización de los Estados Americanos (OEA), unos 187.000 jóvenes con 18 años recién cumplidos no pudieron ejercer su derecho al voto en las pasadas elecciones municipales —y tampoco podrían hacerlo en 2028— debido a…",
-        "Jóvenes que cumplen 18 años podrán actualizar su domicilio y elegir dónde votar hasta el 31 de julio de 2027."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Jóvenes podrán actualizar datos hasta para elecciones",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/jovenes-podran-actualizar-datos-hasta-para-elecciones",
-          "publishedAt": "2026-12-19T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/QwsNlirYFGKlxuZWuc0WJRI00b8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MEIBX2WQGJGCXCYMA7IOZNLXAQ.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Jóvenes que no podrán votar: TSJE y MEC no cruzan datos, pero hablan de trabajo “coordinado”",
-          "url": "https://www.abc.com.py/politica/2026/12/18/jovenes-que-no-podran-votar-tsje-y-mec-no-cruzan-datos-pero-hablan-de-trabajo-coordinado",
-          "publishedAt": "2026-12-18T22:59:59.000Z",
-          "image": "https://www.abc.com.py/resizer/AtgWzVF2FyI1P3UP61YF6F0dSO0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CQDFKA4A3JGWVF5FOITRV2UKME.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/CQDFKA4A3JGWVF5FOITRV2UKME.jpeg?auth=8a5829b144a73dcd9ab74ba856d7bb91702a14a883937dc2b62c5f09347681ae&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/politica/2026/12/18/jovenes-que-no-podran-votar-tsje-y-mec-no-cruzan-datos-pero-hablan-de-trabajo-coordinado"
-      },
-      "firstSeenAt": "2026-12-19T08:07:35.046Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-19T08:07:35.046Z",
-      "updatedSlot": "manana",
-      "score": 9.24
+      "score": 9.91
     },
     {
       "id": "ev-06jdjrf",
@@ -642,7 +771,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-0xen8l8",
@@ -684,7 +813,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 9.24
+      "score": 8.91
     },
     {
       "id": "ev-04bw0u0",
@@ -726,7 +855,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 9.01
+      "score": 8.68
     },
     {
       "id": "ev-1kura53",
@@ -768,7 +897,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.98
+      "score": 8.65
     },
     {
       "id": "ev-1356eym",
@@ -810,49 +939,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.83
-    },
-    {
-      "id": "ev-07k77ri",
-      "title": "Condenan a cuatro años de cárcel a exdirector de TV Pública por documentos falsos",
-      "summary": "El empresario y exdirector de Paraguay TV, Cristian César Turrini Ayala, recibió una nueva sentencia condenatoria. Un Tribunal de Sentencia le impuso cuatro años de prisión al declararlo responsable de la producción de documentos no auténticos, en una causa relacionada con un proyecto habitacional previsto en Hernandarias, Alto Paraná.",
-      "keyPoints": [
-        "El empresario y exdirector de Paraguay TV, Cristian César Turrini Ayala, recibió una nueva sentencia condenatoria.",
-        "La Justicia paraguaya dictó una nueva condena contra Cristian César Turrini Ayala, empresario y exdirector de la TV Pública (Paraguay TV)."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Condenan a cuatro años de cárcel a exdirector de TV Pública por documentos falsos",
-          "url": "https://www.adndigital.com.py/condenan-a-cuatro-anos-de-carcel-a-exdirector-de-tv-publica-por-documentos-falsos",
-          "publishedAt": "2026-12-18T21:00:59.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Condenan a 4 años de cárcel a Cristian Turrini por producción de documentos no auténticos",
-          "url": "https://www.lanacion.com.py/judiciales/2026/12/18/condenan-a-4-anos-de-carcel-a-cristian-turrini-por-produccion-de-documentos-no-autenticos",
-          "publishedAt": "2026-12-18T20:13:16.000Z",
-          "image": "https://www.lanacion.com.py/resizer/nEvVa7M2jYH6VhPftFiwBRCJDXk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YIPLXEIZAJH7BL7V4F7UZQI5UQ.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/YIPLXEIZAJH7BL7V4F7UZQI5UQ.jpg?auth=b735dc6ccd7adfb017b3c81267750b34dd0d39b7a1515df231189a21229d5871&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/judiciales/2026/12/18/condenan-a-4-anos-de-carcel-a-cristian-turrini-por-produccion-de-documentos-no-autenticos"
-      },
-      "firstSeenAt": "2026-12-19T08:07:35.046Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-19T08:07:35.046Z",
-      "updatedSlot": "manana",
-      "score": 8.74
+      "score": 8.49
     },
     {
       "id": "ev-0a9vjpc",
@@ -894,7 +981,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.74
+      "score": 8.41
     },
     {
       "id": "ev-0zqt0is",
@@ -936,7 +1023,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.71
+      "score": 8.38
     },
     {
       "id": "ev-0dfmr2b",
@@ -978,7 +1065,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.68
+      "score": 8.34
     },
     {
       "id": "ev-1wkn5es",
@@ -1020,7 +1107,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.66
+      "score": 8.33
     },
     {
       "id": "ev-03fvxb7",
@@ -1062,7 +1149,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.57
+      "score": 8.24
     },
     {
       "id": "ev-0zgm4es",
@@ -1112,7 +1199,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 7.87
+      "score": 7.54
     },
     {
       "id": "ev-0rpkbc2",
@@ -1149,7 +1236,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 6.57
+      "score": 6.24
     },
     {
       "id": "ev-02fovre",
@@ -1191,7 +1278,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1liletg",
@@ -1232,7 +1319,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-19awehz",
@@ -1269,7 +1356,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 6.16
+      "score": 5.82
     },
     {
       "id": "ev-1a7r3tb",
@@ -1311,7 +1398,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 6.11
+      "score": 5.78
     },
     {
       "id": "ev-1hlsvd9",
@@ -1353,7 +1440,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.73
+      "score": 5.4
     },
     {
       "id": "ev-03v4zjc",
@@ -1382,7 +1469,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.24
     },
     {
       "id": "ev-1o05tx1",
@@ -1411,7 +1498,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.48
+      "score": 5.15
     },
     {
       "id": "ev-1osksg9",
@@ -1453,7 +1540,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.48
+      "score": 5.15
     },
     {
       "id": "ev-0lx21ue",
@@ -1486,7 +1573,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0wrck8h",
@@ -1515,7 +1602,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-1x5hhlg",
@@ -1548,7 +1635,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0vlmcny",
@@ -1577,7 +1664,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-13fzuge",
@@ -1610,7 +1697,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0pbtvjp",
@@ -1643,7 +1730,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0ihb23w",
@@ -1672,40 +1759,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.3
-    },
-    {
-      "id": "ev-0ti0mgm",
-      "title": "Teatro espontáneo: Kusuví invita al público a compartir sus historias y llevarlas a escena",
-      "summary": "El grupo ofrecerá dos funciones participativas en Asunción, donde las vivencias del público se convertirán en representaciones teatrales en vivo. Foto: Gentileza",
-      "keyPoints": [
-        "El grupo ofrecerá dos funciones participativas en Asunción, donde las vivencias del público se convertirán en representaciones teatrales en vivo."
-      ],
-      "category": "cultura",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Teatro espontáneo: Kusuví invita al público a compartir sus historias y llevarlas a escena",
-          "url": "https://www.lanacion.com.py/espectaculo/2026/12/18/teatro-espontaneo-kusuvi-invita-al-publico-a-compartir-sus-historias-y-llevarlas-a-escena",
-          "publishedAt": "2026-12-18T22:22:31.000Z",
-          "image": "https://www.lanacion.com.py/resizer/lqOSblTnISHvm98IX9EDYYRQ4XY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LF3HVI5EA5BRRBJYU2FZKP32S4.JPG"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/LF3HVI5EA5BRRBJYU2FZKP32S4.JPG?auth=298cb72434f3493f7ba8550ec3f78bd7110b961931e84aa634ca6b33b45c3d9c&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/espectaculo/2026/12/18/teatro-espontaneo-kusuvi-invita-al-publico-a-compartir-sus-historias-y-llevarlas-a-escena"
-      },
-      "firstSeenAt": "2026-12-19T08:07:35.046Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-19T08:07:35.046Z",
-      "updatedSlot": "manana",
-      "score": 4.85
+      "score": 4.96
     },
     {
       "id": "ev-0wwr86t",
@@ -1738,7 +1792,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.82
+      "score": 4.49
     },
     {
       "id": "ev-0cd9tzy",
@@ -1767,7 +1821,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.8
+      "score": 4.47
     },
     {
       "id": "ev-12s0ch5",
@@ -1796,7 +1850,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.59
+      "score": 4.26
     },
     {
       "id": "ev-0otd8kc",
@@ -1829,7 +1883,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.24
+      "score": 4
     },
     {
       "id": "ev-0n4pgg3",
@@ -1871,7 +1925,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.74
+      "score": 3.41
     },
     {
       "id": "ev-1x31791",
@@ -1900,7 +1954,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.13
+      "score": 2.8
     },
     {
       "id": "ev-0w56rwx",
@@ -1929,7 +1983,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.11
+      "score": 2.78
     },
     {
       "id": "ev-1bxfznn",
@@ -1958,7 +2012,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.09
+      "score": 2.76
     },
     {
       "id": "ev-1q57xtn",
@@ -1987,7 +2041,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.09
+      "score": 2.75
     },
     {
       "id": "ev-0z1gzoi",
@@ -2020,7 +2074,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 2.12
+      "score": 1.79
     },
     {
       "id": "ev-1k83lcs",
@@ -2053,7 +2107,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 1.66
+      "score": 1.5
     }
   ],
   "runs": [
@@ -2070,6 +2124,13 @@
       "added": 0,
       "updated": 4,
       "candidates": 5
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-19T16:07:17.531Z",
+      "added": 0,
+      "updated": 5,
+      "candidates": 11
     }
   ]
 }
