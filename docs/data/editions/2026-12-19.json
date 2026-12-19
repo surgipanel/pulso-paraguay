@@ -1,19 +1,18 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-19T19:37:40.558Z",
+  "generatedAt": "2026-12-19T23:07:25.715Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-10ginl0",
-      "title": "Lluvias y tormentas eléctricas en el gran parte del país para el fin de semana",
-      "summary": "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, en la jornada de ayer un sistema de tormentas ingresó al territorio nacional ocasionando precipitaciones significativas, principalmente en los departamentos del centro y sur de la región Oriental, en donde se registraron acumulados en el orden de los 130 mm y ráfagas de viento en torno a …",
+      "title": "¡Atención! Estos son los 6 departamentos bajo alerta por tormentas",
+      "summary": "La Dirección de Meteorología e Hidrología (DMH) actualizó su boletín especial por sistema de tormentas que se desarrolla en el norte del país, donde persiste la posibilidad de que se registren fenómenos de tiempo severo durante el transcurso de la tarde.",
       "keyPoints": [
-        "ASUNCIÓN.- La Dirección Nacional de Meteorología informa que, en la jornada de ayer un sistema de tormentas ingresó al territorio nacional ocasionando precipitaciones significativas, principalmente en los departamentos del centro y sur de la región Oriental…",
         "La Dirección de Meteorología e Hidrología (DMH) actualizó su boletín especial por sistema de tormentas que se desarrolla en el norte del país, donde persiste la posibilidad de que se registren fenómenos de tiempo severo durante…",
-        "El sistema ingresó al país durante el viernes y afectó principalmente al centro y sur de la Región Oriental.",
+        "La Dirección de Meteorología e Hidrología (DMH) , alerta sobre la persistencia de celdas de tormentas, principalmente en el norte del territorio nacional, con probabilidad de generar fenómenos de tiempo severo durante las próximas horas de…",
         "La Dirección de Meteorología e Hidrología (DMH) dio a conocer los registros de precipitaciones acumuladas durante la noche del viernes y el transcurso de este sábado."
       ],
       "category": "pais",
@@ -22,6 +21,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "¡Atención! Seis departamentos bajo aviso por tormentas eléctricas y fuertes vientos",
+          "url": "https://www.abc.com.py/nacionales/2026/12/19/atencion-seis-departamentos-bajo-aviso-por-tormentas-electricas-y-fuertes-vientos",
+          "publishedAt": "2026-12-19T21:01:43.000Z",
+          "image": null
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -150,9 +157,9 @@
       },
       "firstSeenAt": "2026-12-19T08:07:35.046Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-19T19:37:40.558Z",
+      "updatedAt": "2026-12-19T23:07:25.715Z",
       "updatedSlot": "tarde",
-      "score": 20.85
+      "score": 20.83
     },
     {
       "id": "ev-1p9dhv2",
@@ -209,7 +216,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T16:07:17.531Z",
       "updatedSlot": "tarde",
-      "score": 14.44
+      "score": 14.15
     },
     {
       "id": "ev-0nqiins",
@@ -269,7 +276,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 13.62
+      "score": 13.33
     },
     {
       "id": "ev-07k77ri",
@@ -319,7 +326,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T16:07:17.531Z",
       "updatedSlot": "tarde",
-      "score": 13.49
+      "score": 13.2
     },
     {
       "id": "ev-0n3kftz",
@@ -369,7 +376,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T16:07:17.531Z",
       "updatedSlot": "tarde",
-      "score": 13.36
+      "score": 13.07
     },
     {
       "id": "ev-1icapdm",
@@ -419,7 +426,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 13.2
+      "score": 12.91
     },
     {
       "id": "ev-0kkxvng",
@@ -470,7 +477,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 12.08
+      "score": 12
     },
     {
       "id": "ev-0by1rmz",
@@ -538,7 +545,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 10.62
+      "score": 10.33
     },
     {
       "id": "ev-1a76xe8",
@@ -597,7 +604,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 10.43
+      "score": 10.14
     },
     {
       "id": "ev-1901mkr",
@@ -694,7 +701,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T16:07:17.531Z",
       "updatedSlot": "tarde",
-      "score": 9.67
+      "score": 9.38
     },
     {
       "id": "ev-0p0nueq",
@@ -745,7 +752,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-06jdjrf",
@@ -787,7 +794,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
     },
     {
       "id": "ev-0xen8l8",
@@ -829,7 +836,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
     },
     {
       "id": "ev-04bw0u0",
@@ -871,7 +878,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.39
+      "score": 8.09
     },
     {
       "id": "ev-1kura53",
@@ -913,7 +920,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.36
+      "score": 8.07
     },
     {
       "id": "ev-1356eym",
@@ -955,7 +962,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.2
+      "score": 8
     },
     {
       "id": "ev-0a9vjpc",
@@ -997,7 +1004,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.11
+      "score": 8
     },
     {
       "id": "ev-0zqt0is",
@@ -1039,7 +1046,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.09
+      "score": 8
     },
     {
       "id": "ev-0dfmr2b",
@@ -1081,7 +1088,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.05
+      "score": 8
     },
     {
       "id": "ev-1wkn5es",
@@ -1123,7 +1130,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 8.04
+      "score": 8
     },
     {
       "id": "ev-03fvxb7",
@@ -1215,7 +1222,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 7.25
+      "score": 6.96
     },
     {
       "id": "ev-0rpkbc2",
@@ -1252,7 +1259,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.95
+      "score": 5.66
     },
     {
       "id": "ev-02fovre",
@@ -1294,7 +1301,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-1liletg",
@@ -1335,7 +1342,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T12:07:32.244Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-19awehz",
@@ -1372,7 +1379,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.53
+      "score": 5.24
     },
     {
       "id": "ev-1a7r3tb",
@@ -1414,7 +1421,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.49
+      "score": 5.19
     },
     {
       "id": "ev-1hlsvd9",
@@ -1456,7 +1463,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 5.11
+      "score": 5
     },
     {
       "id": "ev-1osksg9",
@@ -1527,7 +1534,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.66
     },
     {
       "id": "ev-1o05tx1",
@@ -1556,7 +1563,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.86
+      "score": 4.57
     },
     {
       "id": "ev-0lx21ue",
@@ -1589,7 +1596,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0wrck8h",
@@ -1618,7 +1625,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-1x5hhlg",
@@ -1651,7 +1658,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0vlmcny",
@@ -1680,7 +1687,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-13fzuge",
@@ -1713,7 +1720,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0pbtvjp",
@@ -1746,7 +1753,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.41
     },
     {
       "id": "ev-0ihb23w",
@@ -1775,7 +1782,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.67
+      "score": 4.38
     },
     {
       "id": "ev-0wwr86t",
@@ -1808,7 +1815,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-0cd9tzy",
@@ -1837,7 +1844,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 4.17
+      "score": 4
     },
     {
       "id": "ev-12s0ch5",
@@ -1941,7 +1948,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 3.12
+      "score": 2.83
     },
     {
       "id": "ev-1x31791",
@@ -1970,7 +1977,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 2.5
+      "score": 2.21
     },
     {
       "id": "ev-0w56rwx",
@@ -1999,7 +2006,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 2.49
+      "score": 2.2
     },
     {
       "id": "ev-1bxfznn",
@@ -2028,7 +2035,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 2.47
+      "score": 2.18
     },
     {
       "id": "ev-1q57xtn",
@@ -2057,7 +2064,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-19T08:07:35.046Z",
       "updatedSlot": "manana",
-      "score": 2.46
+      "score": 2.17
     },
     {
       "id": "ev-0z1gzoi",
@@ -2154,6 +2161,13 @@
       "added": 0,
       "updated": 1,
       "candidates": 10
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-19T23:07:25.715Z",
+      "added": 0,
+      "updated": 1,
+      "candidates": 7
     }
   ]
 }
