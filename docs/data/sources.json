@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T19:37:15.407Z",
+  "checkedAt": "2026-12-20T22:41:27.358Z",
   "timezone": "America/Asuncion",
   "sources": [
     {
@@ -13,12 +13,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 100,
-      "freshItems": 100,
+      "freshItems": 99,
       "undated": 0,
-      "newestAt": "2026-12-20T19:25:11.000Z",
-      "ms": 395,
+      "newestAt": "2026-12-20T22:30:08.000Z",
+      "ms": 257,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "lanacion",
@@ -33,10 +33,10 @@
       "items": 100,
       "freshItems": 99,
       "undated": 0,
-      "newestAt": "2026-12-20T19:30:00.000Z",
-      "ms": 477,
+      "newestAt": "2026-12-20T22:27:06.000Z",
+      "ms": 472,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "ultimahora",
@@ -48,13 +48,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 162,
-      "freshItems": 59,
+      "items": 132,
+      "freshItems": 66,
       "undated": 0,
-      "newestAt": "2026-12-20T19:30:00.000Z",
-      "ms": 93785,
+      "newestAt": "2026-12-20T22:35:53.000Z",
+      "ms": 94038,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "elnacional",
@@ -69,10 +69,10 @@
       "items": 65,
       "freshItems": 35,
       "undated": 0,
-      "newestAt": "2026-12-20T19:00:00.000Z",
-      "ms": 419,
+      "newestAt": "2026-12-20T22:30:00.000Z",
+      "ms": 376,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "adn",
@@ -88,9 +88,9 @@
       "freshItems": 10,
       "undated": 0,
       "newestAt": "2026-12-20T15:50:11.000Z",
-      "ms": 17111,
+      "ms": 14717,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "npy",
@@ -106,9 +106,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-18T17:09:53.000Z",
-      "ms": 980,
+      "ms": 846,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "telefuturo",
@@ -124,9 +124,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-19T14:50:23.000Z",
-      "ms": 991,
+      "ms": 1155,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "vanguardia",
@@ -142,9 +142,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-18T14:43:27.000Z",
-      "ms": 9730,
+      "ms": 7768,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "hoy",
@@ -160,9 +160,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": null,
-      "ms": 1024,
+      "ms": 1050,
       "error": "HTTP 403",
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "ip",
@@ -171,16 +171,16 @@
       "kind": "rss",
       "url": "https://mediosdelestado.gov.py/feed/",
       "region": "nacional",
-      "note": "El feed devuelve notas antiguas; no se usa como información del día.",
-      "status": "stale",
-      "httpStatus": 200,
-      "items": 10,
+      "note": "La Agencia IP dejó de publicar en ip.gov.py en agosto de 2026 y pasó a mediosdelestado.gov.py (portal de los medios públicos). Publica pocas notas por semana.",
+      "status": "error",
+      "httpStatus": null,
+      "items": 0,
       "freshItems": 0,
       "undated": 0,
-      "newestAt": "2026-11-02T17:15:12.000Z",
-      "ms": 2070,
-      "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "newestAt": null,
+      "ms": 35541,
+      "error": "fetch failed",
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     },
     {
       "id": "5dias",
@@ -192,13 +192,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota. Diario económico: no suele publicar los fines de semana.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 13,
+      "items": 10,
       "freshItems": 4,
       "undated": 0,
       "newestAt": "2026-12-20T13:35:00.000Z",
-      "ms": 8746,
+      "ms": 9141,
       "error": null,
-      "checkedAt": "2026-12-20T19:37:15.407Z"
+      "checkedAt": "2026-12-20T22:41:27.358Z"
     }
   ]
 }

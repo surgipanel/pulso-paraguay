@@ -1,28 +1,28 @@
 {
   "editionDate": "2026-12-20",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-20T19:37:15.407Z",
+  "generatedAt": "2026-12-20T22:41:27.358Z",
   "eventsCount": 50,
   "maxEvents": 50,
   "aiMode": "extractivo",
   "model": null,
   "ok": true,
   "message": null,
-  "lastSuccessAt": "2026-12-20T19:38:51.368Z",
+  "lastSuccessAt": "2026-12-20T22:43:04.493Z",
   "lastRun": {
-    "startedAt": "2026-12-20T19:37:15.407Z",
-    "finishedAt": "2026-12-20T19:38:51.368Z",
+    "startedAt": "2026-12-20T22:41:27.358Z",
+    "finishedAt": "2026-12-20T22:43:04.493Z",
     "edition": "2026-12-20",
     "slot": "tarde",
     "ok": true,
     "error": null,
     "aiMode": "ia",
     "model": "claude-haiku-5-5",
-    "articles": 258,
-    "clusters": 229,
-    "candidates": 4,
+    "articles": 257,
+    "clusters": 218,
+    "candidates": 7,
     "added": 0,
-    "updated": 1,
+    "updated": 2,
     "eventsTotal": 50,
     "sourcesOk": 6,
     "sourcesTotal": 11,
@@ -30,13 +30,14 @@
       "mode": "ia",
       "aiCalls": 0,
       "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDYV9v14yWyxdym9qZud\"}"
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDnXrhd1wmjfMfeYbAe2\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDnXs7ftMd7D7N2cdvJL\"}"
       ],
       "inputTokens": 0,
       "outputTokens": 0,
       "cacheReadTokens": 0,
       "cacheWriteTokens": 0,
-      "fallbacks": 4
+      "fallbacks": 7
     },
     "forced": false
   },
