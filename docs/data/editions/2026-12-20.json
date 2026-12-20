@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-20T16:07:19.099Z",
+  "generatedAt": "2026-12-20T19:37:15.407Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -79,7 +79,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T16:07:19.099Z",
       "updatedSlot": "tarde",
-      "score": 15.34
+      "score": 15.05
     },
     {
       "id": "ev-1jlc6e7",
@@ -145,7 +145,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T16:07:19.099Z",
       "updatedSlot": "tarde",
-      "score": 14.97
+      "score": 14.68
     },
     {
       "id": "ev-1m83qoa",
@@ -203,7 +203,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T12:07:18.673Z",
       "updatedSlot": "manana",
-      "score": 14.53
+      "score": 14.24
     },
     {
       "id": "ev-1ghk1tq",
@@ -252,7 +252,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T16:07:19.099Z",
       "updatedSlot": "tarde",
-      "score": 13.82
+      "score": 13.53
     },
     {
       "id": "ev-0fvwfvk",
@@ -302,7 +302,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T16:07:19.099Z",
       "updatedSlot": "tarde",
-      "score": 13.74
+      "score": 13.44
     },
     {
       "id": "ev-0ib7l8k",
@@ -353,7 +353,75 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 12.16
+      "score": 12
+    },
+    {
+      "id": "ev-0ggc6im",
+      "title": "Paraguay coordina con Argentina una eventual evacuación de familias desde Alberdi",
+      "summary": "El Gobierno paraguayo mantiene coordinaciones con autoridades argentinas para trasladar eventualmente a familias damnificadas por las inundaciones en Alberdi, Ñeembucú, hasta la ciudad de Formosa. Como medida preventiva, la Armada Paraguaya desplegó un buque patrullero que permanecerá en la zona para responder ante cualquier emergencia.",
+      "keyPoints": [
+        "El Gobierno paraguayo mantiene coordinaciones con autoridades argentinas para trasladar eventualmente a familias damnificadas por las inundaciones en Alberdi, Ñeembucú, hasta la ciudad de Formosa.",
+        "El desplazamiento del Capitán Cabral a la ciudad ribereña es con el propósito de reforzar la respuesta ante la crecida del río Paraguay.",
+        "La embarcación llegó a la localidad para desarrollar tareas de apoyo a las familias afectadas por la crecida del cauce hídrico, así como a comunidades ribereñas cercanas.",
+        "El Gobierno coordina acciones con autoridades argentinas para una eventual evacuación de familias afectadas por las inundaciones hacia vecina ciudad de Formosa."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Paraguay coordina con Argentina una eventual evacuación de familias desde Alberdi",
+          "url": "https://www.adndigital.com.py/paraguay-coordina-con-argentina-una-eventual-evacuacion-de-familias-desde-alberdi",
+          "publishedAt": "2026-12-20T15:50:11.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El patrullero Capitán Cabral llega a Alberdi para asistir a familias afectadas por la crecida",
+          "url": "https://www.lanacion.com.py/pais/2026/12/20/el-patrullero-capitan-cabral-llega-a-alberdi-para-asistir-a-familias-afectadas-por-la-crecida",
+          "publishedAt": "2026-12-20T13:03:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/XCSJbssFMMN9UQ3mKleyQ1mq4WE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EDGRQTHXGNAHHNRDK7SX4VP2DM.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gobierno coordina con su par argentino eventual evacuación de damnificados hacia Formosa",
+          "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa",
+          "publishedAt": "2026-12-20T11:40:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/yhlEWxRGMDLFEw1TkaUg9k_kGCo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAPP2Y4KWNGIHJU6GA4KZ7P5OQ.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Emblemático buque de la Armada lleva ayuda a familias de Alberdi",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/20/emblematico-buque-de-la-armada-lleva-ayuda-a-familias-de-alberdi",
+          "publishedAt": "2026-12-20T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/eJKuY-ubIza1bv6bVRnwImJ-AwU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/E6T42JVCHJFIVKL54IX4N7IV74.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Buque de la Armada se dirige a Alberdi para reforzar la asistencia a familias damnificadas",
+          "url": "https://www.lanacion.com.py/politica/2026/12/19/buque-de-la-armada-se-dirige-a-alberdi-para-reforzar-la-asistencia-a-familias-damnificadas",
+          "publishedAt": "2026-12-19T15:40:37.000Z",
+          "image": "https://www.lanacion.com.py/resizer/yhlEWxRGMDLFEw1TkaUg9k_kGCo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAPP2Y4KWNGIHJU6GA4KZ7P5OQ.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/EDGRQTHXGNAHHNRDK7SX4VP2DM.jpeg?auth=34f692b3fbb87439f0e4fe90a1423ae1abd728511a37816374ba15a06c17d7dd&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/20/el-patrullero-capitan-cabral-llega-a-alberdi-para-asistir-a-familias-afectadas-por-la-crecida"
+      },
+      "firstSeenAt": "2026-12-20T08:07:17.110Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-20T19:37:15.407Z",
+      "updatedSlot": "tarde",
+      "score": 11.68
     },
     {
       "id": "ev-1yhbpxk",
@@ -390,7 +458,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T16:07:19.099Z",
       "updatedSlot": "tarde",
-      "score": 9.94
+      "score": 9.65
     },
     {
       "id": "ev-1vi5s59",
@@ -432,7 +500,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T12:07:18.673Z",
       "updatedSlot": "manana",
-      "score": 9.62
+      "score": 9.33
     },
     {
       "id": "ev-0gpsvg3",
@@ -473,7 +541,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 8.99
+      "score": 8.7
     },
     {
       "id": "ev-1j6743p",
@@ -515,7 +583,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.62
     },
     {
       "id": "ev-04yag5c",
@@ -557,65 +625,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 8.76
-    },
-    {
-      "id": "ev-0ggc6im",
-      "title": "El patrullero Capitán Cabral llega a Alberdi para asistir a familias afectadas por la crecida",
-      "summary": "La embarcación llegó a la localidad para desarrollar tareas de apoyo a las familias afectadas por la crecida del cauce hídrico, así como a comunidades ribereñas cercanas. El desplazamiento del Capitán Cabral a la ciudad ribereña es con el propósito de reforzar la respuesta ante la crecida del río Paraguay.",
-      "keyPoints": [
-        "La embarcación llegó a la localidad para desarrollar tareas de apoyo a las familias afectadas por la crecida del cauce hídrico, así como a comunidades ribereñas cercanas.",
-        "El desplazamiento del Capitán Cabral a la ciudad ribereña es con el propósito de reforzar la respuesta ante la crecida del río Paraguay."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "El patrullero Capitán Cabral llega a Alberdi para asistir a familias afectadas por la crecida",
-          "url": "https://www.lanacion.com.py/pais/2026/12/20/el-patrullero-capitan-cabral-llega-a-alberdi-para-asistir-a-familias-afectadas-por-la-crecida",
-          "publishedAt": "2026-12-20T13:03:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/XCSJbssFMMN9UQ3mKleyQ1mq4WE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EDGRQTHXGNAHHNRDK7SX4VP2DM.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Gobierno coordina con su par argentino eventual evacuación de damnificados hacia Formosa",
-          "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa",
-          "publishedAt": "2026-12-20T11:40:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/yhlEWxRGMDLFEw1TkaUg9k_kGCo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAPP2Y4KWNGIHJU6GA4KZ7P5OQ.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Emblemático buque de la Armada lleva ayuda a familias de Alberdi",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/20/emblematico-buque-de-la-armada-lleva-ayuda-a-familias-de-alberdi",
-          "publishedAt": "2026-12-20T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/eJKuY-ubIza1bv6bVRnwImJ-AwU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/E6T42JVCHJFIVKL54IX4N7IV74.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Buque de la Armada se dirige a Alberdi para reforzar la asistencia a familias damnificadas",
-          "url": "https://www.lanacion.com.py/politica/2026/12/19/buque-de-la-armada-se-dirige-a-alberdi-para-reforzar-la-asistencia-a-familias-damnificadas",
-          "publishedAt": "2026-12-19T15:40:37.000Z",
-          "image": "https://www.lanacion.com.py/resizer/yhlEWxRGMDLFEw1TkaUg9k_kGCo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/IAPP2Y4KWNGIHJU6GA4KZ7P5OQ.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/EDGRQTHXGNAHHNRDK7SX4VP2DM.jpeg?auth=34f692b3fbb87439f0e4fe90a1423ae1abd728511a37816374ba15a06c17d7dd&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/20/el-patrullero-capitan-cabral-llega-a-alberdi-para-asistir-a-familias-afectadas-por-la-crecida"
-      },
-      "firstSeenAt": "2026-12-20T08:07:17.110Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-20T16:07:19.099Z",
-      "updatedSlot": "tarde",
-      "score": 8.74
+      "score": 8.47
     },
     {
       "id": "ev-0vma43x",
@@ -657,7 +667,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 8.67
+      "score": 8.38
     },
     {
       "id": "ev-19j29kb",
@@ -699,7 +709,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 8.57
+      "score": 8.28
     },
     {
       "id": "ev-10g92q7",
@@ -875,7 +885,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T12:07:18.673Z",
       "updatedSlot": "manana",
-      "score": 7.49
+      "score": 7.2
     },
     {
       "id": "ev-1fx0hid",
@@ -917,7 +927,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.99
+      "score": 5.7
     },
     {
       "id": "ev-0gugq2w",
@@ -959,7 +969,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0hgzxbp",
@@ -1001,7 +1011,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-10rezo1",
@@ -1043,7 +1053,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0ytdh46",
@@ -1085,7 +1095,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1ihajvz",
@@ -1127,7 +1137,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-0zjusjb",
@@ -1169,7 +1179,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1uoxafs",
@@ -1211,7 +1221,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.91
+      "score": 5.62
     },
     {
       "id": "ev-1w4jaxt",
@@ -1253,7 +1263,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.73
+      "score": 5.44
     },
     {
       "id": "ev-1na3n2e",
@@ -1295,7 +1305,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.7
+      "score": 5.41
     },
     {
       "id": "ev-1keb99g",
@@ -1337,7 +1347,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.25
+      "score": 5
     },
     {
       "id": "ev-0zjh9xo",
@@ -1366,7 +1376,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.95
     },
     {
       "id": "ev-1lrn53w",
@@ -1395,7 +1405,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.95
     },
     {
       "id": "ev-09iq11z",
@@ -1424,7 +1434,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.95
     },
     {
       "id": "ev-13lvukk",
@@ -1453,7 +1463,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 5.12
+      "score": 4.83
     },
     {
       "id": "ev-0a16tls",
@@ -1482,7 +1492,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0sqmslh",
@@ -1515,7 +1525,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1inhqcb",
@@ -1544,7 +1554,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1gzfx7m",
@@ -1577,7 +1587,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1pzj2sy",
@@ -1610,7 +1620,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0cdp6tp",
@@ -1639,7 +1649,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-1x5ukmg",
@@ -1672,7 +1682,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-17yao0e",
@@ -1701,7 +1711,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.7
     },
     {
       "id": "ev-0r0fuft",
@@ -1730,7 +1740,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.98
+      "score": 4.69
     },
     {
       "id": "ev-1n1ogsp",
@@ -1763,86 +1773,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 4.53
-    },
-    {
-      "id": "ev-0c14bk0",
-      "title": "Domingo, 20 de diciembre de 2026",
-      "summary": "Redacción deportes. Real Madrid y Atlético de Madrid, perseguidores a notable distancia del Barcelona, no pueden permitirse fallo alguno en sus desplazamientos a Galicia para enfrentarse al Deportivo y el Celta, respectivamente, mientras que el Rayo Vallecano y el Alavés reciben al Málaga y Elche, último y penúltimo, en partidos de la decimoséptima jornada de LaLiga EA Sports.",
-      "keyPoints": [
-        "Redacción deportes."
-      ],
-      "category": "deportes",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Domingo, 20 de diciembre de 2026",
-          "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/20/domingo-20-de-diciembre-de-2026",
-          "publishedAt": "2026-12-20T13:05:15.000Z",
-          "image": "https://www.abc.com.py/resizer/11H5TTAzbzXQ7OY2lxEgCrj_2Y8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3IJZ3QIUVJGC5BIWUT6Q526X6U.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Agenda del 20 al 26 de diciembre de 2026",
-          "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2026/12/20/agenda-del-20-al-26-de-diciembre-de-2026",
-          "publishedAt": "2026-12-20T04:00:00.000Z",
-          "image": "https://www.abc.com.py/resizer/5oRryWJccD_1WPspZXAqJM9-pf8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/4PT22F2FY5HQBNM5VIVPZMSPCE.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/4PT22F2FY5HQBNM5VIVPZMSPCE.jpg?auth=fc0cdc09f3092f2c95ddf3cad23243054f69e36b4dffcfc153ce972ca7b79af6&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2026/12/20/agenda-del-20-al-26-de-diciembre-de-2026"
-      },
-      "firstSeenAt": "2026-12-20T08:07:17.110Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-20T16:07:19.099Z",
-      "updatedSlot": "tarde",
-      "score": 4.25
-    },
-    {
-      "id": "ev-1oasqad",
-      "title": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
-      "summary": "Bovard obtuvo el respaldo de 246 diputados de un total del 290, tras una sesión en la que expuso su programa al frente de la cartera y defendió los avances en la recuperación de la capacidad productiva del país, según informó la agencia IRNA.",
-      "keyPoints": [
-        "Bovard obtuvo el respaldo de 246 diputados de un total del 290, tras una sesión en la que expuso su programa al frente de la cartera y defendió los avances en la recuperación de la capacidad…",
-        "“Pese a las sanciones y las amenazas, continúan los esfuerzos para desarrollar rutas alternativas para la exportación de petróleo”, dijo Pezeshkian en una intervención ante el Parlamento para defender la candidatura de Hamid Bord a ministro…"
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
-          "url": "https://www.abc.com.py/internacionales/2026/12/20/el-parlamento-irani-ratifica-al-ministro-de-petroleo-en-pleno-bloqueo-naval-de-eeuu",
-          "publishedAt": "2026-12-20T10:15:11.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Irán busca rutas alternativas para exportar petróleo ante el bloqueo naval de EEUU",
-          "url": "https://www.abc.com.py/internacionales/2026/12/20/iran-busca-rutas-alternativas-para-exportar-petroleo-ante-el-bloqueo-naval-de-eeuu",
-          "publishedAt": "2026-12-20T07:55:08.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-20T08:07:17.110Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-20T12:07:18.673Z",
-      "updatedSlot": "manana",
-      "score": 4.01
+      "score": 4.24
     },
     {
       "id": "ev-0zpczgz",
@@ -1944,6 +1875,85 @@
       "score": 4
     },
     {
+      "id": "ev-0c14bk0",
+      "title": "Domingo, 20 de diciembre de 2026",
+      "summary": "Redacción deportes. Real Madrid y Atlético de Madrid, perseguidores a notable distancia del Barcelona, no pueden permitirse fallo alguno en sus desplazamientos a Galicia para enfrentarse al Deportivo y el Celta, respectivamente, mientras que el Rayo Vallecano y el Alavés reciben al Málaga y Elche, último y penúltimo, en partidos de la decimoséptima jornada de LaLiga EA Sports.",
+      "keyPoints": [
+        "Redacción deportes."
+      ],
+      "category": "deportes",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Domingo, 20 de diciembre de 2026",
+          "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/20/domingo-20-de-diciembre-de-2026",
+          "publishedAt": "2026-12-20T13:05:15.000Z",
+          "image": "https://www.abc.com.py/resizer/11H5TTAzbzXQ7OY2lxEgCrj_2Y8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3IJZ3QIUVJGC5BIWUT6Q526X6U.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Agenda del 20 al 26 de diciembre de 2026",
+          "url": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2026/12/20/agenda-del-20-al-26-de-diciembre-de-2026",
+          "publishedAt": "2026-12-20T04:00:00.000Z",
+          "image": "https://www.abc.com.py/resizer/5oRryWJccD_1WPspZXAqJM9-pf8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/4PT22F2FY5HQBNM5VIVPZMSPCE.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/4PT22F2FY5HQBNM5VIVPZMSPCE.jpg?auth=fc0cdc09f3092f2c95ddf3cad23243054f69e36b4dffcfc153ce972ca7b79af6&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/2026/12/20/agenda-del-20-al-26-de-diciembre-de-2026"
+      },
+      "firstSeenAt": "2026-12-20T08:07:17.110Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-20T16:07:19.099Z",
+      "updatedSlot": "tarde",
+      "score": 3.96
+    },
+    {
+      "id": "ev-1oasqad",
+      "title": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
+      "summary": "Bovard obtuvo el respaldo de 246 diputados de un total del 290, tras una sesión en la que expuso su programa al frente de la cartera y defendió los avances en la recuperación de la capacidad productiva del país, según informó la agencia IRNA.",
+      "keyPoints": [
+        "Bovard obtuvo el respaldo de 246 diputados de un total del 290, tras una sesión en la que expuso su programa al frente de la cartera y defendió los avances en la recuperación de la capacidad…",
+        "“Pese a las sanciones y las amenazas, continúan los esfuerzos para desarrollar rutas alternativas para la exportación de petróleo”, dijo Pezeshkian en una intervención ante el Parlamento para defender la candidatura de Hamid Bord a ministro…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
+          "url": "https://www.abc.com.py/internacionales/2026/12/20/el-parlamento-irani-ratifica-al-ministro-de-petroleo-en-pleno-bloqueo-naval-de-eeuu",
+          "publishedAt": "2026-12-20T10:15:11.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Irán busca rutas alternativas para exportar petróleo ante el bloqueo naval de EEUU",
+          "url": "https://www.abc.com.py/internacionales/2026/12/20/iran-busca-rutas-alternativas-para-exportar-petroleo-ante-el-bloqueo-naval-de-eeuu",
+          "publishedAt": "2026-12-20T07:55:08.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-20T08:07:17.110Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-20T12:07:18.673Z",
+      "updatedSlot": "manana",
+      "score": 3.72
+    },
+    {
       "id": "ev-0fzmdbl",
       "title": "Misión Naval Argentina celebra 84 años de cooperación militar con Paraguay",
       "summary": "​La Misión Naval Argentina conmemoró su 84.º aniversario de presencia en el país con una ceremonia que reunió a autoridades militares, civiles y diplomáticas, en coincidencia con el cierre del ciclo académico 2026. Una ceremonia conmemorativa reunió a autoridades militares, civiles y diplomáticas.",
@@ -1983,7 +1993,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 3.41
+      "score": 3.12
     },
     {
       "id": "ev-0mvxuoq",
@@ -2012,7 +2022,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-20T08:07:17.110Z",
       "updatedSlot": "manana",
-      "score": 2.78
+      "score": 2.49
     }
   ],
   "runs": [
@@ -2036,6 +2046,13 @@
       "added": 0,
       "updated": 7,
       "candidates": 12
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-20T19:37:15.407Z",
+      "added": 0,
+      "updated": 1,
+      "candidates": 4
     }
   ]
 }
