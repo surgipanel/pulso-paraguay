@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-22T03:50:24.801Z",
+  "generatedAt": "2026-12-22T08:07:21.567Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -72,7 +72,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 17.93
+      "score": 17.58
     },
     {
       "id": "ev-0k3rcrs",
@@ -132,7 +132,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 17.78
+      "score": 17.43
     },
     {
       "id": "ev-11x0o5h",
@@ -224,7 +224,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 17.64
+      "score": 17.28
     },
     {
       "id": "ev-0p1df0q",
@@ -284,7 +284,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 14.93
+      "score": 14.58
     },
     {
       "id": "ev-0nldmpw",
@@ -335,7 +335,67 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 13.62
+      "score": 13.26
+    },
+    {
+      "id": "ev-0ecam4u",
+      "title": "Aumentan a 19 los muertos por lluvias asociadas al fenómeno de El Niño en poblado de Ecuador",
+      "summary": "Un primer balance difundido el día de la tragedia registró nueve fallecidos. Sin embargo, tras dos días de búsqueda, los equipos de rescate han localizado 19 cuerpos, según informó la SNGR en un mensaje a los medios. Las precipitaciones han causado 3.393 eventos adversos, la mayoría de ellos inundaciones (60 %) y deslizamientos de tierra (18 %) y han afectado especialmente a las poblaciones de las provincias costeras de Guayas, Manabí, Esmeraldas, fronteriza con Colombia; El Oro, que limita con Perú; Santa Elena, Galápagos, la tropical Los Ríos y la andina Bolívar.",
+      "keyPoints": [
+        "Un primer balance difundido el día de la tragedia registró nueve fallecidos.",
+        "Las precipitaciones han causado 3.393 eventos adversos, la mayoría de ellos inundaciones (60 %) y deslizamientos de tierra (18 %) y han afectado especialmente a las poblaciones de las provincias costeras de Guayas, Manabí, Esmeraldas, fronteriza…",
+        "Diecinueve personas murieron a causa de un aluvión ocurrido el pasado viernes, el segundo en dos semanas, donde las fuertes lluvias dieron paso a ríos de lodo y troncos.",
+        "Las intensas lluvias que cayeron ese viernes en San Vicente, ubicado en el norte de la provincia costera de Manabí, provocaron el desbordamiento de cuatro quebradas, generando acumulación y arrastre de agua con lodo y palizadas…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Lluvias asociadas a El Niño dejan 86 fallecidos y más de 310.000 impactados en Ecuador",
+          "url": "https://www.abc.com.py/internacionales/2026/12/22/lluvias-asociadas-a-el-nino-dejan-86-fallecidos-y-mas-de-310000-impactados-en-ecuador",
+          "publishedAt": "2026-12-22T05:05:08.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Suben a 20 los fallecidos en una localidad costera de Ecuador tras aluvión por lluvias",
+          "url": "https://www.abc.com.py/internacionales/2026/12/22/suben-a-20-los-fallecidos-en-una-localidad-costera-de-ecuador-tras-aluvion-por-lluvias",
+          "publishedAt": "2026-12-22T04:20:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ecuador suma más de 85 muertos por El Niño",
+          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/22/ecuador-suma-mas-de-85-muertos-por-el-nino",
+          "publishedAt": "2026-12-22T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Vj8NcmP7No_9hMbTbhIZfqsEHqY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4FYK4JUSTNC2FP6JSTHFBX4WAI.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Aumentan a 19 los muertos por lluvias asociadas al fenómeno de El Niño en poblado de Ecuador",
+          "url": "https://elnacional.com.py/mundo/aumentan-19-muertos-lluvias-asociadas-fenomeno-nino-poblado-ecuador-n117091",
+          "publishedAt": "2026-12-21T22:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b28f7b2c87e8.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b28f7b2c87e8.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/mundo/aumentan-19-muertos-lluvias-asociadas-fenomeno-nino-poblado-ecuador-n117091"
+      },
+      "firstSeenAt": "2026-12-22T03:50:24.801Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-22T08:07:21.567Z",
+      "updatedSlot": "manana",
+      "score": 12.25
     },
     {
       "id": "ev-1kgqqpu",
@@ -386,7 +446,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 10.93
+      "score": 10.58
     },
     {
       "id": "ev-0yfixta",
@@ -428,7 +488,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.93
+      "score": 9.58
     },
     {
       "id": "ev-09n2jlr",
@@ -470,7 +530,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.93
+      "score": 9.58
     },
     {
       "id": "ev-0vyb0d2",
@@ -512,49 +572,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.93
-    },
-    {
-      "id": "ev-0ecam4u",
-      "title": "Aumentan a 19 los muertos por lluvias asociadas al fenómeno de El Niño en poblado de Ecuador",
-      "summary": "Un primer balance difundido el día de la tragedia registró nueve fallecidos. Sin embargo, tras dos días de búsqueda, los equipos de rescate han localizado 19 cuerpos, según informó la SNGR en un mensaje a los medios. Diecinueve personas murieron a causa de un aluvión ocurrido el pasado viernes, el segundo en dos semanas, donde las fuertes lluvias dieron paso a ríos de lodo y troncos.",
-      "keyPoints": [
-        "Un primer balance difundido el día de la tragedia registró nueve fallecidos.",
-        "Diecinueve personas murieron a causa de un aluvión ocurrido el pasado viernes, el segundo en dos semanas, donde las fuertes lluvias dieron paso a ríos de lodo y troncos."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ecuador suma más de 85 muertos por El Niño",
-          "url": "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/22/ecuador-suma-mas-de-85-muertos-por-el-nino",
-          "publishedAt": "2026-12-22T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Vj8NcmP7No_9hMbTbhIZfqsEHqY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4FYK4JUSTNC2FP6JSTHFBX4WAI.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Aumentan a 19 los muertos por lluvias asociadas al fenómeno de El Niño en poblado de Ecuador",
-          "url": "https://elnacional.com.py/mundo/aumentan-19-muertos-lluvias-asociadas-fenomeno-nino-poblado-ecuador-n117091",
-          "publishedAt": "2026-12-21T22:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b28f7b2c87e8.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b28f7b2c87e8.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/mundo/aumentan-19-muertos-lluvias-asociadas-fenomeno-nino-poblado-ecuador-n117091"
-      },
-      "firstSeenAt": "2026-12-22T03:50:24.801Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-22T03:50:24.801Z",
-      "updatedSlot": "manana",
-      "score": 9.93
+      "score": 9.58
     },
     {
       "id": "ev-0p0tq6o",
@@ -596,7 +614,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.93
+      "score": 9.58
     },
     {
       "id": "ev-1gdbu2l",
@@ -638,7 +656,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.64
+      "score": 9.28
     },
     {
       "id": "ev-0sfo4fo",
@@ -680,7 +698,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.63
+      "score": 9.27
     },
     {
       "id": "ev-1elull2",
@@ -722,7 +740,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.6
+      "score": 9.24
     },
     {
       "id": "ev-1oraval",
@@ -764,7 +782,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.56
+      "score": 9.2
     },
     {
       "id": "ev-0v5pswy",
@@ -806,7 +824,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.51
+      "score": 9.15
     },
     {
       "id": "ev-0rqzqzl",
@@ -848,7 +866,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.46
+      "score": 9.1
     },
     {
       "id": "ev-1f59o6f",
@@ -890,7 +908,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.43
+      "score": 9.08
     },
     {
       "id": "ev-0vmwnyq",
@@ -932,7 +950,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.39
+      "score": 9.04
     },
     {
       "id": "ev-02rt3v8",
@@ -974,7 +992,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 9.28
+      "score": 8.92
     },
     {
       "id": "ev-0huwxbw",
@@ -1025,7 +1043,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 7.77
+      "score": 7.41
     },
     {
       "id": "ev-0yjfy0k",
@@ -1067,7 +1085,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 7.02
+      "score": 6.66
     },
     {
       "id": "ev-1xraes4",
@@ -1109,7 +1127,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.97
+      "score": 6.61
     },
     {
       "id": "ev-1k325eu",
@@ -1151,7 +1169,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.58
     },
     {
       "id": "ev-0jxflbg",
@@ -1193,7 +1211,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.58
     },
     {
       "id": "ev-10poma1",
@@ -1235,7 +1253,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.58
     },
     {
       "id": "ev-0gv5xv4",
@@ -1277,7 +1295,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.58
     },
     {
       "id": "ev-0dwp34r",
@@ -1318,7 +1336,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.93
+      "score": 6.58
     },
     {
       "id": "ev-195dnvw",
@@ -1360,7 +1378,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 6.01
+      "score": 5.65
     },
     {
       "id": "ev-1skxxfu",
@@ -1389,7 +1407,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.95
+      "score": 5.59
     },
     {
       "id": "ev-01bpmhd",
@@ -1422,7 +1440,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.93
+      "score": 5.58
     },
     {
       "id": "ev-1r2sqzk",
@@ -1455,7 +1473,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.93
+      "score": 5.58
     },
     {
       "id": "ev-1cva6hc",
@@ -1484,7 +1502,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.93
+      "score": 5.58
     },
     {
       "id": "ev-0esn2a8",
@@ -1517,7 +1535,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.93
+      "score": 5.58
     },
     {
       "id": "ev-0ym3ctg",
@@ -1550,7 +1568,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.93
+      "score": 5.58
     },
     {
       "id": "ev-04rqj6f",
@@ -1579,7 +1597,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.85
+      "score": 5.5
     },
     {
       "id": "ev-0yxzf1o",
@@ -1612,7 +1630,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.82
+      "score": 5.46
     },
     {
       "id": "ev-0kogd6h",
@@ -1641,7 +1659,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.76
+      "score": 5.41
     },
     {
       "id": "ev-08wxlw0",
@@ -1670,7 +1688,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.67
+      "score": 5.32
     },
     {
       "id": "ev-195zxrb",
@@ -1703,7 +1721,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.55
+      "score": 5.2
     },
     {
       "id": "ev-1p8fpzr",
@@ -1736,7 +1754,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.52
+      "score": 5.16
     },
     {
       "id": "ev-05f9tpj",
@@ -1769,7 +1787,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.41
+      "score": 5.06
     },
     {
       "id": "ev-1pik2mv",
@@ -1802,7 +1820,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.38
+      "score": 5.02
     },
     {
       "id": "ev-1a46eml",
@@ -1835,7 +1853,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 5.34
+      "score": 4.99
     },
     {
       "id": "ev-05pt21l",
@@ -1868,7 +1886,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 4.52
+      "score": 4.16
     },
     {
       "id": "ev-09jrvmc",
@@ -1897,7 +1915,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 3.45
+      "score": 3.09
     },
     {
       "id": "ev-1436rok",
@@ -1930,7 +1948,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 3.43
+      "score": 3.08
     },
     {
       "id": "ev-0t9d3h7",
@@ -1963,7 +1981,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 3.43
+      "score": 3.08
     },
     {
       "id": "ev-104uzh2",
@@ -1996,7 +2014,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 3.42
+      "score": 3.06
     },
     {
       "id": "ev-0ghty2b",
@@ -2029,7 +2047,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-22T03:50:24.801Z",
       "updatedSlot": "manana",
-      "score": 3.04
+      "score": 2.69
     }
   ],
   "runs": [
@@ -2039,6 +2057,13 @@
       "added": 50,
       "updated": 0,
       "candidates": 60
+    },
+    {
+      "slot": "manana",
+      "at": "2026-12-22T08:07:21.567Z",
+      "added": 0,
+      "updated": 1,
+      "candidates": 1
     }
   ]
 }
