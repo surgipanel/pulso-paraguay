@@ -1,5 +1,36 @@
 [
   {
+    "startedAt": "2026-12-22T15:45:23.919Z",
+    "finishedAt": "2026-12-22T15:46:59.848Z",
+    "edition": "2026-12-22",
+    "slot": "tarde",
+    "ok": true,
+    "error": null,
+    "aiMode": "ia",
+    "model": "claude-haiku-5-5",
+    "articles": 277,
+    "clusters": 233,
+    "candidates": 5,
+    "added": 0,
+    "updated": 4,
+    "eventsTotal": 50,
+    "sourcesOk": 8,
+    "sourcesTotal": 11,
+    "ai": {
+      "mode": "ia",
+      "aiCalls": 0,
+      "aiErrors": [
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH2RVkGHxRrjryMMNPKf\"}"
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "fallbacks": 5
+    },
+    "forced": false
+  },
+  {
     "startedAt": "2026-12-22T12:07:34.762Z",
     "finishedAt": "2026-12-22T12:09:10.401Z",
     "edition": "2026-12-22",
@@ -2613,38 +2644,6 @@
       "aiErrors": [
         "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChppmwEzxSiq3MX54rKCB\"}",
         "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChppmweK5EPNAoTC7z9vs\"}"
-      ],
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheReadTokens": 0,
-      "cacheWriteTokens": 0,
-      "fallbacks": 12
-    },
-    "forced": false
-  },
-  {
-    "startedAt": "2026-12-08T16:07:12.324Z",
-    "finishedAt": "2026-12-08T16:08:47.598Z",
-    "edition": "2026-12-08",
-    "slot": "tarde",
-    "ok": true,
-    "error": null,
-    "aiMode": "ia",
-    "model": "claude-haiku-5-5",
-    "articles": 274,
-    "clusters": 220,
-    "candidates": 12,
-    "added": 0,
-    "updated": 5,
-    "eventsTotal": 50,
-    "sourcesOk": 8,
-    "sourcesTotal": 11,
-    "ai": {
-      "mode": "ia",
-      "aiCalls": 0,
-      "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpYm5de1mvGwUZNj76VQ\"}",
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpYm61T49coXCzziAnh3\"}"
       ],
       "inputTokens": 0,
       "outputTokens": 0,
