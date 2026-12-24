@@ -1,28 +1,28 @@
 {
-  "editionDate": "2026-12-23",
+  "editionDate": "2026-12-24",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-23T23:07:25.019Z",
+  "generatedAt": "2026-12-24T03:09:45.391Z",
   "eventsCount": 50,
   "maxEvents": 50,
   "aiMode": "extractivo",
   "model": null,
   "ok": true,
   "message": null,
-  "lastSuccessAt": "2026-12-23T23:09:03.443Z",
+  "lastSuccessAt": "2026-12-24T03:11:35.106Z",
   "lastRun": {
-    "startedAt": "2026-12-23T23:07:25.019Z",
-    "finishedAt": "2026-12-23T23:09:03.443Z",
-    "edition": "2026-12-23",
-    "slot": "tarde",
+    "startedAt": "2026-12-24T03:09:45.391Z",
+    "finishedAt": "2026-12-24T03:11:35.106Z",
+    "edition": "2026-12-24",
+    "slot": "manana",
     "ok": true,
     "error": null,
     "aiMode": "ia",
     "model": "claude-haiku-5-5",
     "articles": 281,
-    "clusters": 228,
-    "candidates": 9,
-    "added": 0,
-    "updated": 2,
+    "clusters": 230,
+    "candidates": 60,
+    "added": 50,
+    "updated": 0,
     "eventsTotal": 50,
     "sourcesOk": 8,
     "sourcesTotal": 11,
@@ -30,16 +30,24 @@
       "mode": "ia",
       "aiCalls": 0,
       "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKVwZWiv6Z8GPMwgSSMx\"}",
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKVwZxGACiRE4uC8h357\"}"
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRBABz2KLmbPthZNd7\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRBcy5Ca2w3SrEQeE1\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRBx4oVVjsx1MsPEMc\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRCGQGp7SrAsks5ABB\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRCaWgiRnD2BRx89PS\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRCtc9bvrk8bPR3DrF\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRDECSwfbiU5pp7j7F\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRDb2gZEVcJDPcD8GQ\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpRDwNdgc38unFPY4rM\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKpREGTcS4s6MCk7Ee1C\"}"
       ],
       "inputTokens": 0,
       "outputTokens": 0,
       "cacheReadTokens": 0,
       "cacheWriteTokens": 0,
-      "fallbacks": 9
+      "fallbacks": 60
     },
     "forced": false
   },
-  "editions": 74
+  "editions": 75
 }
