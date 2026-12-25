@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-25T15:37:23.106Z",
+  "generatedAt": "2026-12-25T18:58:15.016Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -160,16 +160,15 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T15:37:23.106Z",
       "updatedSlot": "tarde",
-      "score": 26.97
+      "score": 26.69
     },
     {
       "id": "ev-1vrz8cg",
-      "title": "CAF aprueba ayuda de hasta USD 250.000 para familias afectadas por las inundaciones",
-      "summary": "El organismo también destinó USD 25 millones a través de la Agencia Financiera de Desarrollo (AFD) para respaldar a las pequeñas y medianas empresas y preservar las fuentes de empleo. El organismo multilateral destinará recursos no reembolsables para atender a las familias afectadas por las inundaciones y canalizará financiamiento hacia las pymes mediante la AFD.",
+      "title": "CAF aprueba ayuda humanitaria de USD 250.000 y desembolsa otros USD 25 millones para Paraguay",
+      "summary": "El organismo multilateral destinará recursos no reembolsables para atender a las familias afectadas por las inundaciones y canalizará financiamiento hacia las pymes mediante la AFD. Además, Paraguay dispone de una línea de crédito contingente de USD 300 millones que puede activarse cuando el Gobierno lo requiera.",
       "keyPoints": [
-        "El organismo también destinó USD 25 millones a través de la Agencia Financiera de Desarrollo (AFD) para respaldar a las pequeñas y medianas empresas y preservar las fuentes de empleo.",
         "El organismo multilateral destinará recursos no reembolsables para atender a las familias afectadas por las inundaciones y canalizará financiamiento hacia las pymes mediante la AFD.",
-        "El Banco de Desarrollo de América Latina (CAF) aprobó un aporte de hasta USD 250.000 no reembolsables para asistir a familias damnificadas por las lluvias y crecidas de los ríos en Paraguay."
+        "La obra requerirá una inversión total de USD 319 millones y, según la ANDE, reforzará el suministro eléctrico en siete departamentos del país."
       ],
       "category": "economia",
       "scope": "paraguay",
@@ -177,6 +176,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "CAF aprueba préstamo de USD 263 millones a la ANDE para línea de transmisión Emboscada–Horqueta",
+          "url": "https://www.ultimahora.com/caf-aprueba-prestamo-de-usd-263-millones-a-la-ande-para-linea-de-transmision-emboscada-horqueta",
+          "publishedAt": "2026-12-25T18:29:53.000Z",
+          "image": null
+        },
         {
           "sourceId": "5dias",
           "sourceName": "5Días",
@@ -209,9 +216,9 @@
       },
       "firstSeenAt": "2026-12-25T08:07:16.887Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-25T12:07:18.780Z",
-      "updatedSlot": "manana",
-      "score": 13.49
+      "updatedAt": "2026-12-25T18:58:15.016Z",
+      "updatedSlot": "tarde",
+      "score": 17.96
     },
     {
       "id": "ev-0ooh1x4",
@@ -270,7 +277,57 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T12:07:18.780Z",
       "updatedSlot": "manana",
-      "score": 11.59
+      "score": 11.31
+    },
+    {
+      "id": "ev-0fgu493",
+      "title": "Libertad: Tito Villalba podría regresar a La Huerta",
+      "summary": "Libertad se arma con todo. Contrató al entrenador Daniel Garnero , últimamente en la Universidad Católica de Chile, y tiene a Carlos Sebastián Ferreira, David Josué Colmán, Nelson Ariel Gauto y Santiago Arzamendia como fichajes confirmados para la nueva temporada.",
+      "keyPoints": [
+        "Libertad se arma con todo.",
+        "El ex Cerro Porteño regresará al fútbol paraguayo tras su paso por Estudiantes de La Plata."
+      ],
+      "category": "deportes",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Libertad: Tito Villalba podría regresar a La Huerta",
+          "url": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/25/libertad-tito-villalba-podria-regresar-a-la-huerta",
+          "publishedAt": "2026-12-25T16:03:57.000Z",
+          "image": "https://www.abc.com.py/resizer/kP-mrOorixkkn-UlMkvObQB83jo=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MHFOSU5YRZFJDKOM2C25LSBF7E.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Hay fecha para la firma de contrato entre Santiago Arzamendia y Libertad",
+          "url": "https://elnacional.com.py/deportes/hay-fecha-firma-contrato-santiago-arzamendia-libertad-n117280",
+          "publishedAt": "2026-12-24T21:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2024/07/ad0b67202dd3c272a7f752df58b003cf.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Santiago Arzamendia firmará contrato este lunes con Libertad",
+          "url": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/24/santiago-arzamendia-firmara-contrato-este-lunes-con-libertad",
+          "publishedAt": "2026-12-24T21:18:13.000Z",
+          "image": "https://www.abc.com.py/resizer/FSncT6EcDf3qNp0IsW_1ZqyU8bA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZIP5EZIPE5FFHOIMJN2C3MOUDI.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/MHFOSU5YRZFJDKOM2C25LSBF7E.jpg?auth=4d6802683aa25320185d9085cb88d49cfe5bdbcb9bc804005552a454e72ed11c&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/25/libertad-tito-villalba-podria-regresar-a-la-huerta"
+      },
+      "firstSeenAt": "2026-12-25T08:07:16.887Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-25T18:58:15.016Z",
+      "updatedSlot": "tarde",
+      "score": 10.76
     },
     {
       "id": "ev-1qmppow",
@@ -312,7 +369,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.83
+      "score": 8.55
     },
     {
       "id": "ev-1q6qiqa",
@@ -354,49 +411,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.79
-    },
-    {
-      "id": "ev-0fgu493",
-      "title": "Santiago Arzamendia firmará contrato este lunes con Libertad",
-      "summary": "Libertad tiene acordada la incorporación de Santiago Arzamendia para la temporada 2027. El defensor paraguayo, de 28 años, regresará al fútbol local procedente de Estudiantes de La Plata, en condición de préstamo por un año. Libertad acuerda el fichaje de Santiago Arzamendia La información fue confirmada este jueves 24 y señala que la firma del vínculo se concretará el próximo lunes 28.",
-      "keyPoints": [
-        "Libertad tiene acordada la incorporación de Santiago Arzamendia para la temporada 2027.",
-        "El ex Cerro Porteño regresará al fútbol paraguayo tras su paso por Estudiantes de La Plata."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Hay fecha para la firma de contrato entre Santiago Arzamendia y Libertad",
-          "url": "https://elnacional.com.py/deportes/hay-fecha-firma-contrato-santiago-arzamendia-libertad-n117280",
-          "publishedAt": "2026-12-24T21:30:00.000Z",
-          "image": "https://statics.elnacional.com.py/2024/07/ad0b67202dd3c272a7f752df58b003cf.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Santiago Arzamendia firmará contrato este lunes con Libertad",
-          "url": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/24/santiago-arzamendia-firmara-contrato-este-lunes-con-libertad",
-          "publishedAt": "2026-12-24T21:18:13.000Z",
-          "image": "https://www.abc.com.py/resizer/FSncT6EcDf3qNp0IsW_1ZqyU8bA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZIP5EZIPE5FFHOIMJN2C3MOUDI.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/ZIP5EZIPE5FFHOIMJN2C3MOUDI.jpg?auth=232c04dda08391d487ef54c4b7d2716e216c6f625176906c398e7ff6912a0e97&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/24/santiago-arzamendia-firmara-contrato-este-lunes-con-libertad"
-      },
-      "firstSeenAt": "2026-12-25T08:07:16.887Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-25T08:07:16.887Z",
-      "updatedSlot": "manana",
-      "score": 8.49
+      "score": 8.51
     },
     {
       "id": "ev-0s6assr",
@@ -438,7 +453,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.32
+      "score": 8.04
     },
     {
       "id": "ev-085ab1t",
@@ -480,7 +495,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.26
+      "score": 8
     },
     {
       "id": "ev-0yn8ee9",
@@ -522,7 +537,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.24
+      "score": 8
     },
     {
       "id": "ev-0fb47ec",
@@ -564,7 +579,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 8.2
+      "score": 8
     },
     {
       "id": "ev-11x72fk",
@@ -648,7 +663,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T15:37:23.106Z",
       "updatedSlot": "tarde",
-      "score": 7.34
+      "score": 7.06
     },
     {
       "id": "ev-04b4onp",
@@ -706,7 +721,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T12:07:18.780Z",
       "updatedSlot": "manana",
-      "score": 6.01
+      "score": 5.73
     },
     {
       "id": "ev-08o9hk6",
@@ -748,7 +763,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.95
+      "score": 5.67
     },
     {
       "id": "ev-14cye5e",
@@ -790,49 +805,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.95
-    },
-    {
-      "id": "ev-1xxhyte",
-      "title": "El río rodea edificios históricos",
-      "summary": "La crecida del río Paraguay alcanzó el litoral del Palacio de López e ingresó al subsuelo de la Biblioteca del Congreso, donde se retiraron archivos, equipos e insumos para evitar daños. Los documentos históricos permanecen resguardados. Las aguas del río Paraguay ya alcanzaron el litoral del Palacio de López y la Biblioteca del Congreso Nacional.",
-      "keyPoints": [
-        "La crecida del río Paraguay alcanzó el litoral del Palacio de López e ingresó al subsuelo de la Biblioteca del Congreso, donde se retiraron archivos, equipos e insumos para evitar daños.",
-        "Las aguas del río Paraguay ya alcanzaron el litoral del Palacio de López y la Biblioteca del Congreso Nacional."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "El río rodea edificios históricos",
-          "url": "https://www.lanacion.com.py/ojo/2026/12/24/el-rio-rodea-edificios-historicos",
-          "publishedAt": "2026-12-25T00:33:14.000Z",
-          "image": "https://www.lanacion.com.py/resizer/kybrMnkG3HcJ2KqCkwY2iZgMWwI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RCKUKNYDSRCWBGZ3KLTTMTYPOY.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Río Paraguay ya avanzó al litoral del Palacio de López",
-          "url": "https://www.lanacion.com.py/politica/2026/12/24/rio-paraguay-ya-avanzo-al-litoral-del-palacio-de-lopez",
-          "publishedAt": "2026-12-24T15:25:11.000Z",
-          "image": "https://www.lanacion.com.py/resizer/EidfZlHvEhmmoJvN2WtbBQL3kAI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZGCQU7UURJERHAIZXYDAX6DSV4.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ZGCQU7UURJERHAIZXYDAX6DSV4.jpeg?auth=204d7f5f8365b9d92d6330a3b45d761e5b90984b8f38fbbc134a56862b028d27&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/24/rio-paraguay-ya-avanzo-al-litoral-del-palacio-de-lopez"
-      },
-      "firstSeenAt": "2026-12-25T08:07:16.887Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-25T08:07:16.887Z",
-      "updatedSlot": "manana",
-      "score": 5.74
+      "score": 5.67
     },
     {
       "id": "ev-13i317m",
@@ -874,7 +847,49 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.64
+      "score": 5.5
+    },
+    {
+      "id": "ev-1xxhyte",
+      "title": "El río rodea edificios históricos",
+      "summary": "La crecida del río Paraguay alcanzó el litoral del Palacio de López e ingresó al subsuelo de la Biblioteca del Congreso, donde se retiraron archivos, equipos e insumos para evitar daños. Los documentos históricos permanecen resguardados. Las aguas del río Paraguay ya alcanzaron el litoral del Palacio de López y la Biblioteca del Congreso Nacional.",
+      "keyPoints": [
+        "La crecida del río Paraguay alcanzó el litoral del Palacio de López e ingresó al subsuelo de la Biblioteca del Congreso, donde se retiraron archivos, equipos e insumos para evitar daños.",
+        "Las aguas del río Paraguay ya alcanzaron el litoral del Palacio de López y la Biblioteca del Congreso Nacional."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El río rodea edificios históricos",
+          "url": "https://www.lanacion.com.py/ojo/2026/12/24/el-rio-rodea-edificios-historicos",
+          "publishedAt": "2026-12-25T00:33:14.000Z",
+          "image": "https://www.lanacion.com.py/resizer/kybrMnkG3HcJ2KqCkwY2iZgMWwI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RCKUKNYDSRCWBGZ3KLTTMTYPOY.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Río Paraguay ya avanzó al litoral del Palacio de López",
+          "url": "https://www.lanacion.com.py/politica/2026/12/24/rio-paraguay-ya-avanzo-al-litoral-del-palacio-de-lopez",
+          "publishedAt": "2026-12-24T15:25:11.000Z",
+          "image": "https://www.lanacion.com.py/resizer/EidfZlHvEhmmoJvN2WtbBQL3kAI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZGCQU7UURJERHAIZXYDAX6DSV4.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ZGCQU7UURJERHAIZXYDAX6DSV4.jpeg?auth=204d7f5f8365b9d92d6330a3b45d761e5b90984b8f38fbbc134a56862b028d27&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/24/rio-paraguay-ya-avanzo-al-litoral-del-palacio-de-lopez"
+      },
+      "firstSeenAt": "2026-12-25T08:07:16.887Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-25T08:07:16.887Z",
+      "updatedSlot": "manana",
+      "score": 5.47
     },
     {
       "id": "ev-1kby6gf",
@@ -903,7 +918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.36
+      "score": 5.09
     },
     {
       "id": "ev-1tlxk27",
@@ -932,7 +947,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 5.02
     },
     {
       "id": "ev-05elwqw",
@@ -961,7 +976,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-1v150be",
@@ -990,7 +1005,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-1qz3wpm",
@@ -1019,7 +1034,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-1jji8rl",
@@ -1048,7 +1063,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-09qdoea",
@@ -1077,7 +1092,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-0l98qle",
@@ -1106,7 +1121,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-07q2lz0",
@@ -1135,7 +1150,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.28
+      "score": 5
     },
     {
       "id": "ev-10j5n5l",
@@ -1168,7 +1183,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 5.03
+      "score": 4.75
     },
     {
       "id": "ev-17ysiwl",
@@ -1197,7 +1212,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.98
+      "score": 4.7
     },
     {
       "id": "ev-0ykyrjw",
@@ -1230,7 +1245,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0en7h8i",
@@ -1263,7 +1278,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0h5fuxg",
@@ -1296,7 +1311,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0dxq1gc",
@@ -1329,7 +1344,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-12mesx6",
@@ -1362,7 +1377,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0oc2abz",
@@ -1395,7 +1410,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0nzr81i",
@@ -1428,7 +1443,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-08aqql9",
@@ -1461,7 +1476,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-11n7r6a",
@@ -1494,7 +1509,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-18ma0bg",
@@ -1527,7 +1542,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-084u0m8",
@@ -1560,7 +1575,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-09576ol",
@@ -1593,7 +1608,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.85
+      "score": 4.58
     },
     {
       "id": "ev-1jjbjg7",
@@ -1626,7 +1641,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.85
+      "score": 4.57
     },
     {
       "id": "ev-0ovueqk",
@@ -1659,7 +1674,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.84
+      "score": 4.56
     },
     {
       "id": "ev-0b8y894",
@@ -1688,7 +1703,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.71
+      "score": 4.43
     },
     {
       "id": "ev-1i7fkbk",
@@ -1721,7 +1736,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.59
+      "score": 4.32
     },
     {
       "id": "ev-0m46rg0",
@@ -1754,7 +1769,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.57
+      "score": 4.29
     },
     {
       "id": "ev-1u61x48",
@@ -1787,7 +1802,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.28
+      "score": 4
     },
     {
       "id": "ev-00d411y",
@@ -1820,7 +1835,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 4.21
+      "score": 4
     },
     {
       "id": "ev-1659il4",
@@ -1857,7 +1872,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 3.59
+      "score": 3.31
     },
     {
       "id": "ev-1lug6x9",
@@ -1899,7 +1914,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 3.12
+      "score": 2.84
     },
     {
       "id": "ev-002kyuv",
@@ -1937,7 +1952,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-25T08:07:16.887Z",
       "updatedSlot": "manana",
-      "score": 2.9
+      "score": 2.62
     }
   ],
   "runs": [
@@ -1961,6 +1976,13 @@
       "added": 0,
       "updated": 2,
       "candidates": 8
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-25T18:58:15.016Z",
+      "added": 0,
+      "updated": 2,
+      "candidates": 7
     }
   ]
 }
