@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T16:07:18.791Z",
+  "checkedAt": "2026-12-26T19:37:14.418Z",
   "timezone": "America/Asuncion",
   "sources": [
     {
@@ -15,10 +15,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-26T15:55:39.000Z",
-      "ms": 474,
+      "newestAt": "2026-12-26T19:27:46.000Z",
+      "ms": 497,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "lanacion",
@@ -33,10 +33,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-26T15:32:05.000Z",
-      "ms": 426,
+      "newestAt": "2026-12-26T19:30:00.000Z",
+      "ms": 360,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "ultimahora",
@@ -48,13 +48,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 163,
-      "freshItems": 84,
+      "items": 137,
+      "freshItems": 69,
       "undated": 0,
-      "newestAt": "2026-12-26T16:03:02.000Z",
-      "ms": 95357,
+      "newestAt": "2026-12-26T19:35:08.000Z",
+      "ms": 93468,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "elnacional",
@@ -67,12 +67,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 65,
-      "freshItems": 32,
+      "freshItems": 34,
       "undated": 0,
-      "newestAt": "2026-12-26T15:30:00.000Z",
-      "ms": 447,
+      "newestAt": "2026-12-26T19:00:00.000Z",
+      "ms": 317,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "adn",
@@ -82,15 +82,15 @@
       "url": "https://www.adndigital.com.py/feed/",
       "region": "Alto Paraná",
       "note": "",
-      "status": "error",
+      "status": "ok",
       "httpStatus": 200,
-      "items": 0,
-      "freshItems": 0,
+      "items": 10,
+      "freshItems": 10,
       "undated": 0,
-      "newestAt": null,
-      "ms": 427,
-      "error": "no parece un RSS",
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "newestAt": "2026-12-26T17:01:21.000Z",
+      "ms": 17533,
+      "error": null,
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "npy",
@@ -106,9 +106,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-24T15:34:06.000Z",
-      "ms": 669,
+      "ms": 583,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "telefuturo",
@@ -117,16 +117,16 @@
       "kind": "atom",
       "url": "https://www.telefuturo.com.py/index.atom",
       "region": "nacional",
-      "note": "Conecta bien pero no publicó notas en las últimas 24 h.",
-      "status": "quiet",
+      "note": "El feed devuelve notas antiguas; no se usa como información del día.",
+      "status": "stale",
       "httpStatus": 200,
-      "items": 45,
+      "items": 46,
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-24T18:18:26.000Z",
-      "ms": 1249,
+      "ms": 1165,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "vanguardia",
@@ -142,9 +142,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-12-22T17:01:27.000Z",
-      "ms": 10008,
+      "ms": 8065,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "hoy",
@@ -160,9 +160,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": null,
-      "ms": 903,
+      "ms": 893,
       "error": "HTTP 403",
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "ip",
@@ -178,9 +178,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-11-02T17:15:12.000Z",
-      "ms": 2041,
+      "ms": 3066,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     },
     {
       "id": "5dias",
@@ -193,12 +193,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 42,
-      "freshItems": 17,
+      "freshItems": 16,
       "undated": 0,
       "newestAt": "2026-12-26T11:50:00.000Z",
-      "ms": 24680,
+      "ms": 24190,
       "error": null,
-      "checkedAt": "2026-12-26T16:07:18.791Z"
+      "checkedAt": "2026-12-26T19:37:14.418Z"
     }
   ]
 }
