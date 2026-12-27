@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-27T12:07:17.940Z",
+  "generatedAt": "2026-12-27T15:15:10.703Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -22,6 +22,22 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Pilar se acerca al récord histórico y el río podría alcanzar los 9,90 metros en dos semanas",
+          "url": "https://elnacional.com.py/nacionales/pilar-acerca-record-historico-rio-podria-alcanzar-990-metros-dos-semanas-n117390",
+          "publishedAt": "2026-12-27T14:40:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3123b357767.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Las aguas del río Paraguay vuelven a romper su marca histórica al llegar a 9,17 m en Asunción",
+          "url": "https://www.lanacion.com.py/pais/2026/12/27/las-aguas-del-rio-paraguay-vuelven-a-romper-su-marca-historica-al-llegar-a-917-m-en-asuncion",
+          "publishedAt": "2026-12-27T13:02:35.000Z",
+          "image": "https://www.lanacion.com.py/resizer/TNeAjXUwp5QgT4YCb9Bd4CTdJw0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/D2DXDBBNY5CDPNBBVILDZS3RNQ.jpg"
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -86,9 +102,85 @@
       },
       "firstSeenAt": "2026-12-27T08:07:17.470Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-27T12:07:17.940Z",
-      "updatedSlot": "manana",
-      "score": 17.93
+      "updatedAt": "2026-12-27T15:15:10.703Z",
+      "updatedSlot": "tarde",
+      "score": 17.95
+    },
+    {
+      "id": "ev-0ul3cgl",
+      "title": "Meteorología emite aviso por tormentas en Asunción, Central y otros departamentos",
+      "summary": "L a DMH emitió este domingo 27 de diciembre un aviso meteorológico ante el avance de núcleos de inestabilidad sobre el territorio nacional. Según el reporte, hay celdas de tormentas continúan desarrollándose y mantienen una alta probabilidad de ocasionar fenómenos de tiempo severo de manera muy puntual en el transcurso de las próximas horas.",
+      "keyPoints": [
+        "L a DMH emitió este domingo 27 de diciembre un aviso meteorológico ante el avance de núcleos de inestabilidad sobre el territorio nacional.",
+        "El aviso fue emitido este sábado ante la intensificación de celdas de tormentas en la Región Oriental.",
+        "Poco antes de las 11:00 de este domingo, la Dirección de Meteorología e Hidrología emitió un nuevo boletín de alerta por posibles lluvias y tormentas importantes que podrían registrarse en gran parte de Paraguay durante la…",
+        "La advertencia contempla lluvias intensas, descargas eléctricas y ráfagas de viento moderadas a fuertes en distintas zonas del territorio nacional."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alerta de tormentas en Paraguay: serían 12 los departamentos afectados",
+          "url": "https://www.abc.com.py/clima/2026/12/27/alerta-de-tormentas-en-paraguay-serian-12-los-departamentos-afectados",
+          "publishedAt": "2026-12-27T14:37:07.000Z",
+          "image": "https://www.abc.com.py/resizer/iG1xioPADOnrwcbhV95eLRYHC54=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/TXXGCFQFKZHOTLMOF7T4RVOAO4.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Meteorología emite aviso por tormentas en Asunción, Central y otros departamentos",
+          "url": "https://www.abc.com.py/clima/2026/12/27/meteorologia-emite-aviso-por-tormentas-en-asuncion-central-y-otros-departamentos",
+          "publishedAt": "2026-12-27T12:39:21.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Meteorología alerta por tormentas y posibles fenómenos severos este domingo",
+          "url": "https://elnacional.com.py/nacionales/meteorologia-alerta-tormentas-posibles-fenomenos-severos-domingo-n117378",
+          "publishedAt": "2026-12-27T12:12:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/10/68e2a267c38e1.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Meteorología anuncia mucha lluvia para el último día del 2026",
+          "url": "https://www.lanacion.com.py/pais/2026/12/26/meteorologia-anuncia-mucha-lluvia-para-el-ultimo-dia-del-2026",
+          "publishedAt": "2026-12-26T22:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/nChUaGVTRYmsWXmIS27XBDUPOd8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AO67DTTY4BC4JPW3NXMYLZUNKE.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Meteorología advierte sobre tormentas y posible caída de granizos en nueve departamentos",
+          "url": "https://elnacional.com.py/nacionales/meteorologia-advierte-sobre-tormentas-posible-caida-granizos-nueve-departamentos-n117363",
+          "publishedAt": "2026-12-26T18:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/10/6ada05186b900.webp"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Anuncian tormentas para varios departamentos desde este sábado",
+          "url": "https://www.lanacion.com.py/pais/2026/12/26/anuncian-tormentas-para-varios-departamentos-desde-este-sabado",
+          "publishedAt": "2026-12-26T12:47:19.000Z",
+          "image": "https://www.lanacion.com.py/resizer/eSLextUQxxmsA_Pnf2LT9O0wiDo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/HLRPNSIXOVDGDLBERW3KRK5MIE.webp"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/TXXGCFQFKZHOTLMOF7T4RVOAO4.jpg?auth=8d820e24e9c6e64f67a5cb792a07ca9111fc245c0dbddb36451377e4b586382e&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/clima/2026/12/27/alerta-de-tormentas-en-paraguay-serian-12-los-departamentos-afectados"
+      },
+      "firstSeenAt": "2026-12-27T08:07:17.470Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-27T15:15:10.703Z",
+      "updatedSlot": "tarde",
+      "score": 14.95
     },
     {
       "id": "ev-0di3f37",
@@ -180,7 +272,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T12:07:17.940Z",
       "updatedSlot": "manana",
-      "score": 14.24
+      "score": 13.98
     },
     {
       "id": "ev-0vsfohp",
@@ -231,7 +323,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T12:07:17.940Z",
       "updatedSlot": "manana",
-      "score": 13.71
+      "score": 13.45
     },
     {
       "id": "ev-1vhjncg",
@@ -291,7 +383,57 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 11.38
+      "score": 11.12
+    },
+    {
+      "id": "ev-0smrq58",
+      "title": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI",
+      "summary": "El astronauta estadounidense Anil Menon y el canadiense Joshua Kutryk comenzaron la caminata a las 7:14 hora del este de EE. UU. (12:14 GMT), que se transmite en directo por la NASA y se espera que dure más de seis horas.",
+      "keyPoints": [
+        "El astronauta estadounidense Anil Menon y el canadiense Joshua Kutryk comenzaron la caminata a las 7:14 hora del este de EE.",
+        "Dos astronautas a bordo de la Estación Espacial Internacional volverán a salir del laboratorio orbital para continuar con la sustitución de una bomba de refrigeración averiada, en una caminata espacial el domingo que se transmitirá en…"
+      ],
+      "category": "tecnologia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI",
+          "url": "https://www.abc.com.py/ciencia/2026/12/27/la-nasa-inicia-una-segunda-caminata-espacial-para-reparar-una-averia-en-la-eei",
+          "publishedAt": "2026-12-27T14:35:15.000Z",
+          "image": "https://www.abc.com.py/resizer/8IhuewkPKhrHqRKSncsLKwC2f00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZKT4SWCRDFDU5ANL5QSENBRNWY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
+          "url": "https://www.abc.com.py/ciencia/2026/12/26/la-nasa-hara-este-domingo-la-segunda-caminata-espacial-para-reparar-una-averia-en-la-eei",
+          "publishedAt": "2026-12-26T22:15:13.000Z",
+          "image": "https://www.abc.com.py/resizer/8IhuewkPKhrHqRKSncsLKwC2f00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZKT4SWCRDFDU5ANL5QSENBRNWY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Astronautas de la EEI realizarán una segunda caminata espacial el domingo",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/26/astronautas-de-la-eei-realizaran-una-segunda-caminata-espacial-el-domingo",
+          "publishedAt": "2026-12-26T18:00:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/rgVwFe1pR4UONVVBZCIVzYlyqWQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VTQ6NOGTPVBIPJLHDNRQUG7T5E.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/VTQ6NOGTPVBIPJLHDNRQUG7T5E.jpg?auth=9c099caa499e2737d3fb87613d6981687bcb0b840e7e8863ce3664a15d3c8793&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/26/astronautas-de-la-eei-realizaran-una-segunda-caminata-espacial-el-domingo"
+      },
+      "firstSeenAt": "2026-12-27T08:07:17.470Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-27T15:15:10.703Z",
+      "updatedSlot": "tarde",
+      "score": 10.94
     },
     {
       "id": "ev-13dg2xr",
@@ -342,7 +484,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T12:07:17.940Z",
       "updatedSlot": "manana",
-      "score": 10.94
+      "score": 10.68
     },
     {
       "id": "ev-1a3u01x",
@@ -393,7 +535,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.98
     },
     {
       "id": "ev-05asfs8",
@@ -444,58 +586,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 10.24
-    },
-    {
-      "id": "ev-0ul3cgl",
-      "title": "Meteorología advierte sobre tormentas y posible caída de granizos en nueve departamentos",
-      "summary": "El aviso fue emitido este sábado ante la intensificación de celdas de tormentas en la Región Oriental. Se prevén lluvias, descargas eléctricas y ráfagas de viento moderadas a fuertes durante la tarde. Los primeros sistemas se formarían en el sur de la región Oriental, pero se prevé que las condiciones de inestabilidad se extiendan progresivamente a otras zonas del territorio nacional.",
-      "keyPoints": [
-        "El aviso fue emitido este sábado ante la intensificación de celdas de tormentas en la Región Oriental.",
-        "Los primeros sistemas se formarían en el sur de la región Oriental, pero se prevé que las condiciones de inestabilidad se extiendan progresivamente a otras zonas del territorio nacional.",
-        "El director de Meteorología, Eduardo Mingo, manifestó este sábado que el año 2026 puede despedirse con lluvias y tormentas eléctricas."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Meteorología anuncia mucha lluvia para el último día del 2026",
-          "url": "https://www.lanacion.com.py/pais/2026/12/26/meteorologia-anuncia-mucha-lluvia-para-el-ultimo-dia-del-2026",
-          "publishedAt": "2026-12-26T22:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/nChUaGVTRYmsWXmIS27XBDUPOd8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AO67DTTY4BC4JPW3NXMYLZUNKE.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Meteorología advierte sobre tormentas y posible caída de granizos en nueve departamentos",
-          "url": "https://elnacional.com.py/nacionales/meteorologia-advierte-sobre-tormentas-posible-caida-granizos-nueve-departamentos-n117363",
-          "publishedAt": "2026-12-26T18:20:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/10/6ada05186b900.webp"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Anuncian tormentas para varios departamentos desde este sábado",
-          "url": "https://www.lanacion.com.py/pais/2026/12/26/anuncian-tormentas-para-varios-departamentos-desde-este-sabado",
-          "publishedAt": "2026-12-26T12:47:19.000Z",
-          "image": "https://www.lanacion.com.py/resizer/eSLextUQxxmsA_Pnf2LT9O0wiDo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/HLRPNSIXOVDGDLBERW3KRK5MIE.webp"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/10/6ada05186b900.webp",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/meteorologia-advierte-sobre-tormentas-posible-caida-granizos-nueve-departamentos-n117363"
-      },
-      "firstSeenAt": "2026-12-27T08:07:17.470Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-27T08:07:17.470Z",
-      "updatedSlot": "manana",
-      "score": 9.86
+      "score": 9.98
     },
     {
       "id": "ev-0utclcl",
@@ -536,7 +627,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 9.57
+      "score": 9.31
     },
     {
       "id": "ev-1o51p43",
@@ -578,7 +669,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 9.26
+      "score": 9
     },
     {
       "id": "ev-0dq5j8i",
@@ -620,7 +711,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 9.25
+      "score": 8.99
     },
     {
       "id": "ev-0ib9wbu",
@@ -662,49 +753,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 9.05
-    },
-    {
-      "id": "ev-0smrq58",
-      "title": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
-      "summary": "La caminata, la número 103 del segmento estadounidense, comenzará a las 7:30 hora del este de EE.UU. (12:30 GMT) y será transmitida en directo desde las 6:00 (11:00 GMT), según informó el jueves la agencia espacial en un comunicado. Los trabajos comenzaron ese mismo jueves, 24 de diciembre, cuando Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, salieron de la estación para iniciar el reemplazo de una bomba de amoníaco averiada.",
-      "keyPoints": [
-        "La caminata, la número 103 del segmento estadounidense, comenzará a las 7:30 hora del este de EE.UU.",
-        "Dos astronautas a bordo de la Estación Espacial Internacional volverán a salir del laboratorio orbital para continuar con la sustitución de una bomba de refrigeración averiada, en una caminata espacial el domingo que se transmitirá en…"
-      ],
-      "category": "tecnologia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
-          "url": "https://www.abc.com.py/ciencia/2026/12/26/la-nasa-hara-este-domingo-la-segunda-caminata-espacial-para-reparar-una-averia-en-la-eei",
-          "publishedAt": "2026-12-26T22:15:13.000Z",
-          "image": "https://www.abc.com.py/resizer/8IhuewkPKhrHqRKSncsLKwC2f00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ZKT4SWCRDFDU5ANL5QSENBRNWY.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Astronautas de la EEI realizarán una segunda caminata espacial el domingo",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/26/astronautas-de-la-eei-realizaran-una-segunda-caminata-espacial-el-domingo",
-          "publishedAt": "2026-12-26T18:00:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/rgVwFe1pR4UONVVBZCIVzYlyqWQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/VTQ6NOGTPVBIPJLHDNRQUG7T5E.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/VTQ6NOGTPVBIPJLHDNRQUG7T5E.jpg?auth=9c099caa499e2737d3fb87613d6981687bcb0b840e7e8863ce3664a15d3c8793&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/26/astronautas-de-la-eei-realizaran-una-segunda-caminata-espacial-el-domingo"
-      },
-      "firstSeenAt": "2026-12-27T08:07:17.470Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-27T08:07:17.470Z",
-      "updatedSlot": "manana",
-      "score": 8.84
+      "score": 8.78
     },
     {
       "id": "ev-03qs4up",
@@ -746,7 +795,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 8.55
+      "score": 8.28
     },
     {
       "id": "ev-0n99ehb",
@@ -788,7 +837,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 8.47
+      "score": 8.21
     },
     {
       "id": "ev-1wh8n2v",
@@ -830,7 +879,74 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T12:07:17.940Z",
       "updatedSlot": "manana",
-      "score": 6.91
+      "score": 6.65
+    },
+    {
+      "id": "ev-1ho90t5",
+      "title": "Israel confirma haber atacado \"un almacén de armas\" de Hizbulá en el Líbano",
+      "summary": "Según el texto, el ataque se llevó a cabo tras detectarse actividad de Hizbulá en la zona y con el objetivo de impedir que la organización restablezca \"sus capacidades de producción de armas\". El lugar albergaba un lanzador y armas, según el Ejército.",
+      "keyPoints": [
+        "Según el texto, el ataque se llevó a cabo tras detectarse actividad de Hizbulá en la zona y con el objetivo de impedir que la organización restablezca \"sus capacidades de producción de armas\".",
+        "Aoun aseguró que el ataque israelí que anoche tuvo como objetivo la zona de Doha al Hoss y causó varias víctimas “es un acto condenable e inaceptable”, indicó este domingo en un comunicado la Presidencia libanesa.",
+        "\"A todas las personas presentes en el edificio marcado en rojo en el mapa adjunto y en los edificios adyacentes: se encuentran cerca de instalaciones de Hizbulá, que las FDI atacarán próximamente\", detalla el comunicado, que…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Israel confirma haber atacado \"un almacén de armas\" de Hizbulá en el Líbano",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/israel-confirma-haber-atacado-un-almacen-de-armas-de-hizbula-en-el-libano",
+          "publishedAt": "2026-12-27T14:00:12.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Presidente libanés denuncia una \"escalada peligrosa\" tras los últimos ataques israelíes",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/presidente-libanes-denuncia-una-escalada-peligrosa-tras-los-ultimos-ataques-israelies",
+          "publishedAt": "2026-12-27T09:25:07.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Israel ordena la evacuación forzosa antes de atacar un edificio en libanés Valle de Bekaa",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/israel-ordena-la-evacuacion-forzosa-antes-de-atacar-un-edificio-en-libanes-valle-de-bekaa",
+          "publishedAt": "2026-12-27T07:35:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Hizbulá levanta bloqueos en vía al aeropuerto de Beirut por muerte de uno de sus líderes",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/hizbula-levanta-bloqueos-en-via-al-aeropuerto-de-beirut-por-muerte-de-uno-de-sus-lideres",
+          "publishedAt": "2026-12-27T06:00:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Hizbulá confirma muerte del jefe de Estado Mayor, Bilal Abu Isa, en operativo de Israel",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/hizbula-confirma-muerte-del-jefe-de-estado-mayor-bilal-abu-isa-en-operativo-de-israel",
+          "publishedAt": "2026-12-27T04:50:11.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/VWGDKOPPA5BHHIU3VUGZ5PUGRY.jpg?auth=bb7a6de832c3608e8d23df7f0906915aa7e22aca52012923b45758746716a886&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/internacionales/2026/12/27/presidente-libanes-denuncia-una-escalada-peligrosa-tras-los-ultimos-ataques-israelies"
+      },
+      "firstSeenAt": "2026-12-27T08:07:17.470Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-27T15:15:10.703Z",
+      "updatedSlot": "tarde",
+      "score": 6.4
     },
     {
       "id": "ev-0ed9rdp",
@@ -872,63 +988,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.32
-    },
-    {
-      "id": "ev-1ho90t5",
-      "title": "Hizbulá confirma muerte del jefe de Estado Mayor, Bilal Abu Isa, en operativo de Israel",
-      "summary": "En un comunicado, la organización armada señaló que Abu Isa \"murió como mártir tras un cobarde ataque del régimen sionista contra la región de Doha al-Hos\". \"Fue uno de los comandantes que dedicó su vida a la resistencia y sentó las bases para la reconstrucción de las capacidades e instalaciones y el fortalecimiento de las capacidades de la resistencia tras las dos últimas guerras, para que la resistencia se mantuviera fuerte y capaz y defendiera la patria\" se aseguró en el texto de la organización libanesa.",
-      "keyPoints": [
-        "En un comunicado, la organización armada señaló que Abu Isa \"murió como mártir tras un cobarde ataque del régimen sionista contra la región de Doha al-Hos\".",
-        "Hizbulá confirmó en un comunicado que el jefe de su estado mayor, Mohamed Ali Sharaf, conocido como Bilal Abu Isa, murió en un ataque realizado por el Ejército de Israel en Monte Líbano.",
-        "\"A todas las personas presentes en el edificio marcado en rojo en el mapa adjunto y en los edificios adyacentes: se encuentran cerca de instalaciones de Hizbulá, que las FDI atacarán próximamente\", detalla el comunicado, que…",
-        "Aoun aseguró que el ataque israelí que anoche tuvo como objetivo la zona de Doha al Hoss y causó varias víctimas \"es un acto condenable e inaceptable\", indicó este domingo en un comunicado la Presidencia libanesa."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Presidente libanés denuncia una \"escalada peligrosa\" tras los últimos ataques israelíes",
-          "url": "https://www.abc.com.py/internacionales/2026/12/27/presidente-libanes-denuncia-una-escalada-peligrosa-tras-los-ultimos-ataques-israelies",
-          "publishedAt": "2026-12-27T09:25:07.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Israel ordena la evacuación forzosa antes de atacar un edificio en libanés Valle de Bekaa",
-          "url": "https://www.abc.com.py/internacionales/2026/12/27/israel-ordena-la-evacuacion-forzosa-antes-de-atacar-un-edificio-en-libanes-valle-de-bekaa",
-          "publishedAt": "2026-12-27T07:35:14.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Hizbulá levanta bloqueos en vía al aeropuerto de Beirut por muerte de uno de sus líderes",
-          "url": "https://www.abc.com.py/internacionales/2026/12/27/hizbula-levanta-bloqueos-en-via-al-aeropuerto-de-beirut-por-muerte-de-uno-de-sus-lideres",
-          "publishedAt": "2026-12-27T06:00:09.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Hizbulá confirma muerte del jefe de Estado Mayor, Bilal Abu Isa, en operativo de Israel",
-          "url": "https://www.abc.com.py/internacionales/2026/12/27/hizbula-confirma-muerte-del-jefe-de-estado-mayor-bilal-abu-isa-en-operativo-de-israel",
-          "publishedAt": "2026-12-27T04:50:11.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-27T08:07:17.470Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-27T12:07:17.940Z",
-      "updatedSlot": "manana",
-      "score": 6.27
+      "score": 6.06
     },
     {
       "id": "ev-1e8amh0",
@@ -970,7 +1030,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.98
     },
     {
       "id": "ev-1obohto",
@@ -1011,7 +1071,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.98
     },
     {
       "id": "ev-1rq0myv",
@@ -1053,7 +1113,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.98
     },
     {
       "id": "ev-00zt4qp",
@@ -1095,7 +1155,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.98
     },
     {
       "id": "ev-1rg18mp",
@@ -1137,7 +1197,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.98
     },
     {
       "id": "ev-05j0xgn",
@@ -1166,7 +1226,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.4
     },
     {
       "id": "ev-0s0c5dj",
@@ -1195,7 +1255,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.4
     },
     {
       "id": "ev-1oi1mzy",
@@ -1224,7 +1284,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.4
     },
     {
       "id": "ev-0laxqzs",
@@ -1253,7 +1313,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.31
     },
     {
       "id": "ev-04eya2y",
@@ -1282,7 +1342,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.31
     },
     {
       "id": "ev-1w4hq9q",
@@ -1311,7 +1371,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.31
     },
     {
       "id": "ev-0dj1jom",
@@ -1344,7 +1404,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-04rvzjg",
@@ -1373,7 +1433,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-0v8a9hj",
@@ -1406,7 +1466,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1tkjcos",
@@ -1439,7 +1499,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-05r0ywl",
@@ -1468,7 +1528,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-0svo9hz",
@@ -1501,7 +1561,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-08qkypm",
@@ -1534,7 +1594,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1fuxj80",
@@ -1567,7 +1627,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-0youfvu",
@@ -1600,7 +1660,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-09oljo6",
@@ -1633,7 +1693,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1v7x5px",
@@ -1666,7 +1726,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-0tuc8e0",
@@ -1699,7 +1759,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1qn7esa",
@@ -1732,7 +1792,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1jnktjh",
@@ -1765,7 +1825,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 5.06
     },
     {
       "id": "ev-1d9vful",
@@ -1798,7 +1858,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.98
     },
     {
       "id": "ev-1ifu6qs",
@@ -1831,7 +1891,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.98
     },
     {
       "id": "ev-0cd09km",
@@ -1864,7 +1924,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.98
     },
     {
       "id": "ev-01i6a8m",
@@ -1897,7 +1957,45 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.98
+    },
+    {
+      "id": "ev-1umf9ij",
+      "title": "Los saudíes atacan la capital del Yemen mientras se intensifican los combates en Taiz",
+      "summary": "En Saná, cuatro civiles y tres miembros de la Defensa Civil resultaron heridos en un bombardeo de la aviación saudí sobre un almacén de ropa en la calle Al Sitteen, en el distrito de Bani al Harith, informó la agencia de noticias Saba, controlada por los hutíes.",
+      "keyPoints": [
+        "En Saná, cuatro civiles y tres miembros de la Defensa Civil resultaron heridos en un bombardeo de la aviación saudí sobre un almacén de ropa en la calle Al Sitteen, en el distrito de Bani al…",
+        "Según informaron fuentes oficiales, la operación busca recuperar las posiciones perdidas en el monte Sabir, una estratégica cadena montañosa que domina Taiz, y extender las operaciones militares a la vecina provincia de Lahij, en un aparente…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Fuerzas gubernamentales del Yemen lanzan una contraofensiva para frenar a hutíes en Taiz",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/fuerzas-gubernamentales-del-yemen-lanzan-una-contraofensiva-para-frenar-a-huties-en-taiz",
+          "publishedAt": "2026-12-27T15:00:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Los saudíes atacan la capital del Yemen mientras se intensifican los combates en Taiz",
+          "url": "https://www.abc.com.py/internacionales/2026/12/27/los-saudies-atacan-la-capital-del-yemen-mientras-se-intensifican-los-combates-en-taiz",
+          "publishedAt": "2026-12-27T07:40:08.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-27T08:07:17.470Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-27T15:15:10.703Z",
+      "updatedSlot": "tarde",
+      "score": 4.48
     },
     {
       "id": "ev-1gdtqvd",
@@ -1926,36 +2024,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 3.16
-    },
-    {
-      "id": "ev-1umf9ij",
-      "title": "Los saudíes atacan la capital del Yemen mientras se intensifican los combates en Taiz",
-      "summary": "En Saná, cuatro civiles y tres miembros de la Defensa Civil resultaron heridos en un bombardeo de la aviación saudí sobre un almacén de ropa en la calle Al Sitteen, en el distrito de Bani al Harith, informó la agencia de noticias Saba, controlada por los hutíes.",
-      "keyPoints": [
-        "En Saná, cuatro civiles y tres miembros de la Defensa Civil resultaron heridos en un bombardeo de la aviación saudí sobre un almacén de ropa en la calle Al Sitteen, en el distrito de Bani al…"
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Los saudíes atacan la capital del Yemen mientras se intensifican los combates en Taiz",
-          "url": "https://www.abc.com.py/internacionales/2026/12/27/los-saudies-atacan-la-capital-del-yemen-mientras-se-intensifican-los-combates-en-taiz",
-          "publishedAt": "2026-12-27T07:40:08.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-27T08:07:17.470Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-27T08:07:17.470Z",
-      "updatedSlot": "manana",
-      "score": 3.13
+      "score": 2.9
     },
     {
       "id": "ev-19sf42b",
@@ -1984,7 +2053,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-27T08:07:17.470Z",
       "updatedSlot": "manana",
-      "score": 3.08
+      "score": 2.82
     }
   ],
   "runs": [
@@ -2000,6 +2069,13 @@
       "at": "2026-12-27T12:07:17.940Z",
       "added": 0,
       "updated": 6,
+      "candidates": 8
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-27T15:15:10.703Z",
+      "added": 0,
+      "updated": 5,
       "candidates": 8
     }
   ]
