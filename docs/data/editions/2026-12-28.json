@@ -1,20 +1,18 @@
 {
   "date": "2026-12-28",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-28T19:37:17.213Z",
+  "generatedAt": "2026-12-28T22:57:03.496Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-05ca7k5",
-      "title": "El río Paraguay llega a 9,17 metros y vuelve a superar su marca histórica en Asunción",
-      "summary": "El nivel del cauce aumentó otros tres centímetros este domingo, según el reporte de la ANNP. La nueva medición mantiene la preocupación por el avance de las aguas y sus efectos sobre las comunidades ribereñas. Este nuevo repunte confirma la proyección en ascenso del cauce y mantiene en alerta a las autoridades.",
+      "title": "Río Paraguay marca un nuevo récord tras alcanzar 9,23 metros",
+      "summary": "La constante crecida del río Paraguay registra una nueva medición histórica este lunes al alcanzar los 9,23 metros, cifra que representa un aumento de 3 centímetros con respecto a la última lectura de ayer domingo de 9,20 metros en el Puerto de Asunción.",
       "keyPoints": [
-        "El nivel del cauce aumentó otros tres centímetros este domingo, según el reporte de la ANNP.",
-        "Este nuevo repunte confirma la proyección en ascenso del cauce y mantiene en alerta a las autoridades.",
         "La constante crecida del río Paraguay registra una nueva medición histórica este lunes al alcanzar los 9,23 metros, cifra que representa un aumento de 3 centímetros con respecto a la última lectura de ayer domingo de…",
-        "Las aguas del río Tebicuary dan una tregua a los pobladores de Villa Florida , departamento de Misiones ."
+        "De esta forma la crecida se mantiene estable en comparación con el registro previo."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +20,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El río Paraguay da una tregua en Asunción y se mantiene en 9,23 metros en la última lectura",
+          "url": "https://www.lanacion.com.py/pais/2026/12/28/el-rio-paraguay-da-una-tregua-en-asuncion-y-se-mantiene-en-923-metros-en-la-ultima-lectura",
+          "publishedAt": "2026-12-28T22:25:51.000Z",
+          "image": "https://www.lanacion.com.py/resizer/o6TP1Cqh75uWkLA_kItV2ZwRii8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EAMOPHTD3BHHTFPMVHOHVMZNG4.jpeg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -136,15 +142,106 @@
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/7LAZRNZF7FAP3MWFCBAGNBN5DE.jpg?auth=4e11441bd7db6c53eb67edc759d4a6c3811eac23c3e73b389963180109c09e57&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/28/desesperacion-en-villa-oliva-estan-a-50-cm-de-desplazar-a-todos-los-pobladores-segun-intendente"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/JC37F3WOABH77NJI5SSEAGPAYE.jpeg?auth=0b29d15cf9876f9919625bf51a690ce29a351340fbd9fea742550d3706fb8012&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/28/rio-paraguay-marca-un-nuevo-record-tras-alcanzar-923-metros"
       },
       "firstSeenAt": "2026-12-28T08:07:17.453Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-28T16:07:17.904Z",
+      "updatedAt": "2026-12-28T22:57:03.496Z",
       "updatedSlot": "tarde",
-      "score": 20.63
+      "score": 20.96
+    },
+    {
+      "id": "ev-0mrn3ek",
+      "title": "Argentina habilita a buques paraguayos el uso del puerto de Formosa para asistir a Alberdi",
+      "summary": "La resolución autoriza el ingreso de dos buques paraguayos para evacuaciones y apoyo logístico en Alberdi hasta el 15 de enero. Foto: Gentileza En el marco de la evacuación preventiva de la ciudad de Alberdi, departamento de Ñeembucú, el patrullero P-01 Capitán Cabral de la Armada Paraguaya zarpó este lunes rumbo al puerto de Formosa, Argentina, con 45 compatriotas a bordo, integrantes de 12 familias que decidieron abandonar temporalmente sus hogares ante la amenaza de las inundaciones.",
+      "keyPoints": [
+        "La resolución autoriza el ingreso de dos buques paraguayos para evacuaciones y apoyo logístico en Alberdi hasta el 15 de enero.",
+        "En el marco de la evacuación preventiva de la ciudad de Alberdi, departamento de Ñeembucú, el patrullero P-01 Capitán Cabral de la Armada Paraguaya zarpó este lunes rumbo al puerto de Formosa, Argentina, con 45 compatriotas…",
+        "Las crecidas de los ríos Paraná y Paraguay provocan evacuaciones masivas y agravan la situación en Formosa, Chaco y Corrientes."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Armada Paraguaya traslada a 45 pobladores de Alberdi hacia Formosa en operativo humanitario",
+          "url": "https://www.lanacion.com.py/pais/2026/12/28/armada-paraguaya-traslada-a-45-pobladores-de-alberdi-hacia-formosa-en-operativo-humanitario",
+          "publishedAt": "2026-12-28T19:49:31.000Z",
+          "image": "https://www.lanacion.com.py/resizer/puPwqyoWI6tiNJcDCcBB1Sj61Ys=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NE6UAOY4MJFWZPYASGM6B3S5A4.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Inundaciones dejan 18.000 evacuados en Argentina y el río Paraguay supera los 10 metros en Formosa",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/28/inundaciones-dejan-18000-evacuados-en-argentina-y-el-rio-paraguay-supera-los-10-metros-en-formosa",
+          "publishedAt": "2026-12-28T13:27:47.000Z",
+          "image": "https://www.lanacion.com.py/resizer/v69e1-KtcjK1XG5A3DCxaR2JtRE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/D7FK4BOTMRHM3JRYR4YLMG5R44.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Alberdi: Argentina habilita el puerto de Formosa para evacuar a familias paraguayas",
+          "url": "https://elnacional.com.py/politica/alberdi-argentina-habilita-puerto-formosa-evacuar-familias-paraguayas-n117416",
+          "publishedAt": "2026-12-28T13:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b324c4d55d4d.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "El tiempo para la evacuación en Alberdi se cumplió y una mayoría de pobladores todavía no salió",
+          "url": "https://www.ultimahora.com/el-tiempo-para-la-evacuacion-en-alberdi-se-cumplio-y-una-mayoria-de-pobladores-todavia-no-salio",
+          "publishedAt": "2026-12-28T11:04:30.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Intensifican asistencia en Alberdi: ya son 1.200 familias trasladadas",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/intensifican-asistencia-en-alberdi-ya-son-1200-familias-trasladadas",
+          "publishedAt": "2026-12-28T03:05:03.000Z",
+          "image": "https://www.lanacion.com.py/resizer/gK_pS3MxJdcr_FWYFG5vxksP7eE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6K3TIW4BERGYFDTWCDWQ6EL73U.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Argentina habilita a buques paraguayos el uso del puerto de Formosa para asistir a Alberdi",
+          "url": "https://www.lanacion.com.py/politica/2026/12/27/argentina-habilita-a-buques-paraguayos-el-uso-del-puerto-de-formosa-para-asistir-a-alberdi",
+          "publishedAt": "2026-12-27T23:08:27.000Z",
+          "image": "https://www.lanacion.com.py/resizer/ysd45HYNQkIg12yTfjQaHVufvb4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PNMC3LVOSBDC3A5AOIDDLTSGEE.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Más de 1.200 familias dejan Alberdi ante el riesgo de inundación y aislamiento por la crecida",
+          "url": "https://www.lanacion.com.py/pais/2026/12/27/mas-de-1200-familias-dejan-alberdi-ante-el-riesgo-de-inundacion-y-aislamiento-por-la-crecida",
+          "publishedAt": "2026-12-27T21:28:07.000Z",
+          "image": "https://www.lanacion.com.py/resizer/CA86wkpULtYTPsJ40NogtWoMn-Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YIKQCS3EXZBYFEJFCDJTYAMIKM.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Crecida del río Paraguay amenaza con aislar a Alberdi y pone en alerta a sus pobladores",
+          "url": "https://www.lanacion.com.py/pais/2026/12/27/crecida-del-rio-paraguay-amenaza-con-aislar-a-alberdi-y-pone-en-alerta-a-sus-pobladores",
+          "publishedAt": "2026-12-27T19:26:32.000Z",
+          "image": "https://www.lanacion.com.py/resizer/axUmXvMg5Dwys1dKlNPo6D6ALUo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2CAAPJ4GQZDEVEGTUYNSYWRXAQ.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/PNMC3LVOSBDC3A5AOIDDLTSGEE.jpg?auth=bdc720c6a4aaa948c785db84cb9e443f6552eba6562c2500db5fe89eec0ae03f&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/27/argentina-habilita-a-buques-paraguayos-el-uso-del-puerto-de-formosa-para-asistir-a-alberdi"
+      },
+      "firstSeenAt": "2026-12-28T08:07:17.453Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-28T22:57:03.496Z",
+      "updatedSlot": "tarde",
+      "score": 14.74
     },
     {
       "id": "ev-1cmsnzi",
@@ -236,91 +333,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T12:07:19.296Z",
       "updatedSlot": "manana",
-      "score": 14.59
-    },
-    {
-      "id": "ev-0mrn3ek",
-      "title": "Alberdi: Argentina habilita el puerto de Formosa para evacuar a familias paraguayas",
-      "summary": "El permiso excepcional permite operar en aguas argentinas y utilizar el puerto de Formosa hasta el 15 de enero. Las embarcaciones podrán trasladar evacuados, víveres, combustible y equipos de asistencia. Más de 1.200 familias ya habían abandonado la ciudad hasta el domingo.",
-      "keyPoints": [
-        "El permiso excepcional permite operar en aguas argentinas y utilizar el puerto de Formosa hasta el 15 de enero.",
-        "La resolución autoriza el ingreso de dos buques paraguayos para evacuaciones y apoyo logístico en Alberdi hasta el 15 de enero.",
-        "Las crecidas de los ríos Paraná y Paraguay provocan evacuaciones masivas y agravan la situación en Formosa, Chaco y Corrientes.",
-        "Militares coordinan el traslado de los alberdeños; el Cañonero Paraguay también se halla en la zona para evacuar a las familias."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Inundaciones dejan 18.000 evacuados en Argentina y el río Paraguay supera los 10 metros en Formosa",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/28/inundaciones-dejan-18000-evacuados-en-argentina-y-el-rio-paraguay-supera-los-10-metros-en-formosa",
-          "publishedAt": "2026-12-28T13:27:47.000Z",
-          "image": "https://www.lanacion.com.py/resizer/v69e1-KtcjK1XG5A3DCxaR2JtRE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/D7FK4BOTMRHM3JRYR4YLMG5R44.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Alberdi: Argentina habilita el puerto de Formosa para evacuar a familias paraguayas",
-          "url": "https://elnacional.com.py/politica/alberdi-argentina-habilita-puerto-formosa-evacuar-familias-paraguayas-n117416",
-          "publishedAt": "2026-12-28T13:20:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b324c4d55d4d.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "El tiempo para la evacuación en Alberdi se cumplió y una mayoría de pobladores todavía no salió",
-          "url": "https://www.ultimahora.com/el-tiempo-para-la-evacuacion-en-alberdi-se-cumplio-y-una-mayoria-de-pobladores-todavia-no-salio",
-          "publishedAt": "2026-12-28T11:04:30.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Intensifican asistencia en Alberdi: ya son 1.200 familias trasladadas",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/intensifican-asistencia-en-alberdi-ya-son-1200-familias-trasladadas",
-          "publishedAt": "2026-12-28T03:05:03.000Z",
-          "image": "https://www.lanacion.com.py/resizer/gK_pS3MxJdcr_FWYFG5vxksP7eE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6K3TIW4BERGYFDTWCDWQ6EL73U.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Argentina habilita a buques paraguayos el uso del puerto de Formosa para asistir a Alberdi",
-          "url": "https://www.lanacion.com.py/politica/2026/12/27/argentina-habilita-a-buques-paraguayos-el-uso-del-puerto-de-formosa-para-asistir-a-alberdi",
-          "publishedAt": "2026-12-27T23:08:27.000Z",
-          "image": "https://www.lanacion.com.py/resizer/ysd45HYNQkIg12yTfjQaHVufvb4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/PNMC3LVOSBDC3A5AOIDDLTSGEE.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Más de 1.200 familias dejan Alberdi ante el riesgo de inundación y aislamiento por la crecida",
-          "url": "https://www.lanacion.com.py/pais/2026/12/27/mas-de-1200-familias-dejan-alberdi-ante-el-riesgo-de-inundacion-y-aislamiento-por-la-crecida",
-          "publishedAt": "2026-12-27T21:28:07.000Z",
-          "image": "https://www.lanacion.com.py/resizer/CA86wkpULtYTPsJ40NogtWoMn-Q=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YIKQCS3EXZBYFEJFCDJTYAMIKM.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Crecida del río Paraguay amenaza con aislar a Alberdi y pone en alerta a sus pobladores",
-          "url": "https://www.lanacion.com.py/pais/2026/12/27/crecida-del-rio-paraguay-amenaza-con-aislar-a-alberdi-y-pone-en-alerta-a-sus-pobladores",
-          "publishedAt": "2026-12-27T19:26:32.000Z",
-          "image": "https://www.lanacion.com.py/resizer/axUmXvMg5Dwys1dKlNPo6D6ALUo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2CAAPJ4GQZDEVEGTUYNSYWRXAQ.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b324c4d55d4d.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/alberdi-argentina-habilita-puerto-formosa-evacuar-familias-paraguayas-n117416"
-      },
-      "firstSeenAt": "2026-12-28T08:07:17.453Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-28T16:07:17.904Z",
-      "updatedSlot": "tarde",
-      "score": 14.49
+      "score": 14.32
     },
     {
       "id": "ev-02rh135",
@@ -388,7 +401,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 13.68
+      "score": 13.4
     },
     {
       "id": "ev-1xii3mi",
@@ -438,7 +451,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T16:07:17.904Z",
       "updatedSlot": "tarde",
-      "score": 13.53
+      "score": 13.25
     },
     {
       "id": "ev-0u1e30o",
@@ -488,7 +501,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T12:07:19.296Z",
       "updatedSlot": "manana",
-      "score": 10.16
+      "score": 9.89
     },
     {
       "id": "ev-0wjix2w",
@@ -539,7 +552,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 9.94
+      "score": 9.66
     },
     {
       "id": "ev-1sipuib",
@@ -590,7 +603,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 9.3
+      "score": 9.02
     },
     {
       "id": "ev-12rbfcq",
@@ -632,7 +645,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 8.48
+      "score": 8.2
     },
     {
       "id": "ev-0y9p818",
@@ -674,7 +687,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 8.38
+      "score": 8.1
     },
     {
       "id": "ev-0j416mg",
@@ -716,7 +729,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 8.21
+      "score": 8
     },
     {
       "id": "ev-1ec2qt1",
@@ -758,7 +771,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 8.15
+      "score": 8
     },
     {
       "id": "ev-1mlynm9",
@@ -851,7 +864,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 6.66
+      "score": 6.5
     },
     {
       "id": "ev-06ei2f1",
@@ -892,7 +905,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T12:07:19.296Z",
       "updatedSlot": "manana",
-      "score": 6.33
+      "score": 6.05
     },
     {
       "id": "ev-11d6j4c",
@@ -943,7 +956,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 6.22
+      "score": 6
     },
     {
       "id": "ev-1iux7c4",
@@ -995,112 +1008,6 @@
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
       "score": 6
-    },
-    {
-      "id": "ev-1yfx4wx",
-      "title": "Legisladores evalúan reformas para optimizar la administración pública y modernizar las instituciones del Estado",
-      "summary": "El órgano asesor realizó 12 reuniones y recibió 65 memorandos para estudiar proyectos sobre reformas y gestión pública. Foto: Gentileza Los legisladores evalúan los posibles cambios en la administración pública para actualizar las instituciones del Estado.",
-      "keyPoints": [
-        "El órgano asesor realizó 12 reuniones y recibió 65 memorandos para estudiar proyectos sobre reformas y gestión pública.",
-        "Los legisladores evalúan los posibles cambios en la administración pública para actualizar las instituciones del Estado."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Analizan reformas para modernizar el Estado",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/analizan-reformas-para-modernizar-el-estado",
-          "publishedAt": "2026-12-28T04:08:48.000Z",
-          "image": "https://www.lanacion.com.py/resizer/exiw2CRsiQ7bcHM4VrRgGHlKDAo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M7MSNEFSIVHANK4RGATCDGKZHI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Legisladores evalúan reformas para optimizar la administración pública y modernizar las instituciones del Estado",
-          "url": "https://www.lanacion.com.py/politica/2026/12/27/legisladores-evaluan-reformas-para-optimizar-la-administracion-publica-y-modernizar-las-instituciones-del-estado",
-          "publishedAt": "2026-12-27T17:23:36.000Z",
-          "image": "https://www.lanacion.com.py/resizer/0TBRvbE0_YIYtedOxxemBiZLM7s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FKT4TPDXXBHGLPTMVK2EWGZ2SY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/FKT4TPDXXBHGLPTMVK2EWGZ2SY.jpg?auth=feb3265a3923a5b3cec973767344c1ce6b0307563cff79933f763863da02f42f&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/27/legisladores-evaluan-reformas-para-optimizar-la-administracion-publica-y-modernizar-las-instituciones-del-estado"
-      },
-      "firstSeenAt": "2026-12-28T08:07:17.453Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-28T08:07:17.453Z",
-      "updatedSlot": "manana",
-      "score": 5.71
-    },
-    {
-      "id": "ev-0h1v0d2",
-      "title": "Hasina asegura que regresará a Bangladés a su llegada a la frontera con India",
-      "summary": "\"He decidido regresar a mi país\", dijo hoy Hasina a su llegada al paso fronterizo de Petrapol, donde añadió que no puede \"aceptar que estén matando a gente\" y que, si bien sabe que está condenada a muerte, \"se trata de acusaciones falsas\".",
-      "keyPoints": [
-        "\"He decidido regresar a mi país\", dijo hoy Hasina a su llegada al paso fronterizo de Petrapol, donde añadió que no puede \"aceptar que estén matando a gente\" y que, si bien sabe que está condenada…",
-        "\"En mi país, la gente ahora es muy pobre, no tiene comida.",
-        "El jefe de la comisaría de Kashiani, en el distrito bangladesí de Gopalganj (a unos 130 kilómetros de la frontera con India), Mir Sazedur Rahman, confirmó los dos fallecimientos y que otras once personas resultaron heridas…",
-        "\"China siempre ha defendido el principio de no injerencia en los asuntos internos de otros países."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Al menos 2 muertos y 11 heridos en Bangladés en enfrentamientos ante el regreso de Hasina",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/al-menos-2-muertos-y-11-heridos-en-banglades-en-enfrentamientos-ante-el-regreso-de-hasina",
-          "publishedAt": "2026-12-28T08:00:15.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "China confía en que Bangladés preserve su estabilidad ante el posible regreso de Hasina",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/china-confia-en-que-banglades-preserve-su-estabilidad-ante-el-posible-regreso-de-hasina",
-          "publishedAt": "2026-12-28T07:45:18.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "El primer ministro bangladesí convoca una reunión de emergencia ante el regreso de Hasina",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/el-primer-ministro-bangladesi-convoca-una-reunion-de-emergencia-ante-el-regreso-de-hasina",
-          "publishedAt": "2026-12-28T06:55:13.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Hasina asegura que regresará a Bangladés a su llegada a la frontera con India",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/hasina-asegura-que-regresara-a-banglades-a-su-llegada-a-la-frontera-con-india",
-          "publishedAt": "2026-12-28T06:50:10.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Simpatizantes de Hasina esperan su supuesta llegada en la frontera de India y Bangladés",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/simpatizantes-de-hasina-esperan-su-supuesta-llegada-en-la-frontera-de-india-y-banglades",
-          "publishedAt": "2026-12-28T03:50:12.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-28T08:07:17.453Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-28T08:07:17.453Z",
-      "updatedSlot": "manana",
-      "score": 5.53
     },
     {
       "id": "ev-1isgpvx",
@@ -1187,40 +1094,12 @@
       "score": 5.5
     },
     {
-      "id": "ev-0boaw5a",
-      "title": "Hambre Cero: Un solo proveedor acaparó cinco departamentos entre 2024 y 2025",
-      "summary": "Según un informe elaborado por el diputado Raúl Benítez, en varios departamentos la adjudicación de la provisión de alimentos, dentro del Programa Hambre Cero, benefició a un par de empresas que acapararon todos los contratos por millones de dólares. Entre 2024 y 2025, Canindeyú, Caazapá,…",
+      "id": "ev-1yfx4wx",
+      "title": "Legisladores evalúan reformas para optimizar la administración pública y modernizar las instituciones del Estado",
+      "summary": "El órgano asesor realizó 12 reuniones y recibió 65 memorandos para estudiar proyectos sobre reformas y gestión pública. Foto: Gentileza Los legisladores evalúan los posibles cambios en la administración pública para actualizar las instituciones del Estado.",
       "keyPoints": [
-        "Según un informe elaborado por el diputado Raúl Benítez, en varios departamentos la adjudicación de la provisión de alimentos, dentro del Programa Hambre Cero, benefició a un par de empresas que acapararon todos los contratos por…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Hambre Cero: Un solo proveedor acaparó cinco departamentos entre 2024 y 2025",
-          "url": "https://www.ultimahora.com/hambre-cero-un-solo-proveedor-acaparo-cinco-departamentos-entre-2024-y-2025",
-          "publishedAt": "2026-12-28T08:00:00.000Z",
-          "image": null
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-28T08:07:17.453Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-28T08:07:17.453Z",
-      "updatedSlot": "manana",
-      "score": 5.03
-    },
-    {
-      "id": "ev-0ng81vw",
-      "title": "Inundaciones desbordan la capacidad de respuesta y presionan los servicios básicos",
-      "summary": "Más de 45.000 familias fueron afectadas por las crecidas y más de 50.000 personas debieron ser evacuadas, según el último balance del Centro de Coordinación de Apoyo Militar. Mientras se multiplican los refugios y las tareas de asistencia, Concepción enfrenta dificultades en el abastecimiento de agua y debió aplicar cortes preventivos de electricidad.",
-      "keyPoints": [
-        "Más de 45.000 familias fueron afectadas por las crecidas y más de 50.000 personas debieron ser evacuadas, según el último balance del Centro de Coordinación de Apoyo Militar."
+        "El órgano asesor realizó 12 reuniones y recibió 65 memorandos para estudiar proyectos sobre reformas y gestión pública.",
+        "Los legisladores evalúan los posibles cambios en la administración pública para actualizar las instituciones del Estado."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -1229,24 +1108,96 @@
       "model": null,
       "sources": [
         {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Inundaciones desbordan la capacidad de respuesta y presionan los servicios básicos",
-          "url": "https://elnacional.com.py/nacionales/inundaciones-desbordan-capacidad-respuesta-presionan-servicios-basicos-n117393",
-          "publishedAt": "2026-12-28T08:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b2f9c14084ff.jpg"
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Analizan reformas para modernizar el Estado",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/analizan-reformas-para-modernizar-el-estado",
+          "publishedAt": "2026-12-28T04:08:48.000Z",
+          "image": "https://www.lanacion.com.py/resizer/exiw2CRsiQ7bcHM4VrRgGHlKDAo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M7MSNEFSIVHANK4RGATCDGKZHI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Legisladores evalúan reformas para optimizar la administración pública y modernizar las instituciones del Estado",
+          "url": "https://www.lanacion.com.py/politica/2026/12/27/legisladores-evaluan-reformas-para-optimizar-la-administracion-publica-y-modernizar-las-instituciones-del-estado",
+          "publishedAt": "2026-12-27T17:23:36.000Z",
+          "image": "https://www.lanacion.com.py/resizer/0TBRvbE0_YIYtedOxxemBiZLM7s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FKT4TPDXXBHGLPTMVK2EWGZ2SY.jpg"
         }
       ],
       "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b2f9c14084ff.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/inundaciones-desbordan-capacidad-respuesta-presionan-servicios-basicos-n117393"
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/FKT4TPDXXBHGLPTMVK2EWGZ2SY.jpg?auth=feb3265a3923a5b3cec973767344c1ce6b0307563cff79933f763863da02f42f&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/27/legisladores-evaluan-reformas-para-optimizar-la-administracion-publica-y-modernizar-las-instituciones-del-estado"
       },
       "firstSeenAt": "2026-12-28T08:07:17.453Z",
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 5.03
+      "score": 5.43
+    },
+    {
+      "id": "ev-0h1v0d2",
+      "title": "Hasina asegura que regresará a Bangladés a su llegada a la frontera con India",
+      "summary": "\"He decidido regresar a mi país\", dijo hoy Hasina a su llegada al paso fronterizo de Petrapol, donde añadió que no puede \"aceptar que estén matando a gente\" y que, si bien sabe que está condenada a muerte, \"se trata de acusaciones falsas\".",
+      "keyPoints": [
+        "\"He decidido regresar a mi país\", dijo hoy Hasina a su llegada al paso fronterizo de Petrapol, donde añadió que no puede \"aceptar que estén matando a gente\" y que, si bien sabe que está condenada…",
+        "\"En mi país, la gente ahora es muy pobre, no tiene comida.",
+        "El jefe de la comisaría de Kashiani, en el distrito bangladesí de Gopalganj (a unos 130 kilómetros de la frontera con India), Mir Sazedur Rahman, confirmó los dos fallecimientos y que otras once personas resultaron heridas…",
+        "\"China siempre ha defendido el principio de no injerencia en los asuntos internos de otros países."
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Al menos 2 muertos y 11 heridos en Bangladés en enfrentamientos ante el regreso de Hasina",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/al-menos-2-muertos-y-11-heridos-en-banglades-en-enfrentamientos-ante-el-regreso-de-hasina",
+          "publishedAt": "2026-12-28T08:00:15.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "China confía en que Bangladés preserve su estabilidad ante el posible regreso de Hasina",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/china-confia-en-que-banglades-preserve-su-estabilidad-ante-el-posible-regreso-de-hasina",
+          "publishedAt": "2026-12-28T07:45:18.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El primer ministro bangladesí convoca una reunión de emergencia ante el regreso de Hasina",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/el-primer-ministro-bangladesi-convoca-una-reunion-de-emergencia-ante-el-regreso-de-hasina",
+          "publishedAt": "2026-12-28T06:55:13.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Hasina asegura que regresará a Bangladés a su llegada a la frontera con India",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/hasina-asegura-que-regresara-a-banglades-a-su-llegada-a-la-frontera-con-india",
+          "publishedAt": "2026-12-28T06:50:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Simpatizantes de Hasina esperan su supuesta llegada en la frontera de India y Bangladés",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/simpatizantes-de-hasina-esperan-su-supuesta-llegada-en-la-frontera-de-india-y-banglades",
+          "publishedAt": "2026-12-28T03:50:12.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-28T08:07:17.453Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-28T08:07:17.453Z",
+      "updatedSlot": "manana",
+      "score": 5.25
     },
     {
       "id": "ev-02a8e4s",
@@ -1375,6 +1326,68 @@
       "score": 5
     },
     {
+      "id": "ev-0boaw5a",
+      "title": "Hambre Cero: Un solo proveedor acaparó cinco departamentos entre 2024 y 2025",
+      "summary": "Según un informe elaborado por el diputado Raúl Benítez, en varios departamentos la adjudicación de la provisión de alimentos, dentro del Programa Hambre Cero, benefició a un par de empresas que acapararon todos los contratos por millones de dólares. Entre 2024 y 2025, Canindeyú, Caazapá,…",
+      "keyPoints": [
+        "Según un informe elaborado por el diputado Raúl Benítez, en varios departamentos la adjudicación de la provisión de alimentos, dentro del Programa Hambre Cero, benefició a un par de empresas que acapararon todos los contratos por…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Hambre Cero: Un solo proveedor acaparó cinco departamentos entre 2024 y 2025",
+          "url": "https://www.ultimahora.com/hambre-cero-un-solo-proveedor-acaparo-cinco-departamentos-entre-2024-y-2025",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "image": null
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-28T08:07:17.453Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-28T08:07:17.453Z",
+      "updatedSlot": "manana",
+      "score": 4.75
+    },
+    {
+      "id": "ev-0ng81vw",
+      "title": "Inundaciones desbordan la capacidad de respuesta y presionan los servicios básicos",
+      "summary": "Más de 45.000 familias fueron afectadas por las crecidas y más de 50.000 personas debieron ser evacuadas, según el último balance del Centro de Coordinación de Apoyo Militar. Mientras se multiplican los refugios y las tareas de asistencia, Concepción enfrenta dificultades en el abastecimiento de agua y debió aplicar cortes preventivos de electricidad.",
+      "keyPoints": [
+        "Más de 45.000 familias fueron afectadas por las crecidas y más de 50.000 personas debieron ser evacuadas, según el último balance del Centro de Coordinación de Apoyo Militar."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Inundaciones desbordan la capacidad de respuesta y presionan los servicios básicos",
+          "url": "https://elnacional.com.py/nacionales/inundaciones-desbordan-capacidad-respuesta-presionan-servicios-basicos-n117393",
+          "publishedAt": "2026-12-28T08:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b2f9c14084ff.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b2f9c14084ff.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/inundaciones-desbordan-capacidad-respuesta-presionan-servicios-basicos-n117393"
+      },
+      "firstSeenAt": "2026-12-28T08:07:17.453Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-28T08:07:17.453Z",
+      "updatedSlot": "manana",
+      "score": 4.75
+    },
+    {
       "id": "ev-0nywhev",
       "title": "Vender por internet, un negocio que exige nuevas garantías",
       "summary": "El comercio electrónico cerraría el 2026 con operaciones por USD 2.950 millones, un crecimiento superior al 41 %. César Benítez, abogado especializado en litigios relacionados con el sector, analiza los desafíos legales que enfrentan las empresas ante la expansión de este mercado.",
@@ -1405,7 +1418,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.72
     },
     {
       "id": "ev-1eegu8c",
@@ -1434,7 +1447,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-1j0yysd",
@@ -1463,7 +1476,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-0vm4rti",
@@ -1492,7 +1505,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-1tz2e7x",
@@ -1521,7 +1534,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-084g61x",
@@ -1550,7 +1563,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-1qhwl5p",
@@ -1579,7 +1592,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-10ez07p",
@@ -1608,7 +1621,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.95
+      "score": 4.67
     },
     {
       "id": "ev-1p1coud",
@@ -1637,7 +1650,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.78
+      "score": 4.5
     },
     {
       "id": "ev-0iz208l",
@@ -1666,7 +1679,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.76
+      "score": 4.49
     },
     {
       "id": "ev-0rkff7a",
@@ -1695,7 +1708,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.76
+      "score": 4.48
     },
     {
       "id": "ev-017g9kt",
@@ -1724,7 +1737,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.76
+      "score": 4.48
     },
     {
       "id": "ev-06rxdpj",
@@ -1757,7 +1770,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.71
+      "score": 4.43
     },
     {
       "id": "ev-182ahp4",
@@ -1786,7 +1799,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.42
     },
     {
       "id": "ev-05j6cib",
@@ -1819,7 +1832,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.42
     },
     {
       "id": "ev-0gtdwzz",
@@ -1852,7 +1865,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.7
+      "score": 4.42
     },
     {
       "id": "ev-06cy7h1",
@@ -1881,7 +1894,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.53
+      "score": 4.25
     },
     {
       "id": "ev-0b1k0s9",
@@ -1914,7 +1927,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.53
+      "score": 4.25
     },
     {
       "id": "ev-0kwwfqr",
@@ -1943,7 +1956,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-28T08:07:17.453Z",
       "updatedSlot": "manana",
-      "score": 4.15
+      "score": 4
     },
     {
       "id": "ev-1ixc068",
@@ -2135,6 +2148,13 @@
       "added": 0,
       "updated": 0,
       "candidates": 4
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-28T22:57:03.496Z",
+      "added": 0,
+      "updated": 2,
+      "candidates": 2
     }
   ]
 }
