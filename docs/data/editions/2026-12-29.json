@@ -1,11 +1,85 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-29T12:07:26.886Z",
+  "generatedAt": "2026-12-29T16:07:20.921Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
+    {
+      "id": "ev-1x35xhx",
+      "title": "Tras meses de reclamos, mañana comienzan las obras en la avenida Santa Teresa",
+      "summary": "El MOPC intervendrá 3,5 kilómetros desde este miércoles 30 de diciembre, entre Mariscal López y Aviadores del Chaco. Los trabajos incluirán limpieza de canales, acondicionamiento de sectores críticos y pavimentación con hormigón y asfalto. El presidente de la Repú­blica Pedro Alliana anunció la reparación de un tramo de la Avenida Santa Teresa, que se encuentra muy dete­riorado tras las constantes precipitaciones registradas en Asunción.",
+      "keyPoints": [
+        "El MOPC intervendrá 3,5 kilómetros desde este miércoles 30 de diciembre, entre Mariscal López y Aviadores del Chaco.",
+        "El presidente de la Repú­blica Pedro Alliana anunció la reparación de un tramo de la Avenida Santa Teresa, que se encuentra muy dete­riorado tras las constantes precipitaciones registradas en Asunción."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Tras meses de reclamos, mañana comienzan las obras en la avenida Santa Teresa",
+          "url": "https://elnacional.com.py/nacionales/tras-meses-reclamos-manana-comienzan-obras-avenida-santa-teresa-n117473",
+          "publishedAt": "2026-12-29T14:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b33aa7e60257.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana anuncia reparación de la avenida Santa Teresa",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/alliana-anuncia-reparacion-de-la-avenida-santa-teresa",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/CEdQM1P9JrgyMKjnrfydSAlacT0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/S7OIC4AT2VCPRHZAEF33XNLOBU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Senador gestionó la reparación de la Avenida Pratt Gill",
+          "url": "https://www.lanacion.com.py/politica/2026/12/28/senador-gestiono-la-reparacion-de-la-avenida-pratt-gill",
+          "publishedAt": "2026-12-29T00:50:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/j_QSH_zp133lL9C7vV3d5hO9OPI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JRDBADXGONHZNBX5D5MXU5N6S4.jpeg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Video: Gobierno anuncia la reparación integral de la avenida Santa Teresa tras reclamos",
+          "url": "https://www.ultimahora.com/video-gobierno-anuncia-la-reparacion-integral-de-la-avenida-santa-teresa-tras-reclamos",
+          "publishedAt": "2026-12-29T00:10:51.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alliana anuncia la “reparación completa” de la avenida Santa Teresa",
+          "url": "https://www.abc.com.py/politica/2026/12/28/alliana-anuncia-la-reparacion-completa-de-la-avenida-santa-teresa",
+          "publishedAt": "2026-12-29T00:02:32.000Z",
+          "image": "https://www.abc.com.py/resizer/hJ9NnG90kye2GyTQtZ8i6UL6A3Q=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7SRCCCFWPJEVNHW5RF3LRB6M3M.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana comunica reparación de la Avenida Santa Teresa",
+          "url": "https://www.lanacion.com.py/politica/2026/12/28/alliana-comunica-reparacion-de-la-avenida-santa-teresa",
+          "publishedAt": "2026-12-28T21:48:30.000Z",
+          "image": "https://www.lanacion.com.py/resizer/KphKAPg6vMv68RboL-UDdf7jH1w=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CV5JID6TJJEXFF4FN7CUIIAYN4.png"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b33aa7e60257.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/tras-meses-reclamos-manana-comienzan-obras-avenida-santa-teresa-n117473"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 17.82
+    },
     {
       "id": "ev-1lxw9ys",
       "title": "El TSJE aprueba el cronograma electoral para elecciones de 2028",
@@ -72,7 +146,65 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 17.86
+      "score": 17.53
+    },
+    {
+      "id": "ev-1on8tjk",
+      "title": "Padre y madrastra de Miguel Vázquez suspenden indagatoria por presunta estafa",
+      "summary": "Los indagados por presunta estafa Víctor Hugo Vázquez y Gladys Lía Muniagurria , padre y madrastra del Miguel Vázquez , procesado y encarcelado por el vaciamiento de Ueno Bank ; solicitaron a través de su representante legal las copias de la carpeta de investigación fiscal.",
+      "keyPoints": [
+        "Los indagados por presunta estafa Víctor Hugo Vázquez y Gladys Lía Muniagurria , padre y madrastra del Miguel Vázquez , procesado y encarcelado por el vaciamiento de Ueno Bank ; solicitaron a través de su representante…",
+        "El padre y la madrastra del exdirectivo de Ueno Bank fueron convocados por la Fiscalía tras una denuncia por una inversión millonaria."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Padre y madrastra de Miguel Vázquez suspenden indagatoria por presunta estafa",
+          "url": "https://www.abc.com.py/nacionales/2026/12/29/padre-y-madrastra-de-miguel-vazquez-suspenden-indagatoria-por-presunta-estafa",
+          "publishedAt": "2026-12-29T14:45:04.000Z",
+          "image": "https://www.abc.com.py/resizer/2tlA8cbHUv9VGSxf48lpCcaMrtA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2JMTWH5C3NALHKKHVZWTWBNIMU.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Ueno: investigan a familiares de Miguel Vázquez por presunta estafa de G. 1.000 millones",
+          "url": "https://www.lanacion.com.py/judiciales/2026/12/29/caso-ueno-investigan-a-familiares-de-miguel-vazquez-por-presunta-estafa-de-g-1000-millones",
+          "publishedAt": "2026-12-29T12:41:40.000Z",
+          "image": "https://www.lanacion.com.py/resizer/0Qff81kmukov5bjVcVERLM0QVYM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OA5U7KE3GVGEDGR5WAHYOOCII4.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Investigan al padre y a la madrastra de Miguel Vázquez por presunta estafa de G. 1.000 millones",
+          "url": "https://www.ultimahora.com/investigan-al-padre-y-a-la-madrastra-de-miguel-vazquez-por-presunta-estafa-de-g-1-000-millones",
+          "publishedAt": "2026-12-29T01:58:01.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Fiscalía cita a padre y madrastra de Miguel Vázquez por presunta estafa",
+          "url": "https://www.abc.com.py/policiales/2026/12/28/fiscalia-cita-a-padre-y-madrastra-de-miguel-vazquez-por-presunta-estafa",
+          "publishedAt": "2026-12-29T00:32:57.000Z",
+          "image": "https://www.abc.com.py/resizer/kDD1V7EZD-liiHhPp0RNLu-cjgc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MNJURBCWQVEFRKFX3SYX755H4M.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/2JMTWH5C3NALHKKHVZWTWBNIMU.jpeg?auth=df94e80988c651628bb2c42c98fab41243b780b53236b84ed20886446d8915c5&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/29/padre-y-madrastra-de-miguel-vazquez-suspenden-indagatoria-por-presunta-estafa"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 14.89
     },
     {
       "id": "ev-19mnvlj",
@@ -172,17 +304,15 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 14.24
+      "score": 13.91
     },
     {
-      "id": "ev-1x35xhx",
-      "title": "Alliana anuncia reparación de la avenida Santa Teresa",
-      "summary": "El presidente de la Repú­blica Pedro Alliana anunció la reparación de un tramo de la Avenida Santa Teresa, que se encuentra muy dete­riorado tras las constantes precipitaciones registradas en Asunción. “En estos días estuvimos escuchando el reclamo de la ciudadanía .",
+      "id": "ev-1eubref",
+      "title": "En medio de tensión con Cuba, Barrios representa al país ante el “Escudo de las Américas” en EE.UU.",
+      "summary": "Atendiendo la grave crisis del país a consecuencia de las inundaciones, el presidente de la República, Pedro Alliana optó por ir al encuentro del “Escudo de las Américas” del que forman parte principalmente gobiernos de derecha de la región y que se realiza en los EE.UU., y en representación del país viajó el vicepresidente Antonio “Tony” Barrios .",
       "keyPoints": [
-        "El presidente de la Repú­blica Pedro Alliana anunció la reparación de un tramo de la Avenida Santa Teresa, que se encuentra muy dete­riorado tras las constantes precipitaciones registradas en Asunción.",
-        "“En estos días estuvimos escuchando el reclamo de la ciudadanía .",
-        "El presidente de la República, Pedro Alliana anunció la reparación de un tramo de la Avenida Santa Teresa, que se encuentra muy deteriorado tras las constantes precipitaciones registradas en Asunción.",
-        "El senador Dionisio Amarilla confirmó que tras una visita realizada con autoridades municipales y ministeriales, logró el compromiso de reparación a corto plazo de la Avenida Pratt Gill de la ciudad de Ñemby."
+        "Atendiendo la grave crisis del país a consecuencia de las inundaciones, el presidente de la República, Pedro Alliana optó por ir al encuentro del “Escudo de las Américas” del que forman parte principalmente gobiernos de derecha…",
+        "El presidente de Estados Unidos, Donald Trump, recibirá este martes 29 de diciembre a los líderes que conforman el Escudo de las Américas en su residencia privada de Mar-a-Lago, en Palm Beach, Florida."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -191,56 +321,48 @@
       "model": null,
       "sources": [
         {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alliana anuncia reparación de la avenida Santa Teresa",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/alliana-anuncia-reparacion-de-la-avenida-santa-teresa",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/CEdQM1P9JrgyMKjnrfydSAlacT0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/S7OIC4AT2VCPRHZAEF33XNLOBU.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Senador gestionó la reparación de la Avenida Pratt Gill",
-          "url": "https://www.lanacion.com.py/politica/2026/12/28/senador-gestiono-la-reparacion-de-la-avenida-pratt-gill",
-          "publishedAt": "2026-12-29T00:50:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/j_QSH_zp133lL9C7vV3d5hO9OPI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/JRDBADXGONHZNBX5D5MXU5N6S4.jpeg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Video: Gobierno anuncia la reparación integral de la avenida Santa Teresa tras reclamos",
-          "url": "https://www.ultimahora.com/video-gobierno-anuncia-la-reparacion-integral-de-la-avenida-santa-teresa-tras-reclamos",
-          "publishedAt": "2026-12-29T00:10:51.000Z",
-          "image": null
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "En medio de tensión con Cuba, Barrios representa al país ante el “Escudo de las Américas” en EE.UU.",
+          "url": "https://www.abc.com.py/politica/2026/12/29/en-medio-de-tension-con-cuba-barrios-representa-al-pais-ante-el-escudo-de-las-americas-en-eeuu",
+          "publishedAt": "2026-12-29T15:56:23.000Z",
+          "image": "https://www.abc.com.py/resizer/hxwZACER3riyAOTwg9lIi82IEfc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/UH4EBOOJR5G3LMDYCQJDCOF3XM.jpg"
         },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
-          "title": "Alliana anuncia la “reparación completa” de la avenida Santa Teresa",
-          "url": "https://www.abc.com.py/politica/2026/12/28/alliana-anuncia-la-reparacion-completa-de-la-avenida-santa-teresa",
-          "publishedAt": "2026-12-29T00:02:32.000Z",
-          "image": "https://www.abc.com.py/resizer/hJ9NnG90kye2GyTQtZ8i6UL6A3Q=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7SRCCCFWPJEVNHW5RF3LRB6M3M.jpg"
+          "title": "Fujimori reemplaza a su vicepresidente por canciller en reunión de Escudo de las Américas",
+          "url": "https://www.abc.com.py/internacionales/2026/12/28/fujimori-reemplaza-a-su-vicepresidente-por-canciller-en-reunion-de-escudo-de-las-americas",
+          "publishedAt": "2026-12-29T01:35:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Alliana comunica reparación de la Avenida Santa Teresa",
-          "url": "https://www.lanacion.com.py/politica/2026/12/28/alliana-comunica-reparacion-de-la-avenida-santa-teresa",
-          "publishedAt": "2026-12-28T21:48:30.000Z",
-          "image": "https://www.lanacion.com.py/resizer/KphKAPg6vMv68RboL-UDdf7jH1w=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/CV5JID6TJJEXFF4FN7CUIIAYN4.png"
+          "title": "Escudo de las Américas: Paraguay estará representado por el vicepresidente y el canciller",
+          "url": "https://www.lanacion.com.py/politica/2026/12/28/escudo-de-las-americas-paraguay-estara-representado-por-el-vicepresidente-y-el-canciller",
+          "publishedAt": "2026-12-29T00:00:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/D4nyrgFmK8ptX573w5LrOS8I4TY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BMXLTJQAQFCNZIP26LH7JVVI3Q.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Mulino y representantes de Costa Rica y Honduras irán a reunión del Escudo de las Américas",
+          "url": "https://www.abc.com.py/tecnologia/2026/12/28/mulino-y-representantes-de-costa-rica-y-honduras-iran-a-reunion-del-escudo-de-las-americas",
+          "publishedAt": "2026-12-28T23:40:09.000Z",
+          "image": "https://www.abc.com.py/resizer/QNEWxwJwVJqHUA92TGs2YlsxM6s=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7YALIVTKYJFS7CTBCT4YTIMKCI.jpg"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/S7OIC4AT2VCPRHZAEF33XNLOBU.jpg?auth=9be250eeb93729d7ecf696a02e24b1f91d39983c602cc7b88ffa90e9e42e7003&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/alliana-anuncia-reparacion-de-la-avenida-santa-teresa"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/UH4EBOOJR5G3LMDYCQJDCOF3XM.jpg?auth=aeca31672cec7c713b043a1f81fcad57fd83785b2903ad3e01f7eed307aad86b&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/politica/2026/12/29/en-medio-de-tension-con-cuba-barrios-representa-al-pais-ante-el-escudo-de-las-americas-en-eeuu"
       },
       "firstSeenAt": "2026-12-29T04:36:59.896Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-29T08:07:17.760Z",
-      "updatedSlot": "manana",
-      "score": 14.24
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 11.98
     },
     {
       "id": "ev-0tnc9ri",
@@ -300,7 +422,107 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 11.7
+      "score": 11.37
+    },
+    {
+      "id": "ev-1xtrbz1",
+      "title": "Qué dice la DNIT sobre la exoneración para camionetas de lujo de Grupo Vázquez",
+      "summary": "El director de la Dirección Nacional de Ingresos Tributarios (DNIT) , Óscar Orué , justificó la exoneración del arancel aduanero y del Impuesto al Valor Agregado (IVA) aplicada a dos vehículos de lujo importados por Grupo Vázquez , valuados en conjunto en US$ 315.714.",
+      "keyPoints": [
+        "El director de la Dirección Nacional de Ingresos Tributarios (DNIT) , Óscar Orué , justificó la exoneración del arancel aduanero y del Impuesto al Valor Agregado (IVA) aplicada a dos vehículos de lujo importados por Grupo…",
+        "La DNIT permitió importar dos vehículos, un Mercedes-Benz G580 y una Toyota Tacoma TRD Pro, sin pagar arancel ni IVA."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Contraloría cuestiona exoneración de impuestos a camionetas de lujo del Grupo Vázquez",
+          "url": "https://elnacional.com.py/politica/contraloria-cuestiona-exoneracion-impuestos-camionetas-lujo-grupo-vazquez-n117475",
+          "publishedAt": "2026-12-29T14:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6aeae6b9c1d4f.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Qué dice la DNIT sobre la exoneración para camionetas de lujo de Grupo Vázquez",
+          "url": "https://www.abc.com.py/politica/2026/12/29/que-dice-la-dnit-sobre-la-exoneracion-de-camionetas-de-lujo-de-grupo-vazquez",
+          "publishedAt": "2026-12-29T12:50:33.000Z",
+          "image": "https://www.abc.com.py/resizer/jm0EPZ9jxc_WQnbsOPfjjAoctWY=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/L6LFXJF42FHS5JZPCQRQRQQGTE.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "DNIT “liberó” de tributos a Vázquez para importar lujosas camionetas",
+          "url": "https://www.abc.com.py/politica/2026/12/29/dnit-libero-de-tributos-a-vazquez-para-importar-lujosas-camionetas",
+          "publishedAt": "2026-12-29T04:00:01.000Z",
+          "image": "https://www.abc.com.py/resizer/1_QZ4CbehpR7dCzilj56yimTXSU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/UHH23UDSQ5D7FISCHGPPHQNBLU.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/L6LFXJF42FHS5JZPCQRQRQQGTE.jpg?auth=0378dbff65d09955ffd55ef41290a2b3bd13fea316dcce0514f9ebb1142a6362&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/politica/2026/12/29/que-dice-la-dnit-sobre-la-exoneracion-de-camionetas-de-lujo-de-grupo-vazquez"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 10.85
+    },
+    {
+      "id": "ev-1uzxc9a",
+      "title": "Juez admite imputación contra Santiago Peña y cuatro militares por caso del polígrafo",
+      "summary": "El juez de Garantías José Agustín Delmás dio trámite a la imputación por presunta coacción y coacción grave, relacionada con las pruebas de polígrafo practicadas a la exfuncionaria de Mburuvicha Róga y sus familiares. Desde el Ejecutivo anunciaron que trabajan en una disposición para prohibir la utilización del polígrafo en el ámbito civil y en la Policía Nacional.",
+      "keyPoints": [
+        "El juez de Garantías José Agustín Delmás dio trámite a la imputación por presunta coacción y coacción grave, relacionada con las pruebas de polígrafo practicadas a la exfuncionaria de Mburuvicha Róga y sus familiares.",
+        "Desde el Ejecutivo anunciaron que trabajan en una disposición para prohibir la utilización del polígrafo en el ámbito civil y en la Policía Nacional."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Juez admite imputación contra Santiago Peña y cuatro militares por caso del polígrafo",
+          "url": "https://elnacional.com.py/politica/juez-admite-imputacion-santiago-pena-cuatro-militares-caso-poligrafo-n117471",
+          "publishedAt": "2026-12-29T12:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6afb4d8b72f94.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Procesan penalmente a Peña por caso polígrafo",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/procesan-penalmente-a-pena-por-caso-poligrafo",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/z7zXT0On-hQJGLfRTtQZ6zvZsPU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7DSLH4GPIRC2ZGY75DVCJSC6WU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Procesan penalmente a expresidente Peña por caso polígrafo en Mburuvicha Roga",
+          "url": "https://www.lanacion.com.py/politica/2026/12/28/procesan-penalmente-a-expresidente-pena-por-caso-poligrafo-en-mburuvicha-roga",
+          "publishedAt": "2026-12-28T14:53:58.000Z",
+          "image": "https://www.lanacion.com.py/resizer/PPm7bUuSBcKlTKAWyq8g-X1dcUA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7RQY2QAHO5D4JMNFZ7GY4I64VY.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/11/6afb4d8b72f94.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/juez-admite-imputacion-santiago-pena-cuatro-militares-caso-poligrafo-n117471"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 10.68
     },
     {
       "id": "ev-0ycrbnw",
@@ -351,7 +573,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 10.94
+      "score": 10.61
     },
     {
       "id": "ev-0xwsuu2",
@@ -402,7 +624,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 10.78
+      "score": 10.45
     },
     {
       "id": "ev-00v0sjk",
@@ -452,7 +674,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 10.67
+      "score": 10.34
     },
     {
       "id": "ev-0zenzyv",
@@ -503,49 +725,66 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 10.24
+      "score": 9.91
     },
     {
-      "id": "ev-1on8tjk",
-      "title": "Fiscalía cita a padre y madrastra de Miguel Vázquez por presunta estafa",
-      "summary": "La agente fiscal Verónica Valdez , de la Unidad Especializada en Delitos Económicos y Anticorrupción , convocó al padre y a la madrastra de Miguel Vázquez a prestar declaración indagatoria , este martes a las 09:00 . La citación se enmarca en una investigación por presunta estafa vinculada a un plan de inversión por G. 1.000 millones , según informó la Fiscalía.",
+      "id": "ev-00ali02",
+      "title": "Te presentamos a Max, el chow chow que le regalaron al papa León XIV",
+      "summary": "Un tierno cachorro de la raza chow chow de seis meses, llegó como obsequio anónimo para el papa León XIV y ahora alegra los jardines del Vaticano. El peludito llamado Max tiene seis meses y aunque “no es la mascota personal del Papa , ni el Santo Padre lo considera como tal”, según una publicación en redes de Vatican News, dicen que el perrito ya va ganando su espacio en el corazón de los habitantes del Palacio Apostólico del Vaticano.",
       "keyPoints": [
-        "La agente fiscal Verónica Valdez , de la Unidad Especializada en Delitos Económicos y Anticorrupción , convocó al padre y a la madrastra de Miguel Vázquez a prestar declaración indagatoria , este martes a las 09:00…",
-        "El Ministerio Público investiga al padre y a la madrastra del ex dueño de ueno bank, Miguel Vázquez, por un presunto hecho de estafa relacionado con un plan de inversión por un monto de G. 1.000…"
+        "Un tierno cachorro de la raza chow chow de seis meses, llegó como obsequio anónimo para el papa León XIV y ahora alegra los jardines del Vaticano.",
+        "El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con…",
+        "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos."
       ],
-      "category": "economia",
-      "scope": "paraguay",
+      "category": "cultura",
+      "scope": "internacional",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
         {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Investigan al padre y a la madrastra de Miguel Vázquez por presunta estafa de G. 1.000 millones",
-          "url": "https://www.ultimahora.com/investigan-al-padre-y-a-la-madrastra-de-miguel-vazquez-por-presunta-estafa-de-g-1-000-millones",
-          "publishedAt": "2026-12-29T01:58:01.000Z",
-          "image": null
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Te presentamos a Max, el chow chow que le regalaron al papa León XIV",
+          "url": "https://www.abc.com.py/gente/2026/12/29/te-presentamos-a-max-el-chow-chow-que-le-regalaron-al-papa-leon-xiv",
+          "publishedAt": "2026-12-29T12:45:43.000Z",
+          "image": "https://www.abc.com.py/resizer/XY41evkRH6a1xtmoKiCTj4HMJ2U=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/DM43JFY3AJHXVKWAVOTCO5LZ5Q.jpg"
         },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
-          "title": "Fiscalía cita a padre y madrastra de Miguel Vázquez por presunta estafa",
-          "url": "https://www.abc.com.py/policiales/2026/12/28/fiscalia-cita-a-padre-y-madrastra-de-miguel-vazquez-por-presunta-estafa",
-          "publishedAt": "2026-12-29T00:32:57.000Z",
-          "image": "https://www.abc.com.py/resizer/kDD1V7EZD-liiHhPp0RNLu-cjgc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MNJURBCWQVEFRKFX3SYX755H4M.jpg"
+          "title": "El Vaticano presenta a Max, el cachorro chow chow de toda \"la familia pontificia\"",
+          "url": "https://www.abc.com.py/internacionales/2026/12/29/el-vaticano-presenta-a-max-el-cachorro-chow-chow-de-toda-la-familia-pontificia",
+          "publishedAt": "2026-12-29T09:50:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paolo Celi, de la firma DDL, desde el papa León XIV hasta Paraguay",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paolo-celi-de-la-firma-ddl-desde-el-papa-leon-xiv-hasta-paraguay",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/MlNqNOr8V3ZFvQ__D4VsRwAG1kI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/K7DOFSKLOBHCJNEFCWBD5F5K6I.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro",
+          "publishedAt": "2026-12-28T23:15:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/h0fSmnWzZUwPWpmkz4_zL1JSvf8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G3AB4H35VDPZP3SCSGV34TUUU.png"
         }
       ],
       "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/MNJURBCWQVEFRKFX3SYX755H4M.jpg?auth=b1ebade1fde477bf7c722274d8c4d4dbf376d2c0f6157d232a64116b9e9a685d&width=1200",
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/DM43JFY3AJHXVKWAVOTCO5LZ5Q.jpg?auth=ea2e3d1c5654e2f1099323d11aa521816131c072247556dcee30e1e461b6b8a3&width=1200",
         "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/policiales/2026/12/28/fiscalia-cita-a-padre-y-madrastra-de-miguel-vazquez-por-presunta-estafa"
+        "articleUrl": "https://www.abc.com.py/gente/2026/12/29/te-presentamos-a-max-el-chow-chow-que-le-regalaron-al-papa-leon-xiv"
       },
       "firstSeenAt": "2026-12-29T04:36:59.896Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 9.15
+      "updatedAt": "2026-12-29T16:07:20.921Z",
+      "updatedSlot": "tarde",
+      "score": 9.22
     },
     {
       "id": "ev-096nxto",
@@ -637,7 +876,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T08:07:17.760Z",
       "updatedSlot": "manana",
-      "score": 9.12
+      "score": 8.79
     },
     {
       "id": "ev-1wwzbe0",
@@ -679,7 +918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.03
+      "score": 8.7
     },
     {
       "id": "ev-1c8y5so",
@@ -721,7 +960,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9
+      "score": 8.67
     },
     {
       "id": "ev-19cpz8i",
@@ -763,7 +1002,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.99
+      "score": 8.65
     },
     {
       "id": "ev-0g5uiqv",
@@ -805,7 +1044,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.98
+      "score": 8.64
     },
     {
       "id": "ev-0qxq30x",
@@ -847,7 +1086,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.93
+      "score": 8.6
     },
     {
       "id": "ev-1jho49x",
@@ -889,7 +1128,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.82
+      "score": 8.49
     },
     {
       "id": "ev-087i62h",
@@ -931,7 +1170,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.78
+      "score": 8.45
     },
     {
       "id": "ev-0ujslv3",
@@ -973,7 +1212,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.69
+      "score": 8.36
     },
     {
       "id": "ev-1fqx3li",
@@ -1015,7 +1254,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.68
+      "score": 8.35
     },
     {
       "id": "ev-02bwyi5",
@@ -1057,7 +1296,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.58
+      "score": 8.25
     },
     {
       "id": "ev-1m3l5gd",
@@ -1099,58 +1338,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.38
-    },
-    {
-      "id": "ev-00ali02",
-      "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
-      "summary": "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos. El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con el Nuncio Apostólico del Paraguay.",
-      "keyPoints": [
-        "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos.",
-        "El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con…",
-        "\"Max, un cachorro de chow chow de seis meses, llegó al Vaticano como un regalo para el papa León XIV de un donante que prefirió permanecer en el anonimato."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "El Vaticano presenta a Max, el cachorro chow chow de toda \"la familia pontificia\"",
-          "url": "https://www.abc.com.py/internacionales/2026/12/29/el-vaticano-presenta-a-max-el-cachorro-chow-chow-de-toda-la-familia-pontificia",
-          "publishedAt": "2026-12-29T09:50:09.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paolo Celi, de la firma DDL, desde el papa León XIV hasta Paraguay",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paolo-celi-de-la-firma-ddl-desde-el-papa-leon-xiv-hasta-paraguay",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/MlNqNOr8V3ZFvQ__D4VsRwAG1kI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/K7DOFSKLOBHCJNEFCWBD5F5K6I.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro",
-          "publishedAt": "2026-12-28T23:15:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/h0fSmnWzZUwPWpmkz4_zL1JSvf8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G3AB4H35VDPZP3SCSGV34TUUU.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/5G3AB4H35VDPZP3SCSGV34TUUU.png?auth=179bf6e38cdbbf3640076ec6d14c05d335b66121c6d96338c652b5d3e4475397&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T12:07:26.886Z",
-      "updatedSlot": "manana",
-      "score": 8.31
+      "score": 8.05
     },
     {
       "id": "ev-0bbhdor",
@@ -1192,58 +1380,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.23
-    },
-    {
-      "id": "ev-1eubref",
-      "title": "Fujimori reemplaza a su vicepresidente por canciller en reunión de Escudo de las Américas",
-      "summary": "La pasada semana, la mandataria peruana había anticipado que no asistiría a la invitación realizada por Trump debido a diversas emergencias causadas por lluvias en diferentes partes del país y anunció que en su representación participaría Galarreta. Sin embargo, ante el incremento de los desastres, como los deslizamientos de tierra que han dejado cortadas algunas de las principales carreteras del país, Fujimori informó que el primer ministro, encargado de gestionar la respuesta del Gobierno a estos eventos, tampoco viajaría a Estados Unidos.",
-      "keyPoints": [
-        "La pasada semana, la mandataria peruana había anticipado que no asistiría a la invitación realizada por Trump debido a diversas emergencias causadas por lluvias en diferentes partes del país y anunció que en su representación participaría…",
-        "El presidente de Estados Unidos, Donald Trump, recibirá este martes 29 de diciembre a los líderes que conforman el Escudo de las Américas en su residencia privada de Mar-a-Lago, en Palm Beach, Florida.",
-        "El Escudo de las Américas es una iniciativa multilateral de seguridad impulsada por Trump, que fue lanzada en marzo de este año y al que se han adherido 19 países."
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Fujimori reemplaza a su vicepresidente por canciller en reunión de Escudo de las Américas",
-          "url": "https://www.abc.com.py/internacionales/2026/12/28/fujimori-reemplaza-a-su-vicepresidente-por-canciller-en-reunion-de-escudo-de-las-americas",
-          "publishedAt": "2026-12-29T01:35:05.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Escudo de las Américas: Paraguay estará representado por el vicepresidente y el canciller",
-          "url": "https://www.lanacion.com.py/politica/2026/12/28/escudo-de-las-americas-paraguay-estara-representado-por-el-vicepresidente-y-el-canciller",
-          "publishedAt": "2026-12-29T00:00:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/D4nyrgFmK8ptX573w5LrOS8I4TY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BMXLTJQAQFCNZIP26LH7JVVI3Q.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Mulino y representantes de Costa Rica y Honduras irán a reunión del Escudo de las Américas",
-          "url": "https://www.abc.com.py/tecnologia/2026/12/28/mulino-y-representantes-de-costa-rica-y-honduras-iran-a-reunion-del-escudo-de-las-americas",
-          "publishedAt": "2026-12-28T23:40:09.000Z",
-          "image": "https://www.abc.com.py/resizer/QNEWxwJwVJqHUA92TGs2YlsxM6s=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7YALIVTKYJFS7CTBCT4YTIMKCI.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BMXLTJQAQFCNZIP26LH7JVVI3Q.jpg?auth=56924290222d7ac52aa98fcff10c0b4191b40bc6c8f49bde843f01a684eb31a7&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/28/escudo-de-las-americas-paraguay-estara-representado-por-el-vicepresidente-y-el-canciller"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 7.62
+      "score": 8
     },
     {
       "id": "ev-1n0v58t",
@@ -1294,7 +1431,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 7.49
+      "score": 7.16
     },
     {
       "id": "ev-14o2nar",
@@ -1332,7 +1469,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.61
+      "score": 6.28
     },
     {
       "id": "ev-1tq97nw",
@@ -1370,7 +1507,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.56
+      "score": 6.23
     },
     {
       "id": "ev-0dn8w7d",
@@ -1408,7 +1545,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T08:07:17.760Z",
       "updatedSlot": "manana",
-      "score": 6.39
+      "score": 6.06
     },
     {
       "id": "ev-0rlzcmd",
@@ -1450,7 +1587,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-1yq8mwx",
@@ -1492,49 +1629,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.24
-    },
-    {
-      "id": "ev-1uzxc9a",
-      "title": "Procesan penalmente a expresidente Peña por caso polígrafo en Mburuvicha Roga",
-      "summary": "El juez José Agustín Delmas admitió la imputación contra el expresidente Santiago Peña y cuatro militares por coacción y coacción grave en el caso del polígrafo en Mburuvicha Roga. Desde el Ejecutivo anunciaron que trabajan en una disposición para prohibir la utilización del polígrafo en el ámbito civil y en la Policía Nacional.",
-      "keyPoints": [
-        "El juez José Agustín Delmas admitió la imputación contra el expresidente Santiago Peña y cuatro militares por coacción y coacción grave en el caso del polígrafo en Mburuvicha Roga.",
-        "Desde el Ejecutivo anunciaron que trabajan en una disposición para prohibir la utilización del polígrafo en el ámbito civil y en la Policía Nacional."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Procesan penalmente a Peña por caso polígrafo",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/procesan-penalmente-a-pena-por-caso-poligrafo",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/z7zXT0On-hQJGLfRTtQZ6zvZsPU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7DSLH4GPIRC2ZGY75DVCJSC6WU.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Procesan penalmente a expresidente Peña por caso polígrafo en Mburuvicha Roga",
-          "url": "https://www.lanacion.com.py/politica/2026/12/28/procesan-penalmente-a-expresidente-pena-por-caso-poligrafo-en-mburuvicha-roga",
-          "publishedAt": "2026-12-28T14:53:58.000Z",
-          "image": "https://www.lanacion.com.py/resizer/PPm7bUuSBcKlTKAWyq8g-X1dcUA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7RQY2QAHO5D4JMNFZ7GY4I64VY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/7RQY2QAHO5D4JMNFZ7GY4I64VY.jpg?auth=7c67f376e6e02af9abad7b637ce07e238b1b9ae5b2976ee4e835fffdf4bb285d&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/28/procesan-penalmente-a-expresidente-pena-por-caso-poligrafo-en-mburuvicha-roga"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 6.24
+      "score": 5.91
     },
     {
       "id": "ev-07tvu2p",
@@ -1567,7 +1662,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0uwc4ll",
@@ -1600,7 +1695,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0ya1kv8",
@@ -1629,40 +1724,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.32
-    },
-    {
-      "id": "ev-1xtrbz1",
-      "title": "DNIT “liberó” de tributos a Vázquez para importar lujosas camionetas",
-      "summary": "La Dirección Nacional de Ingresos Tributarios (DNIT) exoneró de arancel aduanero y del Impuesto al Valor Agregado (IVA) a Grupo Vázquez SAE por la importación de dos vehículos de lujo, sin un dictamen técnico ni un acto administrativo que comprobara si le correspondía ese beneficio.",
-      "keyPoints": [
-        "La Dirección Nacional de Ingresos Tributarios (DNIT) exoneró de arancel aduanero y del Impuesto al Valor Agregado (IVA) a Grupo Vázquez SAE por la importación de dos vehículos de lujo, sin un dictamen técnico ni un…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "DNIT “liberó” de tributos a Vázquez para importar lujosas camionetas",
-          "url": "https://www.abc.com.py/politica/2026/12/29/dnit-libero-de-tributos-a-vazquez-para-importar-lujosas-camionetas",
-          "publishedAt": "2026-12-29T04:00:01.000Z",
-          "image": "https://www.abc.com.py/resizer/1_QZ4CbehpR7dCzilj56yimTXSU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/UHH23UDSQ5D7FISCHGPPHQNBLU.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/UHH23UDSQ5D7FISCHGPPHQNBLU.jpg?auth=ec6f6d6f7d0db1567b5cb0725fb59ed9bd7f6deba21e3f44dfae86a7b9f72539&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/politica/2026/12/29/dnit-libero-de-tributos-a-vazquez-para-importar-lujosas-camionetas"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-1pi0sgb",
@@ -1695,7 +1757,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.32
+      "score": 4.99
     },
     {
       "id": "ev-0nsnrgw",
@@ -1724,7 +1786,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.27
+      "score": 4.94
     },
     {
       "id": "ev-0gobprv",
@@ -1757,7 +1819,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-1x2l3g6",
@@ -1790,7 +1852,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-1vhtcnq",
@@ -1823,7 +1885,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0o8gku5",
@@ -1856,7 +1918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0127sdj",
@@ -1889,7 +1951,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-0qkwcis",
@@ -1918,7 +1980,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.1
+      "score": 4.77
     },
     {
       "id": "ev-1ml3vsu",
@@ -1951,7 +2013,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.06
+      "score": 4.73
     },
     {
       "id": "ev-0iq47l9",
@@ -1984,7 +2046,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.01
+      "score": 4.68
     },
     {
       "id": "ev-14lmks6",
@@ -2017,7 +2079,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.66
+      "score": 4.32
     },
     {
       "id": "ev-1vdnhdb",
@@ -2050,7 +2112,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.55
+      "score": 4.22
     },
     {
       "id": "ev-08ta1l6",
@@ -2083,7 +2145,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.55
+      "score": 4.21
     },
     {
       "id": "ev-0h83xfk",
@@ -2116,7 +2178,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.53
+      "score": 4.2
     },
     {
       "id": "ev-0ohsn1c",
@@ -2149,7 +2211,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.35
+      "score": 4.02
     }
   ],
   "runs": [
@@ -2173,6 +2235,13 @@
       "added": 0,
       "updated": 6,
       "candidates": 6
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-29T16:07:20.921Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 9
     }
   ]
 }
