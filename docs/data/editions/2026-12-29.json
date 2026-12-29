@@ -1,11 +1,79 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-29T08:07:17.760Z",
+  "generatedAt": "2026-12-29T12:07:26.886Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
+    {
+      "id": "ev-1lxw9ys",
+      "title": "El TSJE aprueba el cronograma electoral para elecciones de 2028",
+      "summary": "Las internas simultáneas de partidos, movimientos políticos y concertaciones serán el domingo 19 de diciembre de 2027. El Tribunal Superior de Justicia Electoral (TSJE), firmó la resolución 256/2026 por la cual establecieron las fechas para las Elecciones Nacionales y Departamentales fijando para el domingo 30 de abril de 2028.",
+      "keyPoints": [
+        "Las internas simultáneas de partidos, movimientos políticos y concertaciones serán el domingo 19 de diciembre de 2027.",
+        "El Tribunal Superior de Justicia Electoral (TSJE), firmó la resolución 256/2026 por la cual establecieron las fechas para las Elecciones Nacionales y Departamentales fijando para el domingo 30 de abril de 2028.",
+        "La carrera por la Presidencia de la República ya tiene fecha definida.",
+        "ASUNCIÓN- El camino hacia las elecciones generales de 2028 ya tiene fechas definidas."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Camino al 2028: el TSJE ya puso fecha a las elecciones y las internas",
+          "url": "https://www.adndigital.com.py/camino-al-2028-el-tsje-ya-puso-fecha-a-las-elecciones-y-las-internas",
+          "publishedAt": "2026-12-29T10:29:32.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "TSJE fija para el 30 de abril las elecciones generales de 2028",
+          "url": "https://elnacional.com.py/politica/tsje-fija-30-abril-elecciones-generales-2028-n117460",
+          "publishedAt": "2026-12-29T09:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/12/694e7c90e30cf.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El TSJE aprueba el cronograma electoral para elecciones de 2028",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/el-tsje-aprueba-el-cronograma-electoral-para-elecciones-de-2028",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/rI6LWPxvJLe3c-PaxpAlrFzLIGM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/COXBD45L5JCOBAKLA6TYA4MWU4.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "TSJE aprueba cronograma electoral: estas son las fechas",
+          "url": "https://www.abc.com.py/politica/2026/12/28/tsje-aprueba-cronograma-electoral-y-fija-elecciones-de-2028-para-el-30-de-abril",
+          "publishedAt": "2026-12-29T01:05:50.000Z",
+          "image": "https://www.abc.com.py/resizer/d_rBzRHT-e0n-8TgTkvkFZsy3og=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/O2MG7QXEQVCSJJI6QQTKQKSPQI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "TSJE establece cronograma electoral rumbo a las elecciones de 2028",
+          "url": "https://www.lanacion.com.py/politica/2026/12/28/tsje-establece-cronograma-electoral-rumbo-a-las-elecciones-de-2028",
+          "publishedAt": "2026-12-28T23:10:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/NBpRYJKoHH3H1Drhpe2B4KFO5_E=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RJPYF46Q2BGONMGV6ERQ7M6IAE.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/COXBD45L5JCOBAKLA6TYA4MWU4.jpg?auth=38293377ed6ed9721cc49e8c1ef8c5b7d4fdf446f17406ceccd29ec6b6c28787&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/el-tsje-aprueba-el-cronograma-electoral-para-elecciones-de-2028"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
+      "updatedSlot": "manana",
+      "score": 17.86
+    },
     {
       "id": "ev-19mnvlj",
       "title": "Reportan hundimiento de barcazas tras choque contra el puente Remanso",
@@ -104,7 +172,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 14.58
+      "score": 14.24
     },
     {
       "id": "ev-1x35xhx",
@@ -172,58 +240,219 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T08:07:17.760Z",
       "updatedSlot": "manana",
-      "score": 14.58
+      "score": 14.24
     },
     {
-      "id": "ev-1lxw9ys",
-      "title": "El TSJE aprueba el cronograma electoral para elecciones de 2028",
-      "summary": "Las internas simultáneas de partidos, movimientos políticos y concertaciones serán el domingo 19 de diciembre de 2027. El Tribunal Superior de Justicia Electoral (TSJE), firmó la resolución 256/2026 por la cual establecieron las fechas para las Elecciones Nacionales y Departamentales fijando para el domingo 30 de abril de 2028.",
+      "id": "ev-0tnc9ri",
+      "title": "Refuerzan Cateura: elevan cota a 65,50 metros la protección de la pileta de lixiviados",
+      "summary": "De esta forma el reservorio mantendrá un margen de seguridad de un metro y medio incluso si el cauce alcanza los 9,95 metros. Se busca evitar la fuga de líquidos lixiviados altamente contaminantes hacia el cauce del río. El nivel del agua se encuentra a aproximadamente un metro y medio de la pileta, en medio de la histórica crecida del río Paraguay.",
       "keyPoints": [
-        "Las internas simultáneas de partidos, movimientos políticos y concertaciones serán el domingo 19 de diciembre de 2027.",
-        "El Tribunal Superior de Justicia Electoral (TSJE), firmó la resolución 256/2026 por la cual establecieron las fechas para las Elecciones Nacionales y Departamentales fijando para el domingo 30 de abril de 2028.",
-        "El Tribunal Superior de Justicia Electoral (TSJE) oficializó la Resolución N.º 256/2026 , que aprueba el cronograma electoral rumbo a los comicios de 2028."
+        "De esta forma el reservorio mantendrá un margen de seguridad de un metro y medio incluso si el cauce alcanza los 9,95 metros.",
+        "Se busca evitar la fuga de líquidos lixiviados altamente contaminantes hacia el cauce del río.",
+        "El nivel del agua se encuentra a aproximadamente un metro y medio de la pileta, en medio de la histórica crecida del río Paraguay.",
+        "La histórica crecida del río Paraguay dejó apenas 1,79 metros de margen frente al muro que protege la pileta de lixiviados, según las mediciones del domingo."
       ],
-      "category": "politica",
+      "category": "pais",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
         {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Cateura, a un metro del desastre",
+          "url": "https://elnacional.com.py/nacionales/cateura-metro-desastre-n117458",
+          "publishedAt": "2026-12-29T08:33:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b33706b14650.png"
+        },
+        {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "El TSJE aprueba el cronograma electoral para elecciones de 2028",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/el-tsje-aprueba-el-cronograma-electoral-para-elecciones-de-2028",
+          "title": "Refuerzan Cateura: elevan muro que rodea la pileta",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/29/refuerzan-cateura-elevan-muro-que-rodea-la-pileta",
           "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/rI6LWPxvJLe3c-PaxpAlrFzLIGM=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/COXBD45L5JCOBAKLA6TYA4MWU4.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "TSJE aprueba cronograma electoral: estas son las fechas",
-          "url": "https://www.abc.com.py/politica/2026/12/28/tsje-aprueba-cronograma-electoral-y-fija-elecciones-de-2028-para-el-30-de-abril",
-          "publishedAt": "2026-12-29T01:05:50.000Z",
-          "image": "https://www.abc.com.py/resizer/d_rBzRHT-e0n-8TgTkvkFZsy3og=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/O2MG7QXEQVCSJJI6QQTKQKSPQI.jpg"
+          "image": "https://www.lanacion.com.py/resizer/KbY7VdOU9RV3iJDSQpC_3hY0YHc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7G3CW5A4EFHFJBW7Q4GPS4AIIE.jpg"
         },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "TSJE establece cronograma electoral rumbo a las elecciones de 2028",
-          "url": "https://www.lanacion.com.py/politica/2026/12/28/tsje-establece-cronograma-electoral-rumbo-a-las-elecciones-de-2028",
-          "publishedAt": "2026-12-28T23:10:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/NBpRYJKoHH3H1Drhpe2B4KFO5_E=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RJPYF46Q2BGONMGV6ERQ7M6IAE.jpeg"
+          "title": "Refuerzan Cateura: elevan cota a 65,50 metros la protección de la pileta de lixiviados",
+          "url": "https://www.lanacion.com.py/pais/2026/12/28/refuerzan-cateura-elevan-cota-a-6550-metros-la-proteccion-de-la-pileta-de-lixiviados",
+          "publishedAt": "2026-12-28T21:07:31.000Z",
+          "image": "https://www.lanacion.com.py/resizer/kAJDMNX0zY44Vn-lRF-1z-9nx_M=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/3JE5JK223JBD3BVKIMQ2EGTR6E.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Refuerzan dique en Cateura para evitar que el río alcance pileta de lixiviados",
+          "url": "https://elnacional.com.py/nacionales/refuerzan-dique-cateura-evitar-rio-alcance-pileta-lixiviados-n117433",
+          "publishedAt": "2026-12-28T20:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2024/08/9c323e7d515a90317e18d329da5fff29.png"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/COXBD45L5JCOBAKLA6TYA4MWU4.jpg?auth=38293377ed6ed9721cc49e8c1ef8c5b7d4fdf446f17406ceccd29ec6b6c28787&width=1200",
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/3JE5JK223JBD3BVKIMQ2EGTR6E.jpg?auth=b8da4964d8014bdcfce6b67bbb7ef38f93fb82574f17310b70fa4f37d7c573b7&width=1200",
         "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/el-tsje-aprueba-el-cronograma-electoral-para-elecciones-de-2028"
+        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/28/refuerzan-cateura-elevan-cota-a-6550-metros-la-proteccion-de-la-pileta-de-lixiviados"
       },
       "firstSeenAt": "2026-12-29T04:36:59.896Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
       "updatedSlot": "manana",
-      "score": 10.58
+      "score": 11.7
+    },
+    {
+      "id": "ev-0ycrbnw",
+      "title": "INC suspende temporalmente entrega de cemento en Villeta",
+      "summary": "La medida permitirá adecuar las instalaciones eléctricas, mecánicas y operativas que ya comenzaron a ser alcanzadas por la inundación. La INC suspenderá temporalmente las operaciones industriales en Villeta hasta el 5 de enero de 2027 para adecuar sus instalaciones ante el avance de la crecida del río Paraguay.",
+      "keyPoints": [
+        "La medida permitirá adecuar las instalaciones eléctricas, mecánicas y operativas que ya comenzaron a ser alcanzadas por la inundación.",
+        "La INC suspenderá temporalmente las operaciones industriales en Villeta hasta el 5 de enero de 2027 para adecuar sus instalaciones ante el avance de la crecida del río Paraguay.",
+        "La crecida del río Paraguay obligó a la Industria Nacional del Cemento (INC) a suspender temporalmente la producción y los despachos en su planta industrial de Villeta."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Planta de Villeta dejará de despachar unas 200.000 bolsas de cemento por inundación",
+          "url": "https://www.ultimahora.com/planta-de-villeta-dejara-de-despachar-unas-200-000-bolsas-de-cemento-por-inundacion",
+          "publishedAt": "2026-12-29T11:26:32.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "INC suspende temporalmente entrega de cemento en Villeta",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/inc-suspende-temporalmente-entrega-de-cemento-en-villeta",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/3CBjxckkcLnlJnvOBgXopJ8oJ48=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FRXHS7S6UZH7FB54IKAICPCYTI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "INC suspende temporalmente la entrega de cemento en Villeta por crecida del río Paraguay",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/28/inc-suspende-temporalmente-la-entrega-de-cemento-en-villeta-por-crecida-del-rio-paraguay",
+          "publishedAt": "2026-12-28T22:45:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/YEQm0NLTH2qtd5C2hHBM1Un6VNU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2X7JEDLRYRF4PNOADHIVXZML5Y.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/FRXHS7S6UZH7FB54IKAICPCYTI.jpg?auth=11761ba760659afb570d2b8a11c88a9695bbe45249a37128bb7dd1ce078e1807&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/inc-suspende-temporalmente-entrega-de-cemento-en-villeta"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
+      "updatedSlot": "manana",
+      "score": 10.94
+    },
+    {
+      "id": "ev-0xwsuu2",
+      "title": "Pérdidas frutihortícolas superan los G. 7.000 millones por trabas en la frontera",
+      "summary": "Comerciantes denuncian que los camiones con productos perecederos permanecen varados en el cruce Posadas-Encarnación desde el jueves. Advierten que las demoras deterioran las mercaderías, amenazan con encarecer los alimentos y podrían provocar faltantes antes de fin de año. La demora en el ingreso de productos frutihortícolas por el paso fronterizo Posadas-Encarnación ya genera pérdidas millonarias para los importadores, quienes advierten que la situación podría derivar en desabastecimiento y nuevas subas de precios si no se encuentra una solución inmediata.",
+      "keyPoints": [
+        "Comerciantes denuncian que los camiones con productos perecederos permanecen varados en el cruce Posadas-Encarnación desde el jueves.",
+        "La demora en el ingreso de productos frutihortícolas por el paso fronterizo Posadas-Encarnación ya genera pérdidas millonarias para los importadores, quienes advierten que la situación podría derivar en desabastecimiento y nuevas subas de precios si no…",
+        "Reclamaron una solución urgente y dieron un plazo de 24 horas para normalizar el ingreso de productos perecederos."
+      ],
+      "category": "economia",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Pérdidas frutihortícolas superan los G. 7.000 millones por trabas en la frontera",
+          "url": "https://elnacional.com.py/economia/perdidas-frutihorticolas-superan-g-7000-millones-trabas-frontera-n117424",
+          "publishedAt": "2026-12-29T09:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b325c01c3f3a.png"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Trabas fronterizas: advierten sobre las pérdidas millonarias",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/trabas-fronterizas-advierten-sobre-las-perdidas-millonarias",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/G8oIGhU0DAl-4A_EOn8e2uHaEk4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZBLHNQGLMJGWLFFFVKWMDJEA3Y.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Comerciantes frutihortícolas cuantifican pérdidas de G. 10.000 millones por demoras en el ingreso de cargas",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/28/comerciantes-frutihorticolas-cuantifican-perdidas-de-g-10000-millones-por-demoras-en-el-ingreso-de-cargas",
+          "publishedAt": "2026-12-28T18:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/JbTcVpovN1NjCKvNsH4upsthS9o=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QZTT3XGXMFEZZEJRIGEWBOY46I.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b325c01c3f3a.png",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/economia/perdidas-frutihorticolas-superan-g-7000-millones-trabas-frontera-n117424"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
+      "updatedSlot": "manana",
+      "score": 10.78
+    },
+    {
+      "id": "ev-00v0sjk",
+      "title": "Diario ABC Color: Resumen de los títulos principales del 29 de Diciembre de 2026",
+      "summary": "Spotify: Apple Podcast: ingrese aquí . Soundcloud: ABC Cardinal 730 AM · 29 12 2026 Madrugada Abc Titulares de Abc Edición Impresa: aquí . LN",
+      "keyPoints": [
+        "Spotify: Apple Podcast: ingrese aquí .",
+        "LN"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Diario ABC Color: Resumen de los títulos principales del 29 de Diciembre de 2026",
+          "url": "https://www.abc.com.py/podcast-radio-abc-cardinal-730-am/2026/12/29/diario-abc-color-resumen-de-los-titulos-principales-del-29-de-diciembre-de-2026",
+          "publishedAt": "2026-12-29T08:10:57.000Z",
+          "image": "https://www.abc.com.py/resizer/qxwEpws6kAsJfFsfaPYJAr1QuyA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/DESUDTW47VEPZHURH6IIVBEZ6M.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Edición impresa, 29 de diciembre de 2026",
+          "url": "https://www.lanacion.com.py/tapa/2026/12/29/edicion-impresa-29-de-diciembre-de-2026",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/UI_tDJNBixt1nxPw5PE3DO2o8T0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EZY5DZXLENDDJPECULDRIQM4RY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 28 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/28/ln-pm-edicion-del-28-de-diciembre",
+          "publishedAt": "2026-12-28T15:12:34.000Z",
+          "image": "https://www.lanacion.com.py/resizer/IeNlcpvhdpH753aFYrGMHtb-di8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I7KPQQPVNBH2RN7LXEYIO5FDL4.jpeg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/DESUDTW47VEPZHURH6IIVBEZ6M.jpeg?auth=129a4735c20fc648feb3931eda4528bb38700de1543a7fcd6d2c2eec96e23a22&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/podcast-radio-abc-cardinal-730-am/2026/12/29/diario-abc-color-resumen-de-los-titulos-principales-del-29-de-diciembre-de-2026"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
+      "updatedSlot": "manana",
+      "score": 10.67
     },
     {
       "id": "ev-0zenzyv",
@@ -274,58 +503,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 10.58
-    },
-    {
-      "id": "ev-0tnc9ri",
-      "title": "Refuerzan Cateura: elevan cota a 65,50 metros la protección de la pileta de lixiviados",
-      "summary": "De esta forma el reservorio mantendrá un margen de seguridad de un metro y medio incluso si el cauce alcanza los 9,95 metros. Se busca evitar la fuga de líquidos lixiviados altamente contaminantes hacia el cauce del río. El nivel del agua se encuentra a aproximadamente un metro y medio de la pileta, en medio de la histórica crecida del río Paraguay.",
-      "keyPoints": [
-        "De esta forma el reservorio mantendrá un margen de seguridad de un metro y medio incluso si el cauce alcanza los 9,95 metros.",
-        "Se busca evitar la fuga de líquidos lixiviados altamente contaminantes hacia el cauce del río.",
-        "El nivel del agua se encuentra a aproximadamente un metro y medio de la pileta, en medio de la histórica crecida del río Paraguay."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Refuerzan Cateura: elevan muro que rodea la pileta",
-          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/29/refuerzan-cateura-elevan-muro-que-rodea-la-pileta",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/KbY7VdOU9RV3iJDSQpC_3hY0YHc=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/7G3CW5A4EFHFJBW7Q4GPS4AIIE.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Refuerzan Cateura: elevan cota a 65,50 metros la protección de la pileta de lixiviados",
-          "url": "https://www.lanacion.com.py/pais/2026/12/28/refuerzan-cateura-elevan-cota-a-6550-metros-la-proteccion-de-la-pileta-de-lixiviados",
-          "publishedAt": "2026-12-28T21:07:31.000Z",
-          "image": "https://www.lanacion.com.py/resizer/kAJDMNX0zY44Vn-lRF-1z-9nx_M=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/3JE5JK223JBD3BVKIMQ2EGTR6E.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Refuerzan dique en Cateura para evitar que el río alcance pileta de lixiviados",
-          "url": "https://elnacional.com.py/nacionales/refuerzan-dique-cateura-evitar-rio-alcance-pileta-lixiviados-n117433",
-          "publishedAt": "2026-12-28T20:30:00.000Z",
-          "image": "https://statics.elnacional.com.py/2024/08/9c323e7d515a90317e18d329da5fff29.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/3JE5JK223JBD3BVKIMQ2EGTR6E.jpg?auth=b8da4964d8014bdcfce6b67bbb7ef38f93fb82574f17310b70fa4f37d7c573b7&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2026/12/28/refuerzan-cateura-elevan-cota-a-6550-metros-la-proteccion-de-la-pileta-de-lixiviados"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 10.58
+      "score": 10.24
     },
     {
       "id": "ev-1on8tjk",
@@ -367,7 +545,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.49
+      "score": 9.15
     },
     {
       "id": "ev-096nxto",
@@ -459,7 +637,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T08:07:17.760Z",
       "updatedSlot": "manana",
-      "score": 9.46
+      "score": 9.12
     },
     {
       "id": "ev-1wwzbe0",
@@ -501,7 +679,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.37
+      "score": 9.03
     },
     {
       "id": "ev-1c8y5so",
@@ -543,7 +721,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.34
+      "score": 9
     },
     {
       "id": "ev-19cpz8i",
@@ -585,7 +763,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.32
+      "score": 8.99
     },
     {
       "id": "ev-0g5uiqv",
@@ -627,7 +805,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.31
+      "score": 8.98
     },
     {
       "id": "ev-0qxq30x",
@@ -669,7 +847,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.26
+      "score": 8.93
     },
     {
       "id": "ev-1jho49x",
@@ -711,7 +889,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.16
+      "score": 8.82
     },
     {
       "id": "ev-087i62h",
@@ -753,7 +931,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.12
+      "score": 8.78
     },
     {
       "id": "ev-0ujslv3",
@@ -795,7 +973,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.03
+      "score": 8.69
     },
     {
       "id": "ev-1fqx3li",
@@ -837,7 +1015,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 9.01
+      "score": 8.68
     },
     {
       "id": "ev-02bwyi5",
@@ -879,7 +1057,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.91
+      "score": 8.58
     },
     {
       "id": "ev-1m3l5gd",
@@ -921,7 +1099,58 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.71
+      "score": 8.38
+    },
+    {
+      "id": "ev-00ali02",
+      "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
+      "summary": "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos. El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con el Nuncio Apostólico del Paraguay.",
+      "keyPoints": [
+        "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos.",
+        "El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con…",
+        "\"Max, un cachorro de chow chow de seis meses, llegó al Vaticano como un regalo para el papa León XIV de un donante que prefirió permanecer en el anonimato."
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El Vaticano presenta a Max, el cachorro chow chow de toda \"la familia pontificia\"",
+          "url": "https://www.abc.com.py/internacionales/2026/12/29/el-vaticano-presenta-a-max-el-cachorro-chow-chow-de-toda-la-familia-pontificia",
+          "publishedAt": "2026-12-29T09:50:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paolo Celi, de la firma DDL, desde el papa León XIV hasta Paraguay",
+          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paolo-celi-de-la-firma-ddl-desde-el-papa-leon-xiv-hasta-paraguay",
+          "publishedAt": "2026-12-29T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/MlNqNOr8V3ZFvQ__D4VsRwAG1kI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/K7DOFSKLOBHCJNEFCWBD5F5K6I.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
+          "url": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro",
+          "publishedAt": "2026-12-28T23:15:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/h0fSmnWzZUwPWpmkz4_zL1JSvf8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G3AB4H35VDPZP3SCSGV34TUUU.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/5G3AB4H35VDPZP3SCSGV34TUUU.png?auth=179bf6e38cdbbf3640076ec6d14c05d335b66121c6d96338c652b5d3e4475397&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro"
+      },
+      "firstSeenAt": "2026-12-29T04:36:59.896Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-29T12:07:26.886Z",
+      "updatedSlot": "manana",
+      "score": 8.31
     },
     {
       "id": "ev-0bbhdor",
@@ -963,7 +1192,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 8.57
+      "score": 8.23
     },
     {
       "id": "ev-1eubref",
@@ -1014,7 +1243,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 7.96
+      "score": 7.62
     },
     {
       "id": "ev-1n0v58t",
@@ -1065,7 +1294,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 7.82
+      "score": 7.49
     },
     {
       "id": "ev-14o2nar",
@@ -1103,7 +1332,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.95
+      "score": 6.61
     },
     {
       "id": "ev-1tq97nw",
@@ -1141,7 +1370,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.9
+      "score": 6.56
     },
     {
       "id": "ev-0dn8w7d",
@@ -1179,49 +1408,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T08:07:17.760Z",
       "updatedSlot": "manana",
-      "score": 6.73
-    },
-    {
-      "id": "ev-0ycrbnw",
-      "title": "INC suspende temporalmente la entrega de cemento en Villeta por crecida del río Paraguay",
-      "summary": "La INC suspenderá temporalmente las operaciones industriales en Villeta hasta el 5 de enero de 2027 para adecuar sus instalaciones ante el avance de la crecida del río Paraguay. La medida podría representar una reducción de 200.000 bolsas en la entrega mensual de cemento.",
-      "keyPoints": [
-        "La INC suspenderá temporalmente las operaciones industriales en Villeta hasta el 5 de enero de 2027 para adecuar sus instalaciones ante el avance de la crecida del río Paraguay.",
-        "La medida permitirá adecuar las instalaciones eléctricas, mecánicas y operativas que ya comenzaron a ser alcanzadas por la inundación."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "INC suspende temporalmente entrega de cemento en Villeta",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/inc-suspende-temporalmente-entrega-de-cemento-en-villeta",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/3CBjxckkcLnlJnvOBgXopJ8oJ48=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FRXHS7S6UZH7FB54IKAICPCYTI.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "INC suspende temporalmente la entrega de cemento en Villeta por crecida del río Paraguay",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/28/inc-suspende-temporalmente-la-entrega-de-cemento-en-villeta-por-crecida-del-rio-paraguay",
-          "publishedAt": "2026-12-28T22:45:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/YEQm0NLTH2qtd5C2hHBM1Un6VNU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/2X7JEDLRYRF4PNOADHIVXZML5Y.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/2X7JEDLRYRF4PNOADHIVXZML5Y.jpeg?auth=2b15697958583c8ed753afc1fbb334f74abad45bc193aae1faf98ddb3290ecf5&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/28/inc-suspende-temporalmente-la-entrega-de-cemento-en-villeta-por-crecida-del-rio-paraguay"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 6.58
+      "score": 6.39
     },
     {
       "id": "ev-0rlzcmd",
@@ -1263,49 +1450,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.58
-    },
-    {
-      "id": "ev-00ali02",
-      "title": "Paolo Celi, de la firma DDL, desde el papa León XIV hasta Paraguay",
-      "summary": "El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con el Nuncio Apostólico del Paraguay.",
-      "keyPoints": [
-        "El equipo de DDL compartió el 23 de diciembre pasado una jornada de Navidad con los niños de un orfanato de Asunción y las personas que viven en el cottolengo, en una iniciativa realizada junto con…",
-        "El papa León XIV rompió con la tradición del Vaticano y adoptó un perro de compañía, un cachorro de la raza chow chow que le regalaron en las últimas semanas, informaron medios italianos."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paolo Celi, de la firma DDL, desde el papa León XIV hasta Paraguay",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paolo-celi-de-la-firma-ddl-desde-el-papa-leon-xiv-hasta-paraguay",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/MlNqNOr8V3ZFvQ__D4VsRwAG1kI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/K7DOFSKLOBHCJNEFCWBD5F5K6I.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "¡Insólito! El papa León XIV rompe con la tradición en el Vaticano y adopta un perro",
-          "url": "https://www.lanacion.com.py/mundo/2026/12/28/insolito-el-papa-leon-xiv-rompe-con-la-tradicion-en-el-vaticano-y-adopta-un-perro",
-          "publishedAt": "2026-12-28T23:15:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/h0fSmnWzZUwPWpmkz4_zL1JSvf8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5G3AB4H35VDPZP3SCSGV34TUUU.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/K7DOFSKLOBHCJNEFCWBD5F5K6I.jpg?auth=f73519978f1a8017b353a4477a1edbfd106ec1318c366c6a9d2f95e34b48201a&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paolo-celi-de-la-firma-ddl-desde-el-papa-leon-xiv-hasta-paraguay"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 6.58
+      "score": 6.24
     },
     {
       "id": "ev-1yq8mwx",
@@ -1347,7 +1492,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.58
+      "score": 6.24
     },
     {
       "id": "ev-1uzxc9a",
@@ -1389,90 +1534,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 6.58
-    },
-    {
-      "id": "ev-0xwsuu2",
-      "title": "Comerciantes frutihortícolas cuantifican pérdidas de G. 10.000 millones por demoras en el ingreso de cargas",
-      "summary": "La demora en el ingreso de productos frutihortícolas por el paso fronterizo Posadas-Encarnación ya genera pérdidas millonarias para los importadores, quienes advierten que la situación podría derivar en desabastecimiento y nuevas subas de precios si no se encuentra una solución inmediata.",
-      "keyPoints": [
-        "La demora en el ingreso de productos frutihortícolas por el paso fronterizo Posadas-Encarnación ya genera pérdidas millonarias para los importadores, quienes advierten que la situación podría derivar en desabastecimiento y nuevas subas de precios si no…",
-        "Reclamaron una solución urgente y dieron un plazo de 24 horas para normalizar el ingreso de productos perecederos."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Trabas fronterizas: advierten sobre las pérdidas millonarias",
-          "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/trabas-fronterizas-advierten-sobre-las-perdidas-millonarias",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/G8oIGhU0DAl-4A_EOn8e2uHaEk4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZBLHNQGLMJGWLFFFVKWMDJEA3Y.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Comerciantes frutihortícolas cuantifican pérdidas de G. 10.000 millones por demoras en el ingreso de cargas",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/28/comerciantes-frutihorticolas-cuantifican-perdidas-de-g-10000-millones-por-demoras-en-el-ingreso-de-cargas",
-          "publishedAt": "2026-12-28T18:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/JbTcVpovN1NjCKvNsH4upsthS9o=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QZTT3XGXMFEZZEJRIGEWBOY46I.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/QZTT3XGXMFEZZEJRIGEWBOY46I.jpg?auth=44b1b2058288ed0aa175b9e3833fbdd58cd2f2ae7fd8103da62e95ecd0a8b16c&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/28/comerciantes-frutihorticolas-cuantifican-perdidas-de-g-10000-millones-por-demoras-en-el-ingreso-de-cargas"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T04:36:59.896Z",
-      "updatedSlot": "manana",
-      "score": 6.58
-    },
-    {
-      "id": "ev-00v0sjk",
-      "title": "Edición impresa, 29 de diciembre de 2026",
-      "summary": "LN",
-      "keyPoints": [
-        "LN"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Edición impresa, 29 de diciembre de 2026",
-          "url": "https://www.lanacion.com.py/tapa/2026/12/29/edicion-impresa-29-de-diciembre-de-2026",
-          "publishedAt": "2026-12-29T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/UI_tDJNBixt1nxPw5PE3DO2o8T0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/EZY5DZXLENDDJPECULDRIQM4RY.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "LN PM: edición del 28 de diciembre",
-          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/28/ln-pm-edicion-del-28-de-diciembre",
-          "publishedAt": "2026-12-28T15:12:34.000Z",
-          "image": "https://www.lanacion.com.py/resizer/IeNlcpvhdpH753aFYrGMHtb-di8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/I7KPQQPVNBH2RN7LXEYIO5FDL4.jpeg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/EZY5DZXLENDDJPECULDRIQM4RY.jpg?auth=3de7863c388e0b409e3f523d988e3952e4997933d41a4164dc057f031d746fba&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/tapa/2026/12/29/edicion-impresa-29-de-diciembre-de-2026"
-      },
-      "firstSeenAt": "2026-12-29T04:36:59.896Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-29T08:07:17.760Z",
-      "updatedSlot": "manana",
-      "score": 6.58
+      "score": 6.24
     },
     {
       "id": "ev-07tvu2p",
@@ -1505,7 +1567,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.32
     },
     {
       "id": "ev-0uwc4ll",
@@ -1538,7 +1600,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.32
     },
     {
       "id": "ev-0ya1kv8",
@@ -1567,7 +1629,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.32
     },
     {
       "id": "ev-1xtrbz1",
@@ -1600,7 +1662,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.32
     },
     {
       "id": "ev-1pi0sgb",
@@ -1633,7 +1695,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.66
+      "score": 5.32
     },
     {
       "id": "ev-0nsnrgw",
@@ -1662,7 +1724,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.61
+      "score": 5.27
     },
     {
       "id": "ev-0gobprv",
@@ -1695,7 +1757,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1x2l3g6",
@@ -1728,7 +1790,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1vhtcnq",
@@ -1761,7 +1823,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0o8gku5",
@@ -1794,7 +1856,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0127sdj",
@@ -1827,7 +1889,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0qkwcis",
@@ -1856,7 +1918,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 5.1
     },
     {
       "id": "ev-1ml3vsu",
@@ -1889,7 +1951,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.39
+      "score": 5.06
     },
     {
       "id": "ev-0iq47l9",
@@ -1922,7 +1984,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 5.34
+      "score": 5.01
     },
     {
       "id": "ev-14lmks6",
@@ -1955,7 +2017,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.66
     },
     {
       "id": "ev-1vdnhdb",
@@ -1988,7 +2050,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.88
+      "score": 4.55
     },
     {
       "id": "ev-08ta1l6",
@@ -2021,7 +2083,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.88
+      "score": 4.55
     },
     {
       "id": "ev-0h83xfk",
@@ -2054,7 +2116,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.87
+      "score": 4.53
     },
     {
       "id": "ev-0ohsn1c",
@@ -2087,7 +2149,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-29T04:36:59.896Z",
       "updatedSlot": "manana",
-      "score": 4.68
+      "score": 4.35
     }
   ],
   "runs": [
@@ -2104,6 +2166,13 @@
       "added": 0,
       "updated": 4,
       "candidates": 5
+    },
+    {
+      "slot": "manana",
+      "at": "2026-12-29T12:07:26.886Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 6
     }
   ]
 }
