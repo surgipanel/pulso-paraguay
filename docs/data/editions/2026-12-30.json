@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-30T15:57:31.763Z",
+  "generatedAt": "2026-12-30T19:37:19.630Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -13,8 +13,8 @@
       "keyPoints": [
         "El gobierno del jefe de Estado, Pedro Alliana, realizó este miércoles 30 de diciembre un llamado urgente a los pobladores de Alberdi, departamento de Ñeembucú, a quienes se les insta a concretar la evacuación inmediata ante…",
         "El Gobierno insta a evacuar Alberdi ante la crecida del río Paraguay y advierte que la Justicia podrá intervenir para garantizar la protección de niños, niñas y adolescentes.",
-        "El comunicado establece que la protección de niñas, niños y adolescentes es prioritaria y advierte que, si no se garantiza su evacuación segura, podrían intervenir la Justicia Especializada y otras instituciones del sistema de protección.",
-        "La crecida del río Paraguay activó la alerta roja en Alberdi, donde las autoridades ordenaron evacuar ante el riesgo de inundación."
+        "El Gobierno declaró Alerta Roja en Alberdi ante el riesgo de desborde del río Paraguay y solicitó la evacuación inmediata de las familias.",
+        "Nicolás Sotelo señaló que se enteró esta mañana del comunicado de Presidencia sobre la posibilidad de solicitar órdenes judiciales para evacuar a niños y adolescentes."
       ],
       "category": "politica",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "npy",
+          "sourceName": "NPY",
+          "title": "Alberdi declara Alerta Roja: Gobierno advierte que padres que no evacúen a sus hijos podrían ser denunciados",
+          "url": "https://www.npy.com.py/noticias/nacionales/alberdi-declara-alerta-roja-gobierno-advierte-que-padres-que-no-evacuen-a-sus-hijos-podrian-ser-denunciados",
+          "publishedAt": "2026-12-30T17:22:20.000Z",
+          "image": null
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -214,9 +222,133 @@
       },
       "firstSeenAt": "2026-12-30T03:27:02.261Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
+      "updatedAt": "2026-12-30T19:37:19.630Z",
       "updatedSlot": "tarde",
-      "score": 23.86
+      "score": 23.81
+    },
+    {
+      "id": "ev-0nmfa87",
+      "title": "Fuerzas Armadas despliegan operativo de asistencia en Villa Oliva",
+      "summary": "Militares, voluntarios y efectivos de la Armada trabajan en el traslado de insumos y la asistencia a las familias afectadas por la crecida. Se prevé la llegada de más personal y equipos. Ante el avance de las aguas provocado por la crecida extraordinaria del río Paraguay, las Fuerzas Armadas de la Nación desplegaron un intenso operativo de evacuación en Villa Oliva, al norte del departamento de Ñeembucú, donde la ruptura de las barreras de contención obligó a numerosas familias a abandonar sus viviendas.",
+      "keyPoints": [
+        "Militares, voluntarios y efectivos de la Armada trabajan en el traslado de insumos y la asistencia a las familias afectadas por la crecida.",
+        "Ante el avance de las aguas provocado por la crecida extraordinaria del río Paraguay, las Fuerzas Armadas de la Nación desplegaron un intenso operativo de evacuación en Villa Oliva, al norte del departamento de Ñeembucú, donde…",
+        "El Gobierno nacional intensifica las tareas de asistencia a las familias damnificadas por la crecida del río Paraguay en Villa Oliva, departamento de Ñeembucú.",
+        "El nivel del agua del Paraguay quebró la resistencia del muro de contención de la ciudad y las viviendas comenzaron a inundar"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Evacúan Villa Oliva ante crecida que alcanzó casi la totalidad de la ciudad",
+          "url": "https://www.ultimahora.com/evacuan-villa-oliva-ante-crecida-que-alcanzo-casi-la-totalidad-de-la-ciudad",
+          "publishedAt": "2026-12-30T19:18:28.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Fuerzas Armadas despliegan operativo de asistencia en Villa Oliva",
+          "url": "https://elnacional.com.py/politica/fuerzas-armadas-despliegan-operativo-asistencia-villa-oliva-n117543",
+          "publishedAt": "2026-12-30T18:50:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3530e56602a.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Gobierno refuerza asistencia a familias damnificadas por inundaciones en Villa Oliva",
+          "url": "https://www.lanacion.com.py/politica/2026/12/30/gobierno-refuerza-asistencia-a-familias-damnificadas-por-inundaciones-en-villa-oliva",
+          "publishedAt": "2026-12-30T18:42:43.000Z",
+          "image": "https://www.lanacion.com.py/resizer/1V3pC-RHkhgJtwaJyoyGghFmvHE=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/TIOAP6YKIFFQHOA3XDUYSD2RKE.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Inundación golpea a Villa Oliva y obliga a familias a abandonar sus hogares",
+          "url": "https://elnacional.com.py/nacionales/inundacion-golpea-villa-oliva-obliga-familias-abandonar-sus-hogares-n117542",
+          "publishedAt": "2026-12-30T17:20:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3530e56602a.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Fuerzas Armadas despliegan operativo de evacuación en Villa Oliva tras crecida del río Paraguay",
+          "url": "https://www.lanacion.com.py/pais/2026/12/30/fuerzas-armadas-despliegan-operativo-de-evacuacion-en-villa-oliva-tras-crecida-del-rio-paraguay",
+          "publishedAt": "2026-12-30T13:11:04.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Fkgu4YENlZFSbY86G2V2CNtSCQk=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MSFYZG5LWFA2VBKJYCJTNE6HYE.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Alberdi: advierten que puede repetirse la rápida llegada del agua que afectó a Villa Oliva",
+          "url": "https://www.abc.com.py/clima/2026/12/30/alberdi-advierten-que-puede-repetirse-la-rapida-llegada-del-agua-que-afecto-a-villa-oliva",
+          "publishedAt": "2026-12-30T12:38:50.000Z",
+          "image": "https://www.abc.com.py/resizer/RXTuag0h8BXuMFxL8YEpXtUHZSg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/FQYBBHMTTFF4LL7QRV3WM7ZZYE.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Villa Oliva, inundada y abandonada: jefe militar culpa a pobladores por no evacuar antes",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/villa-oliva-inundada-y-abandonada-comandante-responsabiliza-a-pobladores-por-no-evacuar-antes",
+          "publishedAt": "2026-12-30T10:52:46.000Z",
+          "image": "https://www.abc.com.py/resizer/IBn6KwlU4cewGvxg_QSpesFQqqQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/AALTQ3DKSFAJRPWSYB3SYWLGMM.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Villa Oliva bajo agua: denuncian “total abandono” del Gobierno",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/villa-oliva-bajo-agua-denuncian-total-abandono-del-gobierno",
+          "publishedAt": "2026-12-30T09:51:49.000Z",
+          "image": "https://www.abc.com.py/resizer/Vigz7x7pZOOVcm-HRlG6rCRFicA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CUFWGHTUSBCT5G45NIFTHQIRYM.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El río rompe la barrera y el agua avanza sobre Villa Oliva",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/30/el-rio-rompe-la-barrera-y-el-agua-avanza-sobre-villa-oliva",
+          "publishedAt": "2026-12-30T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/fcc6TKOEfZ-nmicQIhkYtFPGux4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5W7Z3EVCVRG5XF37QD2MR6RF4E.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Villa Oliva quedó bajo agua y pobladores resisten en medio de la desesperación por las inundaciones",
+          "url": "https://www.abc.com.py/nacionales/2026/12/29/villa-oliva-quedo-bajo-agua-y-pobladores-resisten-en-medio-de-la-desesperacion-por-las-inundaciones",
+          "publishedAt": "2026-12-30T02:38:08.000Z",
+          "image": "https://www.abc.com.py/resizer/LiD-ZRjMqXs7SBXtX1ZdfqHaM1I=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HVZPGMSVWBFK7ICRBB4PH6VR6U.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Villa Oliva: el río Paraguay supera barrera de contención e inunda el casco urbano",
+          "url": "https://www.adndigital.com.py/villa-oliva-el-rio-paraguay-supera-barrera-de-contencion-e-inunda-el-casco-urbano",
+          "publishedAt": "2026-12-29T21:01:24.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-29-at-175930.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Río Paraguay rompe la barrera de contención en Villa Oliva y viviendas se inundan",
+          "url": "https://www.lanacion.com.py/pais/2026/12/29/rio-paraguay-rompe-la-barrera-de-contencion-en-villa-oliva-y-viviendas-se-inundan",
+          "publishedAt": "2026-12-29T19:20:34.000Z",
+          "image": "https://www.lanacion.com.py/resizer/feEMz49zRRQHSjC6EqUNqCcPgdg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4G7QBGM4MNFGRLF3WR4O7N55UU.png"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b3530e56602a.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/fuerzas-armadas-despliegan-operativo-asistencia-villa-oliva-n117543"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T19:37:19.630Z",
+      "updatedSlot": "tarde",
+      "score": 20.97
     },
     {
       "id": "ev-1n21sfk",
@@ -340,7 +472,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 20.85
+      "score": 20.54
     },
     {
       "id": "ev-12xrg9k",
@@ -423,7 +555,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 17.72
+      "score": 17.41
     },
     {
       "id": "ev-1u676tf",
@@ -507,400 +639,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 16.6
-    },
-    {
-      "id": "ev-05fvnci",
-      "title": "Foro Multisectorial exige justicia, rechaza nuevos impuestos y ratifica espíritu solidario",
-      "summary": "El Foro Multisectorial, integrado por más de 60 organizaciones, emitió un comunicado en el que pide al Gobierno un gasto coherente con las necesidades de la ciudadanía, además de rechazar la corrupción, la impunidad y nuevos impuestos. También expresaron el compromiso de seguir colaborando con los afectados por las inundaciones.",
-      "keyPoints": [
-        "El Foro Multisectorial, integrado por más de 60 organizaciones, emitió un comunicado en el que pide al Gobierno un gasto coherente con las necesidades de la ciudadanía, además de rechazar la corrupción, la impunidad y nuevos…",
-        "El Foro Multisectorial del Paraguay, integrado por 63 gremios empresariales, productivos y de la sociedad civil, emitió un comunicado en el que reafirma su compromiso con la tolerancia cero a la corrupción, la responsabilidad fiscal y…",
-        "El Tribunal de Apelación Especializado en Delitos Económicos y Crimen Organizado, Primera Sala, confirmó este martes la prisión preventiva de Carlos Pereira y Emilio Argaña, exconsejeros del Instituto de Previsión Social (IPS).",
-        "Fiscalía destaca imputaciones en el caso Ueno Bank; Gobierno urge evacuar Alberdi tras activación de alerta roja por la crecida del río Paraguay; Paraguay respalda los esfuerzos de EE."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "LN PM: edición del 30 de diciembre",
-          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/30/ln-pm-edicion-del-30-de-diciembre",
-          "publishedAt": "2026-12-30T15:41:46.000Z",
-          "image": "https://www.lanacion.com.py/resizer/1YzSa9Tnwgwi1xvVEy9lv-qw6zA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LEVXAVRYE5DDDJ6VBT4E7BWCVE.png"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Foro Multisectorial exige tolerancia cero a la corrupción y rechaza nuevos impuestos",
-          "url": "https://www.ultimahora.com/foro-multisectorial-exige-tolerancia-cero-a-la-corrupcion-y-rechaza-nuevos-impuestos",
-          "publishedAt": "2026-12-30T15:13:36.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Foro Multisectorial exige justicia, rechaza nuevos impuestos y ratifica espíritu solidario",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario",
-          "publishedAt": "2026-12-30T10:46:30.000Z",
-          "image": "https://www.lanacion.com.py/resizer/qGQUFtsgoBgTUVX28NlYiSPqJOQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QAXYUJAD3RAGPFXM6OGCL5UKHU.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Caso Ueno BanK: tribunal ratificó prisión preventiva para exconsejeros de IPS",
-          "url": "https://www.lanacion.com.py/politica/2026/12/29/caso-ueno-bank-tribunal-ratifico-prision-preventiva-para-exconsejeros-de-ips",
-          "publishedAt": "2026-12-30T00:55:49.000Z",
-          "image": "https://www.lanacion.com.py/resizer/wcOMvvy92mfBaImihZEy9SPdUbQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YO6ELBF2XJGDJDVC2VZII7IYHY.png"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Caso Ueno: ratifican prisión preventiva para exconsejeros del IPS",
-          "url": "https://www.abc.com.py/nacionales/2026/12/29/caso-ueno-ratifican-prision-preventiva-para-exconsejeros-del-ips",
-          "publishedAt": "2026-12-29T23:49:40.000Z",
-          "image": "https://www.abc.com.py/resizer/V8hTr-WXwiEJq5T-eGqNdyQNKww=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2JKLEJBN7FDZRA72Y5N3BJQSS4.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/QAXYUJAD3RAGPFXM6OGCL5UKHU.jpeg?auth=911e477dd6478ae022b5e324168f4026ad0ab26ef1e1bb7576258100751a31d7&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 14.98
-    },
-    {
-      "id": "ev-0n8rwl9",
-      "title": "El último aplauso del audiovisual paraguayo a un referente: Jero Buman",
-      "summary": "Jero Buman fue un destacado realizador audiovisual y director de fotografía, referente en obras como “El Apartamento” y “Pedro Undercover”. Foto: Archivo El fallecimiento del director, productor y director de fotografía Jerónimo Buman Muñoz, ocurrido este martes 29 de diciembre, a los 53 años, causó profunda consternación entre profesionales e instituciones del sector audiovisual paraguayo.",
-      "keyPoints": [
-        "Jero Buman fue un destacado realizador audiovisual y director de fotografía, referente en obras como “El Apartamento” y “Pedro Undercover”.",
-        "El fallecimiento del director, productor y director de fotografía Jerónimo Buman Muñoz, ocurrido este martes 29 de diciembre, a los 53 años, causó profunda consternación entre profesionales e instituciones del sector audiovisual paraguayo.",
-        "El fallecimiento de Jero Buman , reconocido realizador audiovisual e impulsor de las bicisendas en nuestro país, causó una gran conmoción en la escena artística y también en los aficionados al ciclismo."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Jero Buman será despedido esta tarde con una caravana de bicicletas",
-          "url": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/30/jero-buman-sera-despedido-esta-tarde-con-una-caravana-de-bicicletas",
-          "publishedAt": "2026-12-30T13:55:23.000Z",
-          "image": "https://www.abc.com.py/resizer/jYHy1WrnJ37BT1W0MvDO1dRI50w=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/LYKWUGV6K5GR3PRBDYI2HQUFPA.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "El último aplauso del audiovisual paraguayo a un referente: Jero Buman",
-          "url": "https://www.lanacion.com.py/espectaculo/2026/12/30/el-ultimo-aplauso-del-audiovisual-paraguayo-a-un-referente-jero-buman",
-          "publishedAt": "2026-12-30T11:49:59.000Z",
-          "image": "https://www.lanacion.com.py/resizer/cPy3MtnCum0RTtmlf0rDaNcRmLs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BDGE4GPNTREPPE7WHIOGLRHCCM.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "El audiovisual paraguayo despide a Jero Buman, referente de una generación de realizadores",
-          "url": "https://elnacional.com.py/agenda-cultural/el-audiovisual-paraguayo-despide-jero-buman-referente-una-generacion-realizadores-n117497",
-          "publishedAt": "2026-12-29T20:50:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b3428fb18fb0.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Hallan sin vida al reconocido ciclista y activista urbano Jero Buman",
-          "url": "https://elnacional.com.py/nacionales/hallan-vida-reconocido-ciclista-activista-urbano-jero-buman-n117496",
-          "publishedAt": "2026-12-29T19:22:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b3408c86cb06.jpeg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Muere Jero Buman, conocido realizador audiovisual e impulsor de las bicisendas",
-          "url": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/29/muere-jero-buman-conocido-realizador-audiovisual-e-impulsor-de-las-bicisendas",
-          "publishedAt": "2026-12-29T19:18:26.000Z",
-          "image": "https://www.abc.com.py/resizer/uJOPUrEgm9NkisBR0e8418TaJWo=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/6ARCA2T47NECVIN2LZ4L6MWWLY.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Hallan sin vida a realizador audiovisual Jerónimo Buman Muñoz",
-          "url": "https://www.lanacion.com.py/espectaculo/2026/12/29/hallan-sin-vida-a-realizador-audiovisual-jeronimo-buman-munoz",
-          "publishedAt": "2026-12-29T19:12:35.000Z",
-          "image": "https://www.lanacion.com.py/resizer/0C7G9dtSGiV5BX7Hkv6y1_wBDTA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AQPWXTNARZF5HIDSTO5XXDNIZY.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BDGE4GPNTREPPE7WHIOGLRHCCM.jpeg?auth=3e2f3fe158cb4e09b5c05e54f94e629a08b0e909ee97eefdc4887dc1eee7b39e&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/espectaculo/2026/12/30/el-ultimo-aplauso-del-audiovisual-paraguayo-a-un-referente-jero-buman"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 14.83
-    },
-    {
-      "id": "ev-0nmfa87",
-      "title": "Alberdi: advierten que puede repetirse la rápida llegada del agua que afectó a Villa Oliva",
-      "summary": "Las aguas del río Paraguay superaron las protecciones y ya inundan varios barrios de Villa Oliva . Mientras tanto, vecinos permanecen a la intemperie en las zonas altas que todavía no fueron alcanzadas por el agua. Ante esta situación, el jefe de Dragado y Navegación de la Administración Nacional de Navegación y Puertos (ANNP), Benjamín Martínez , afirmó que Villa Oliva y Villa Franca ya alcanzaron los niveles de inundación del río Paraguay.",
-      "keyPoints": [
-        "Las aguas del río Paraguay superaron las protecciones y ya inundan varios barrios de Villa Oliva .",
-        "El nivel del agua del Paraguay quebró la resistencia del muro de contención de la ciudad y las viviendas comenzaron a inundar"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Alberdi: advierten que puede repetirse la rápida llegada del agua que afectó a Villa Oliva",
-          "url": "https://www.abc.com.py/clima/2026/12/30/alberdi-advierten-que-puede-repetirse-la-rapida-llegada-del-agua-que-afecto-a-villa-oliva",
-          "publishedAt": "2026-12-30T12:38:50.000Z",
-          "image": "https://www.abc.com.py/resizer/RXTuag0h8BXuMFxL8YEpXtUHZSg=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/FQYBBHMTTFF4LL7QRV3WM7ZZYE.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Villa Oliva, inundada y abandonada: jefe militar culpa a pobladores por no evacuar antes",
-          "url": "https://www.abc.com.py/nacionales/2026/12/30/villa-oliva-inundada-y-abandonada-comandante-responsabiliza-a-pobladores-por-no-evacuar-antes",
-          "publishedAt": "2026-12-30T10:52:46.000Z",
-          "image": "https://www.abc.com.py/resizer/IBn6KwlU4cewGvxg_QSpesFQqqQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/AALTQ3DKSFAJRPWSYB3SYWLGMM.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Villa Oliva bajo agua: denuncian “total abandono” del Gobierno",
-          "url": "https://www.abc.com.py/nacionales/2026/12/30/villa-oliva-bajo-agua-denuncian-total-abandono-del-gobierno",
-          "publishedAt": "2026-12-30T09:51:49.000Z",
-          "image": "https://www.abc.com.py/resizer/Vigz7x7pZOOVcm-HRlG6rCRFicA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CUFWGHTUSBCT5G45NIFTHQIRYM.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "El río rompe la barrera y el agua avanza sobre Villa Oliva",
-          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/30/el-rio-rompe-la-barrera-y-el-agua-avanza-sobre-villa-oliva",
-          "publishedAt": "2026-12-30T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/fcc6TKOEfZ-nmicQIhkYtFPGux4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5W7Z3EVCVRG5XF37QD2MR6RF4E.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Villa Oliva quedó bajo agua y pobladores resisten en medio de la desesperación por las inundaciones",
-          "url": "https://www.abc.com.py/nacionales/2026/12/29/villa-oliva-quedo-bajo-agua-y-pobladores-resisten-en-medio-de-la-desesperacion-por-las-inundaciones",
-          "publishedAt": "2026-12-30T02:38:08.000Z",
-          "image": "https://www.abc.com.py/resizer/LiD-ZRjMqXs7SBXtX1ZdfqHaM1I=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/HVZPGMSVWBFK7ICRBB4PH6VR6U.jpg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Villa Oliva: el río Paraguay supera barrera de contención e inunda el casco urbano",
-          "url": "https://www.adndigital.com.py/villa-oliva-el-rio-paraguay-supera-barrera-de-contencion-e-inunda-el-casco-urbano",
-          "publishedAt": "2026-12-29T21:01:24.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-29-at-175930.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Río Paraguay rompe la barrera de contención en Villa Oliva y viviendas se inundan",
-          "url": "https://www.lanacion.com.py/pais/2026/12/29/rio-paraguay-rompe-la-barrera-de-contencion-en-villa-oliva-y-viviendas-se-inundan",
-          "publishedAt": "2026-12-29T19:20:34.000Z",
-          "image": "https://www.lanacion.com.py/resizer/feEMz49zRRQHSjC6EqUNqCcPgdg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/4G7QBGM4MNFGRLF3WR4O7N55UU.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/5W7Z3EVCVRG5XF37QD2MR6RF4E.jpg?auth=090ac88b094f98124b219341d0520c2cb27a4ceb0e47168299c3ef0181c8d713&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/30/el-rio-rompe-la-barrera-y-el-agua-avanza-sobre-villa-oliva"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 14.72
-    },
-    {
-      "id": "ev-1cnmn0p",
-      "title": "Paraguay respalda a Trump sobre Cuba y ratifica su alianza con EE. UU.",
-      "summary": "El Gobierno de Pedro Alliana expresó su pleno respaldo a las iniciativas del presidente estadounidense, Donald Trump, con relación a Cuba y reafirmó su alineamiento con Washington en materia de seguridad regional, combate al narcotráfico y lucha contra el crimen organizado transnacional.",
-      "keyPoints": [
-        "El Gobierno de Pedro Alliana expresó su pleno respaldo a las iniciativas del presidente estadounidense, Donald Trump, con relación a Cuba y reafirmó su alineamiento con Washington en materia de seguridad regional, combate al narcotráfico y…",
-        "Seúl, 30 dic (EFE).- El líder norcoreano, Kim Jong-un, acusó a EE.UU. de cruzar una \"línea roja\" por su ataque contra Cuba, aunque destacó que mantiene una \"excelente\" relación personal con el presidente estadounidense, Donald Trump…",
-        "En el marco del desarrollo de la Cumbre de las Américas, Paraguay expresó su respaldo al plan impulsado por el presidente de los Estados Unidos, Donald Trump, para erradicar el régimen dictatorial en Cuba que cumplirá…",
-        "El presidente colombiano respaldó además \"la determinación\" de su homólogo estadounidense, Donald Trump, y ha instado \"a todas las democracias del mundo\" a sumarse \"a la defensa de la libertad del pueblo cubano\"."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay respalda a Trump sobre Cuba y ratifica su alianza con EE. UU.",
-          "url": "https://elnacional.com.py/politica/paraguay-respalda-trump-sobre-cuba-ratifica-su-alianza-ee-uu-n117502",
-          "publishedAt": "2026-12-30T11:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b34935852471.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Paraguay respalda los esfuerzos de EE. UU. para que Cuba recupere su libertad y democracia",
-          "url": "https://www.lanacion.com.py/politica/2026/12/30/paraguay-respalda-los-esfuerzos-de-ee-uu-para-que-cuba-recupere-su-libertad-y-democracia",
-          "publishedAt": "2026-12-30T10:01:06.000Z",
-          "image": "https://www.lanacion.com.py/resizer/OrMOBVmRS_wuXUxOmqUy5lEWAC0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UMBEUVBW3RGCFCWJTYU7ECZFAI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "El líder norcoreano condena el ataque a Cuba aunque destaca su buena relación con Trump",
-          "url": "https://www.abc.com.py/internacionales/2026/12/30/el-lider-norcoreano-condena-el-ataque-a-cuba-aunque-destaca-su-buena-relacion-con-trump",
-          "publishedAt": "2026-12-30T06:35:07.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "De la Espriella manifiesta a Rubio el apoyo de Colombia al ataque de EE.UU. contra Cuba",
-          "url": "https://www.abc.com.py/internacionales/2026/12/29/de-la-espriella-manifiesta-a-rubio-el-apoyo-de-colombia-al-ataque-de-eeuu-contra-cuba",
-          "publishedAt": "2026-12-30T00:50:10.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "De la Espriella aplaude el ataque de EEUU contra Cuba",
-          "url": "https://elnacional.com.py/mundo/de-espriella-aplaude-ataque-eeuu-cuba-n117481",
-          "publishedAt": "2026-12-29T16:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6b05b798b9d5e.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b34935852471.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/paraguay-respalda-trump-sobre-cuba-ratifica-su-alianza-ee-uu-n117502"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T12:07:22.112Z",
-      "updatedSlot": "manana",
-      "score": 14.59
-    },
-    {
-      "id": "ev-0fi865l",
-      "title": "CGR detecta otros G. 20.000 millones de Conatel destinados a Ueno Bank",
-      "summary": "Seis exautoridades de la Comisión Nacional de Telecomunicaciones (Conatel) fueron imputadas ayer por la colocación, el 13 de octubre pasado, de G. 50.000 millones en Ueno Bank, monto que la Fiscalía señala como presunto perjuicio. Sin embargo, un informe reciente de la Contraloría General de la República (CGR) expone otra orden, del 15 de octubre –dos días después–, por G. 20.000 millones con el mismo destino: Ueno Bank, del Grupo Vázquez (presidido por el imputado Miguel Vázquez ).",
-      "keyPoints": [
-        "Seis exautoridades de la Comisión Nacional de Telecomunicaciones (Conatel) fueron imputadas ayer por la colocación, el 13 de octubre pasado, de G. 50.000 millones en Ueno Bank, monto que la Fiscalía señala como presunto perjuicio.",
-        "Los exdirectivos están acusados de estar tras la colocación de G. 50.000 millones en el fallido banco."
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "CGR detecta otros G. 20.000 millones de Conatel destinados a Ueno Bank",
-          "url": "https://www.abc.com.py/politica/2026/12/30/cgr-detecta-otros-g-20000-millones-de-conatel-destinados-a-ueno-bank",
-          "publishedAt": "2026-12-30T15:21:47.000Z",
-          "image": "https://www.abc.com.py/resizer/jn5goBIFSIZ1nKb2bxqtCUlfeDA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MYJLMFXINZHURHUR2BHYSYGJMU.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Fiscalía imputa a 6 exjefes de Conatel",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/30/fiscalia-imputa-a-6-exjefes-de-conatel",
-          "publishedAt": "2026-12-30T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/FonDTgSIrQKUVbW8ctpXJl_2O-U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZD3F2RHHQVEWZE2GNEGFYG4EJA.jpg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Caso Ueno: imputan al expresidente y exdirectivos de Conatel",
-          "url": "https://elnacional.com.py/politica/caso-ueno-imputan-expresidente-exdirectivos-conatel-n117474",
-          "publishedAt": "2026-12-29T13:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b33a86a1cea6.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/MYJLMFXINZHURHUR2BHYSYGJMU.jpg?auth=67048c39133fa51c4f78d2c6549a7ce01581028bbae8036ff045f46ade9028b1&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/politica/2026/12/30/cgr-detecta-otros-g-20000-millones-de-conatel-destinados-a-ueno-bank"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 13.95
-    },
-    {
-      "id": "ev-0h1nfs1",
-      "title": "Violento enfrentamiento durante entrega de víveres en la Costanera Sur deja detenidos y denuncias de tortura",
-      "summary": "Una gresca entre grupos de jóvenes interrumpió la distribución de alimentos para familias damnificadas en Asunción. Tres personas fueron aprehendidas, dos policías resultaron heridos y familiares de los detenidos denunciaron presuntos abusos durante el procedimiento. Damnificados protagonizaron una batalla campal durante una entrega de víveres.",
-      "keyPoints": [
-        "Una gresca entre grupos de jóvenes interrumpió la distribución de alimentos para familias damnificadas en Asunción.",
-        "Damnificados protagonizaron una batalla campal durante una entrega de víveres."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Entrega de víveres a damnificados termina en batalla campal entre grupos rivales",
-          "url": "https://www.lanacion.com.py/pais/2026/12/30/entrega-de-viveres-a-damnificados-termina-en-batalla-campal-entre-grupos-rivales",
-          "publishedAt": "2026-12-30T14:10:05.000Z",
-          "image": "https://www.lanacion.com.py/resizer/k8uxY_tZmKF1v-zAtZY9m7IRJyI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/Z3V5HYZLNNHU5JHYGYV3AOAQ6U.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Violento enfrentamiento durante entrega de víveres en la Costanera Sur deja detenidos y denuncias de tortura",
-          "url": "https://elnacional.com.py/nacionales/violento-enfrentamiento-durante-entrega-viveres-costanera-sur-deja-detenidos-denuncias-tortura-n117516",
-          "publishedAt": "2026-12-30T14:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b35024ea23e0.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Video: Disturbio durante entrega de víveres en la Costanera termina con detenidos y policías heridos",
-          "url": "https://www.abc.com.py/policiales/2026/12/30/video-disturbio-durante-entrega-de-viveres-en-la-costanera-termina-con-detenidos-y-policias-heridos",
-          "publishedAt": "2026-12-30T03:10:09.000Z",
-          "image": "https://www.abc.com.py/resizer/nxmzFf33C8slxjzwzrV1S9FMj5U=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/P3FNQXL2UVHBZJ3KWR6PBXKY3M.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b35024ea23e0.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/violento-enfrentamiento-durante-entrega-viveres-costanera-sur-deja-detenidos-denuncias-tortura-n117516"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 13.85
+      "score": 16.29
     },
     {
       "id": "ev-0uudqcs",
@@ -909,7 +648,8 @@
       "keyPoints": [
         "Trump aseguró que Rubio dialoga con representantes cubanos, mientras La Habana negó negociaciones y crecen las críticas al ataque.",
         "El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país.",
-        "ONG denunciaron arrestos y vigilancia de disidentes cubanos tras el ataque de EE."
+        "El presidente estadounidense, Donald Trump, afirmó el martes que Estados Unidos mantenía unas \"conversaciones extremadamente buenas\" con Cuba tras haber bombardeado el puerto de La Habana, mientras que la mayor parte de la comunidad internacional ha…",
+        "«Es más urgente que nunca que las autoridades de los Estados Unidos de América y de Cuba entablen un diálogo sincero y constructivo para evitar cualquier iniciativa que pueda agravar aún más las difíciles condiciones de…"
       ],
       "category": "internacional",
       "scope": "internacional",
@@ -917,6 +657,22 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Papa León: Cuba y Estados Unidos deben dialogar por el bien del pueblo cubano",
+          "url": "https://www.adndigital.com.py/papa-leon-cuba-y-estados-unidos-deben-dialogar-por-el-bien-del-pueblo-cubano",
+          "publishedAt": "2026-12-30T17:19:01.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/06/whatsapp-image-2026-06-28-at-100308.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "El papa llama a un \"diálogo constructivo\" entre EEUU y Cuba",
+          "url": "https://elnacional.com.py/mundo/el-papa-llama-dialogo-constructivo-eeuu-cuba-n117517",
+          "publishedAt": "2026-12-30T16:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3504c6e9c59.jpg"
+        },
         {
           "sourceId": "elnacional",
           "sourceName": "El Nacional",
@@ -1005,9 +761,320 @@
       },
       "firstSeenAt": "2026-12-30T03:27:02.261Z",
       "firstSlot": "manana",
+      "updatedAt": "2026-12-30T19:37:19.630Z",
+      "updatedSlot": "tarde",
+      "score": 15.31
+    },
+    {
+      "id": "ev-05fvnci",
+      "title": "Foro Multisectorial exige justicia, rechaza nuevos impuestos y ratifica espíritu solidario",
+      "summary": "El Foro Multisectorial, integrado por más de 60 organizaciones, emitió un comunicado en el que pide al Gobierno un gasto coherente con las necesidades de la ciudadanía, además de rechazar la corrupción, la impunidad y nuevos impuestos. También expresaron el compromiso de seguir colaborando con los afectados por las inundaciones.",
+      "keyPoints": [
+        "El Foro Multisectorial, integrado por más de 60 organizaciones, emitió un comunicado en el que pide al Gobierno un gasto coherente con las necesidades de la ciudadanía, además de rechazar la corrupción, la impunidad y nuevos…",
+        "El Foro Multisectorial del Paraguay, integrado por 63 gremios empresariales, productivos y de la sociedad civil, emitió un comunicado en el que reafirma su compromiso con la tolerancia cero a la corrupción, la responsabilidad fiscal y…",
+        "El Tribunal de Apelación Especializado en Delitos Económicos y Crimen Organizado, Primera Sala, confirmó este martes la prisión preventiva de Carlos Pereira y Emilio Argaña, exconsejeros del Instituto de Previsión Social (IPS).",
+        "Fiscalía destaca imputaciones en el caso Ueno Bank; Gobierno urge evacuar Alberdi tras activación de alerta roja por la crecida del río Paraguay; Paraguay respalda los esfuerzos de EE."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "LN PM: edición del 30 de diciembre",
+          "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/30/ln-pm-edicion-del-30-de-diciembre",
+          "publishedAt": "2026-12-30T15:41:46.000Z",
+          "image": "https://www.lanacion.com.py/resizer/1YzSa9Tnwgwi1xvVEy9lv-qw6zA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/LEVXAVRYE5DDDJ6VBT4E7BWCVE.png"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Foro Multisectorial exige tolerancia cero a la corrupción y rechaza nuevos impuestos",
+          "url": "https://www.ultimahora.com/foro-multisectorial-exige-tolerancia-cero-a-la-corrupcion-y-rechaza-nuevos-impuestos",
+          "publishedAt": "2026-12-30T15:13:36.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Foro Multisectorial exige justicia, rechaza nuevos impuestos y ratifica espíritu solidario",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario",
+          "publishedAt": "2026-12-30T10:46:30.000Z",
+          "image": "https://www.lanacion.com.py/resizer/qGQUFtsgoBgTUVX28NlYiSPqJOQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/QAXYUJAD3RAGPFXM6OGCL5UKHU.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Ueno BanK: tribunal ratificó prisión preventiva para exconsejeros de IPS",
+          "url": "https://www.lanacion.com.py/politica/2026/12/29/caso-ueno-bank-tribunal-ratifico-prision-preventiva-para-exconsejeros-de-ips",
+          "publishedAt": "2026-12-30T00:55:49.000Z",
+          "image": "https://www.lanacion.com.py/resizer/wcOMvvy92mfBaImihZEy9SPdUbQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YO6ELBF2XJGDJDVC2VZII7IYHY.png"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Caso Ueno: ratifican prisión preventiva para exconsejeros del IPS",
+          "url": "https://www.abc.com.py/nacionales/2026/12/29/caso-ueno-ratifican-prision-preventiva-para-exconsejeros-del-ips",
+          "publishedAt": "2026-12-29T23:49:40.000Z",
+          "image": "https://www.abc.com.py/resizer/V8hTr-WXwiEJq5T-eGqNdyQNKww=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2JKLEJBN7FDZRA72Y5N3BJQSS4.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/QAXYUJAD3RAGPFXM6OGCL5UKHU.jpeg?auth=911e477dd6478ae022b5e324168f4026ad0ab26ef1e1bb7576258100751a31d7&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 12.39
+      "score": 14.67
+    },
+    {
+      "id": "ev-0n8rwl9",
+      "title": "El último aplauso del audiovisual paraguayo a un referente: Jero Buman",
+      "summary": "Jero Buman fue un destacado realizador audiovisual y director de fotografía, referente en obras como “El Apartamento” y “Pedro Undercover”. Foto: Archivo El fallecimiento del director, productor y director de fotografía Jerónimo Buman Muñoz, ocurrido este martes 29 de diciembre, a los 53 años, causó profunda consternación entre profesionales e instituciones del sector audiovisual paraguayo.",
+      "keyPoints": [
+        "Jero Buman fue un destacado realizador audiovisual y director de fotografía, referente en obras como “El Apartamento” y “Pedro Undercover”.",
+        "El fallecimiento del director, productor y director de fotografía Jerónimo Buman Muñoz, ocurrido este martes 29 de diciembre, a los 53 años, causó profunda consternación entre profesionales e instituciones del sector audiovisual paraguayo.",
+        "El fallecimiento de Jero Buman , reconocido realizador audiovisual e impulsor de las bicisendas en nuestro país, causó una gran conmoción en la escena artística y también en los aficionados al ciclismo."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Jero Buman será despedido esta tarde con una caravana de bicicletas",
+          "url": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/30/jero-buman-sera-despedido-esta-tarde-con-una-caravana-de-bicicletas",
+          "publishedAt": "2026-12-30T13:55:23.000Z",
+          "image": "https://www.abc.com.py/resizer/jYHy1WrnJ37BT1W0MvDO1dRI50w=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/LYKWUGV6K5GR3PRBDYI2HQUFPA.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El último aplauso del audiovisual paraguayo a un referente: Jero Buman",
+          "url": "https://www.lanacion.com.py/espectaculo/2026/12/30/el-ultimo-aplauso-del-audiovisual-paraguayo-a-un-referente-jero-buman",
+          "publishedAt": "2026-12-30T11:49:59.000Z",
+          "image": "https://www.lanacion.com.py/resizer/cPy3MtnCum0RTtmlf0rDaNcRmLs=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BDGE4GPNTREPPE7WHIOGLRHCCM.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "El audiovisual paraguayo despide a Jero Buman, referente de una generación de realizadores",
+          "url": "https://elnacional.com.py/agenda-cultural/el-audiovisual-paraguayo-despide-jero-buman-referente-una-generacion-realizadores-n117497",
+          "publishedAt": "2026-12-29T20:50:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3428fb18fb0.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Hallan sin vida al reconocido ciclista y activista urbano Jero Buman",
+          "url": "https://elnacional.com.py/nacionales/hallan-vida-reconocido-ciclista-activista-urbano-jero-buman-n117496",
+          "publishedAt": "2026-12-29T19:22:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b3408c86cb06.jpeg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Muere Jero Buman, conocido realizador audiovisual e impulsor de las bicisendas",
+          "url": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/29/muere-jero-buman-conocido-realizador-audiovisual-e-impulsor-de-las-bicisendas",
+          "publishedAt": "2026-12-29T19:18:26.000Z",
+          "image": "https://www.abc.com.py/resizer/uJOPUrEgm9NkisBR0e8418TaJWo=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/6ARCA2T47NECVIN2LZ4L6MWWLY.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Hallan sin vida a realizador audiovisual Jerónimo Buman Muñoz",
+          "url": "https://www.lanacion.com.py/espectaculo/2026/12/29/hallan-sin-vida-a-realizador-audiovisual-jeronimo-buman-munoz",
+          "publishedAt": "2026-12-29T19:12:35.000Z",
+          "image": "https://www.lanacion.com.py/resizer/0C7G9dtSGiV5BX7Hkv6y1_wBDTA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/AQPWXTNARZF5HIDSTO5XXDNIZY.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BDGE4GPNTREPPE7WHIOGLRHCCM.jpeg?auth=3e2f3fe158cb4e09b5c05e54f94e629a08b0e909ee97eefdc4887dc1eee7b39e&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/espectaculo/2026/12/30/el-ultimo-aplauso-del-audiovisual-paraguayo-a-un-referente-jero-buman"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T15:57:31.763Z",
+      "updatedSlot": "tarde",
+      "score": 14.53
+    },
+    {
+      "id": "ev-1cnmn0p",
+      "title": "Paraguay respalda a Trump sobre Cuba y ratifica su alianza con EE. UU.",
+      "summary": "El Gobierno de Pedro Alliana expresó su pleno respaldo a las iniciativas del presidente estadounidense, Donald Trump, con relación a Cuba y reafirmó su alineamiento con Washington en materia de seguridad regional, combate al narcotráfico y lucha contra el crimen organizado transnacional.",
+      "keyPoints": [
+        "El Gobierno de Pedro Alliana expresó su pleno respaldo a las iniciativas del presidente estadounidense, Donald Trump, con relación a Cuba y reafirmó su alineamiento con Washington en materia de seguridad regional, combate al narcotráfico y…",
+        "Seúl, 30 dic (EFE).- El líder norcoreano, Kim Jong-un, acusó a EE.UU. de cruzar una \"línea roja\" por su ataque contra Cuba, aunque destacó que mantiene una \"excelente\" relación personal con el presidente estadounidense, Donald Trump…",
+        "En el marco del desarrollo de la Cumbre de las Américas, Paraguay expresó su respaldo al plan impulsado por el presidente de los Estados Unidos, Donald Trump, para erradicar el régimen dictatorial en Cuba que cumplirá…",
+        "El presidente colombiano respaldó además \"la determinación\" de su homólogo estadounidense, Donald Trump, y ha instado \"a todas las democracias del mundo\" a sumarse \"a la defensa de la libertad del pueblo cubano\"."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay respalda a Trump sobre Cuba y ratifica su alianza con EE. UU.",
+          "url": "https://elnacional.com.py/politica/paraguay-respalda-trump-sobre-cuba-ratifica-su-alianza-ee-uu-n117502",
+          "publishedAt": "2026-12-30T11:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b34935852471.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Paraguay respalda los esfuerzos de EE. UU. para que Cuba recupere su libertad y democracia",
+          "url": "https://www.lanacion.com.py/politica/2026/12/30/paraguay-respalda-los-esfuerzos-de-ee-uu-para-que-cuba-recupere-su-libertad-y-democracia",
+          "publishedAt": "2026-12-30T10:01:06.000Z",
+          "image": "https://www.lanacion.com.py/resizer/OrMOBVmRS_wuXUxOmqUy5lEWAC0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UMBEUVBW3RGCFCWJTYU7ECZFAI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El líder norcoreano condena el ataque a Cuba aunque destaca su buena relación con Trump",
+          "url": "https://www.abc.com.py/internacionales/2026/12/30/el-lider-norcoreano-condena-el-ataque-a-cuba-aunque-destaca-su-buena-relacion-con-trump",
+          "publishedAt": "2026-12-30T06:35:07.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "De la Espriella manifiesta a Rubio el apoyo de Colombia al ataque de EE.UU. contra Cuba",
+          "url": "https://www.abc.com.py/internacionales/2026/12/29/de-la-espriella-manifiesta-a-rubio-el-apoyo-de-colombia-al-ataque-de-eeuu-contra-cuba",
+          "publishedAt": "2026-12-30T00:50:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "De la Espriella aplaude el ataque de EEUU contra Cuba",
+          "url": "https://elnacional.com.py/mundo/de-espriella-aplaude-ataque-eeuu-cuba-n117481",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6b05b798b9d5e.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b34935852471.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/paraguay-respalda-trump-sobre-cuba-ratifica-su-alianza-ee-uu-n117502"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T12:07:22.112Z",
+      "updatedSlot": "manana",
+      "score": 14.28
+    },
+    {
+      "id": "ev-0fi865l",
+      "title": "CGR detecta otros G. 20.000 millones de Conatel destinados a Ueno Bank",
+      "summary": "Seis exautoridades de la Comisión Nacional de Telecomunicaciones (Conatel) fueron imputadas ayer por la colocación, el 13 de octubre pasado, de G. 50.000 millones en Ueno Bank, monto que la Fiscalía señala como presunto perjuicio. Sin embargo, un informe reciente de la Contraloría General de la República (CGR) expone otra orden, del 15 de octubre –dos días después–, por G. 20.000 millones con el mismo destino: Ueno Bank, del Grupo Vázquez (presidido por el imputado Miguel Vázquez ).",
+      "keyPoints": [
+        "Seis exautoridades de la Comisión Nacional de Telecomunicaciones (Conatel) fueron imputadas ayer por la colocación, el 13 de octubre pasado, de G. 50.000 millones en Ueno Bank, monto que la Fiscalía señala como presunto perjuicio.",
+        "Los exdirectivos están acusados de estar tras la colocación de G. 50.000 millones en el fallido banco."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "CGR detecta otros G. 20.000 millones de Conatel destinados a Ueno Bank",
+          "url": "https://www.abc.com.py/politica/2026/12/30/cgr-detecta-otros-g-20000-millones-de-conatel-destinados-a-ueno-bank",
+          "publishedAt": "2026-12-30T15:21:47.000Z",
+          "image": "https://www.abc.com.py/resizer/jn5goBIFSIZ1nKb2bxqtCUlfeDA=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MYJLMFXINZHURHUR2BHYSYGJMU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Fiscalía imputa a 6 exjefes de Conatel",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/30/fiscalia-imputa-a-6-exjefes-de-conatel",
+          "publishedAt": "2026-12-30T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/FonDTgSIrQKUVbW8ctpXJl_2O-U=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZD3F2RHHQVEWZE2GNEGFYG4EJA.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Caso Ueno: imputan al expresidente y exdirectivos de Conatel",
+          "url": "https://elnacional.com.py/politica/caso-ueno-imputan-expresidente-exdirectivos-conatel-n117474",
+          "publishedAt": "2026-12-29T13:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b33a86a1cea6.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/MYJLMFXINZHURHUR2BHYSYGJMU.jpg?auth=67048c39133fa51c4f78d2c6549a7ce01581028bbae8036ff045f46ade9028b1&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/politica/2026/12/30/cgr-detecta-otros-g-20000-millones-de-conatel-destinados-a-ueno-bank"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T15:57:31.763Z",
+      "updatedSlot": "tarde",
+      "score": 13.65
+    },
+    {
+      "id": "ev-0h1nfs1",
+      "title": "Violento enfrentamiento durante entrega de víveres en la Costanera Sur deja detenidos y denuncias de tortura",
+      "summary": "Una gresca entre grupos de jóvenes interrumpió la distribución de alimentos para familias damnificadas en Asunción. Tres personas fueron aprehendidas, dos policías resultaron heridos y familiares de los detenidos denunciaron presuntos abusos durante el procedimiento. Damnificados protagonizaron una batalla campal durante una entrega de víveres.",
+      "keyPoints": [
+        "Una gresca entre grupos de jóvenes interrumpió la distribución de alimentos para familias damnificadas en Asunción.",
+        "Damnificados protagonizaron una batalla campal durante una entrega de víveres."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Entrega de víveres a damnificados termina en batalla campal entre grupos rivales",
+          "url": "https://www.lanacion.com.py/pais/2026/12/30/entrega-de-viveres-a-damnificados-termina-en-batalla-campal-entre-grupos-rivales",
+          "publishedAt": "2026-12-30T14:10:05.000Z",
+          "image": "https://www.lanacion.com.py/resizer/k8uxY_tZmKF1v-zAtZY9m7IRJyI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/Z3V5HYZLNNHU5JHYGYV3AOAQ6U.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Violento enfrentamiento durante entrega de víveres en la Costanera Sur deja detenidos y denuncias de tortura",
+          "url": "https://elnacional.com.py/nacionales/violento-enfrentamiento-durante-entrega-viveres-costanera-sur-deja-detenidos-denuncias-tortura-n117516",
+          "publishedAt": "2026-12-30T14:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b35024ea23e0.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Video: Disturbio durante entrega de víveres en la Costanera termina con detenidos y policías heridos",
+          "url": "https://www.abc.com.py/policiales/2026/12/30/video-disturbio-durante-entrega-de-viveres-en-la-costanera-termina-con-detenidos-y-policias-heridos",
+          "publishedAt": "2026-12-30T03:10:09.000Z",
+          "image": "https://www.abc.com.py/resizer/nxmzFf33C8slxjzwzrV1S9FMj5U=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/P3FNQXL2UVHBZJ3KWR6PBXKY3M.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/12/6b35024ea23e0.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/nacionales/violento-enfrentamiento-durante-entrega-viveres-costanera-sur-deja-detenidos-denuncias-tortura-n117516"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T15:57:31.763Z",
+      "updatedSlot": "tarde",
+      "score": 13.55
     },
     {
       "id": "ev-07bibio",
@@ -1083,7 +1150,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T12:07:22.112Z",
       "updatedSlot": "manana",
-      "score": 11.53
+      "score": 11.23
     },
     {
       "id": "ev-0t0t0tz",
@@ -1130,7 +1197,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 9.23
+      "score": 9
     },
     {
       "id": "ev-0jqujzi",
@@ -1172,7 +1239,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.92
+      "score": 8.62
     },
     {
       "id": "ev-0max3dl",
@@ -1214,7 +1281,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.92
+      "score": 8.62
     },
     {
       "id": "ev-1yvbk82",
@@ -1256,7 +1323,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.92
+      "score": 8.62
     },
     {
       "id": "ev-18yzxy3",
@@ -1294,7 +1361,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.8
+      "score": 8.5
     },
     {
       "id": "ev-0nnr7yo",
@@ -1336,7 +1403,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.67
+      "score": 8.37
     },
     {
       "id": "ev-0o1llot",
@@ -1378,7 +1445,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.46
+      "score": 8.16
     },
     {
       "id": "ev-0b4azo1",
@@ -1420,7 +1487,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.43
+      "score": 8.13
     },
     {
       "id": "ev-1bqbepd",
@@ -1462,7 +1529,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.13
+      "score": 8
     },
     {
       "id": "ev-04au89e",
@@ -1504,7 +1571,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.09
+      "score": 8
     },
     {
       "id": "ev-0c5sv6v",
@@ -1549,6 +1616,47 @@
       "score": 8
     },
     {
+      "id": "ev-0n865ix",
+      "title": "Ecuador endurece su ofensiva contra el crimen con toque de queda en seis provincias",
+      "summary": "La medida estará en vigor entre el 4 y el 10 de enero en las provincias de Guayas, El Oro, Manabí, Esmeraldas, Los Ríos y Santa Elena",
+      "keyPoints": [
+        "La medida estará en vigor entre el 4 y el 10 de enero en las provincias de Guayas, El Oro, Manabí, Esmeraldas, Los Ríos y Santa Elena"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Ecuador endurece su ofensiva contra el crimen con toque de queda en seis provincias",
+          "url": "https://elnacional.com.py/mundo/ecuador-endurece-su-ofensiva-crimen-toque-queda-seis-provincias-n117518",
+          "publishedAt": "2026-12-30T18:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2025/10/69022eb007862.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
+          "url": "https://www.abc.com.py/tecnologia/2026/12/29/ecuador-anuncia-toque-de-queda-nocturno-en-seis-provincias-por-operativos-contra-el-crimen",
+          "publishedAt": "2026-12-30T02:55:09.000Z",
+          "image": "https://www.abc.com.py/resizer/QNEWxwJwVJqHUA92TGs2YlsxM6s=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7YALIVTKYJFS7CTBCT4YTIMKCI.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2025/10/69022eb007862.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/mundo/ecuador-endurece-su-ofensiva-crimen-toque-queda-seis-provincias-n117518"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T19:37:19.630Z",
+      "updatedSlot": "tarde",
+      "score": 7.36
+    },
+    {
       "id": "ev-1onxrvt",
       "title": "Música en vivo y humor para despedir al 2026: agenda de shows para el miércoles 30",
       "summary": "Ripe Banana Skins ofrecerá este miércoles el “Mala Junta Vol. 2″ , un show en el que compartirán el escenario con Tempranos , luego de quince años. Será en Vöudevil Venue (Mcal. Estigarribia 1017 c/ Estados Unidos), a partir de las 21:30.",
@@ -1588,7 +1696,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T12:07:22.112Z",
       "updatedSlot": "manana",
-      "score": 7.09
+      "score": 6.78
     },
     {
       "id": "ev-0zh6col",
@@ -1639,7 +1747,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 6.92
+      "score": 6.62
     },
     {
       "id": "ev-165qu5d",
@@ -1681,7 +1789,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.92
+      "score": 5.62
     },
     {
       "id": "ev-083bibl",
@@ -1722,7 +1830,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.92
+      "score": 5.62
     },
     {
       "id": "ev-130dbxz",
@@ -1764,7 +1872,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.92
+      "score": 5.62
     },
     {
       "id": "ev-1o2btmh",
@@ -1806,7 +1914,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.92
+      "score": 5.62
     },
     {
       "id": "ev-02co1ct",
@@ -1839,7 +1947,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-1vcjkb7",
@@ -1872,7 +1980,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-11vwgu6",
@@ -1905,7 +2013,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-0zp1ufw",
@@ -1938,7 +2046,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-0am6twp",
@@ -1971,7 +2079,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-1jv0c1u",
@@ -2004,7 +2112,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-08rxr1u",
@@ -2037,7 +2145,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-15j6cxi",
@@ -2070,7 +2178,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
+      "score": 4.62
     },
     {
       "id": "ev-1ulrz85",
@@ -2103,36 +2211,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.92
-    },
-    {
-      "id": "ev-0n865ix",
-      "title": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
-      "summary": "\"Esta es una medida temporal, focalizada y acompañada de un importante despliegue de la Policía Nacional y las Fuerzas Armadas\", escribió Reimberg en su cuenta de la red social X, donde anunció la medida. Según el ministro, que durante esta semana dijo en medios que Ecuador estaba cerrando el año con una disminución de un 12 % en homicidios después de que 2025 registró un récord de 9.284 asesinatos, la medida busca \"intensificar las operaciones contra las estructuras criminales\".",
-      "keyPoints": [
-        "\"Esta es una medida temporal, focalizada y acompañada de un importante despliegue de la Policía Nacional y las Fuerzas Armadas\", escribió Reimberg en su cuenta de la red social X, donde anunció la medida."
-      ],
-      "category": "tecnologia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
-          "url": "https://www.abc.com.py/tecnologia/2026/12/29/ecuador-anuncia-toque-de-queda-nocturno-en-seis-provincias-por-operativos-contra-el-crimen",
-          "publishedAt": "2026-12-30T02:55:09.000Z",
-          "image": "https://www.abc.com.py/resizer/QNEWxwJwVJqHUA92TGs2YlsxM6s=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/7YALIVTKYJFS7CTBCT4YTIMKCI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T03:27:02.261Z",
-      "updatedSlot": "manana",
-      "score": 4.91
+      "score": 4.62
     },
     {
       "id": "ev-0g731ti",
@@ -2161,7 +2240,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.81
+      "score": 4.5
     },
     {
       "id": "ev-19dx4o2",
@@ -2190,7 +2269,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.51
+      "score": 4.21
     },
     {
       "id": "ev-0suf0hn",
@@ -2223,7 +2302,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.49
+      "score": 4.18
     },
     {
       "id": "ev-1vggi4e",
@@ -2256,7 +2335,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.38
+      "score": 4.07
     },
     {
       "id": "ev-0qrkfrx",
@@ -2289,7 +2368,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.33
+      "score": 4.02
     },
     {
       "id": "ev-1kuiz1t",
@@ -2322,7 +2401,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.27
+      "score": 4
     },
     {
       "id": "ev-01tsmg2",
@@ -2355,7 +2434,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.26
+      "score": 4
     },
     {
       "id": "ev-16fnko5",
@@ -2388,7 +2467,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.25
+      "score": 4
     },
     {
       "id": "ev-0ox1lss",
@@ -2421,7 +2500,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.42
+      "score": 2.12
     },
     {
       "id": "ev-0jjd1ym",
@@ -2454,7 +2533,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.42
+      "score": 2.12
     },
     {
       "id": "ev-0v4ncjw",
@@ -2483,7 +2562,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.41
+      "score": 2.11
     }
   ],
   "runs": [
@@ -2514,6 +2593,13 @@
       "added": 0,
       "updated": 9,
       "candidates": 12
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-30T19:37:19.630Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 9
     }
   ]
 }
