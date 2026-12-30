@@ -1,27 +1,50 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-30T19:37:19.630Z",
+  "generatedAt": "2026-12-30T23:07:17.156Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
   "events": [
     {
       "id": "ev-0jrkyiz",
-      "title": "Gobierno urge evacuar Alberdi tras activación de alerta roja por la crecida del río Paraguay",
-      "summary": "El gobierno del jefe de Estado, Pedro Alliana, realizó este miércoles 30 de diciembre un llamado urgente a los pobladores de Alberdi, departamento de Ñeembucú, a quienes se les insta a concretar la evacuación inmediata ante la crecida de las aguas.",
+      "title": "Río Paraguay se mantiene en 9,33 metros, pero subió 3 cm en 24 horas",
+      "summary": "La Administración Nacional de Navegación y Puertos (ANNP) informó que el río Paraguay se mantuvo estable en 9,33 metros en el Puerto de Asunción , según el reporte de las 16:00 . La medición no presentó variaciones en comparación con la lectura realizada a las 07:00 de hoy.",
       "keyPoints": [
-        "El gobierno del jefe de Estado, Pedro Alliana, realizó este miércoles 30 de diciembre un llamado urgente a los pobladores de Alberdi, departamento de Ñeembucú, a quienes se les insta a concretar la evacuación inmediata ante…",
-        "El Gobierno insta a evacuar Alberdi ante la crecida del río Paraguay y advierte que la Justicia podrá intervenir para garantizar la protección de niños, niñas y adolescentes.",
-        "El Gobierno declaró Alerta Roja en Alberdi ante el riesgo de desborde del río Paraguay y solicitó la evacuación inmediata de las familias.",
-        "Nicolás Sotelo señaló que se enteró esta mañana del comunicado de Presidencia sobre la posibilidad de solicitar órdenes judiciales para evacuar a niños y adolescentes."
+        "La Administración Nacional de Navegación y Puertos (ANNP) informó que el río Paraguay se mantuvo estable en 9,33 metros en el Puerto de Asunción , según el reporte de las 16:00 .",
+        "Tras cerrar el martes en 9,30 metros en el Puerto de Asunción, el río Paraguay amaneció hoy en 9,33 metros, según la última lectura de la Gerencia de Navegación e Hidrografía de la Administración Nacional de…",
+        "El río Paraguay se acerca a los 10 metros de altura en capital."
       ],
-      "category": "politica",
+      "category": "pais",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Río Paraguay se mantiene en 9,33 metros, pero subió 3 cm en 24 horas",
+          "url": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas",
+          "publishedAt": "2026-12-30T22:55:03.000Z",
+          "image": "https://www.abc.com.py/resizer/wppwJewp_15EMNw1ph5J9jxIsw8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2RAQMVML2NGCLPUNOAZXX4MG6U.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ministro aclara que el Ejecutivo no retirará compulsivamente a los niños de Alberdi",
+          "url": "https://www.lanacion.com.py/politica/2026/12/30/ministro-aclara-que-el-ejecutivo-no-retirara-compulsivamente-a-los-ninos-de-alberdi",
+          "publishedAt": "2026-12-30T22:45:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Hne_MI1Jxv9Gjx5V0UO6sdb5vXA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ORQ526SR7RDJLEXU4XPFORDNKA.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Gobierno pedirá orden judicial para evacuar a niños de Alberdi si es necesario",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/ministerio-de-la-ninez-pedira-orden-judicial-para-evacuar-a-familias-con-ninos-en-alberdi",
+          "publishedAt": "2026-12-30T20:56:17.000Z",
+          "image": "https://www.abc.com.py/resizer/3prvIwAVUPXXwg9KSgJXyT2hWds=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/LNRCXMFZSFGWBJYPRX4X2CI7CI.jpg"
+        },
         {
           "sourceId": "npy",
           "sourceName": "NPY",
@@ -216,15 +239,145 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/DIAUMET4NFGC3GF6SITCFXG55U.jpg?auth=0ce85f2c36c54f92539f9525dc182c9cc5b5158d5a91bf4f8278de6d325f66f3&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/30/gobierno-urge-evacuar-alberdi-tras-activacion-de-alerta-roja-por-la-crecida-del-rio-paraguay"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/2RAQMVML2NGCLPUNOAZXX4MG6U.jpg?auth=da08cb92b7f04916c40b97b4f32044bd0cf53f5f20d4aacb94f80abf3a841b6c&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas"
       },
       "firstSeenAt": "2026-12-30T03:27:02.261Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-30T19:37:19.630Z",
+      "updatedAt": "2026-12-30T23:07:17.156Z",
       "updatedSlot": "tarde",
-      "score": 23.81
+      "score": 23.98
+    },
+    {
+      "id": "ev-1n21sfk",
+      "title": "El operativo de la Essap en las inundaciones: elevan equipos y preparan 200 baños para albergues",
+      "summary": "La Empresa de Servicios Sanitarios del Paraguay (ESSAP) dio a conocer los detalles de su plan de contingencia , diseñado con el objetivo principal de evitar cortes en el servicio de agua potable pese a la catástrofe climática que golpea al país, incluidas las inundaciones .",
+      "keyPoints": [
+        "La Empresa de Servicios Sanitarios del Paraguay (ESSAP) dio a conocer los detalles de su plan de contingencia , diseñado con el objetivo principal de evitar cortes en el servicio de agua potable pese a la…",
+        "La Administración Nacional de Electricidad (ANDE) y la Empresa de Servicios Sanitarios del Paraguay (ESSAP) activaron planes de contingencia ante la incesante crecida del río Paraguay, que amenaza con inundar la subestación eléctrica de Puerto Botánico…"
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El operativo de la Essap en las inundaciones: elevan equipos y preparan 200 baños para albergues",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/el-operativo-de-la-essap-en-las-inundaciones-elevan-equipos-y-preparan-200-banos-para-albergues",
+          "publishedAt": "2026-12-30T20:01:49.000Z",
+          "image": "https://www.abc.com.py/resizer/wNlJ9cFvJs57QScCq176NxVmVAI=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NVATDPNIBBCTVCW7MGHU6W7UF4.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "ANDE promete evitar que Asunción quede sin agua si se inunda planta de Viñas Cué",
+          "url": "https://www.adndigital.com.py/ande-promete-evitar-que-asuncion-quede-sin-agua-si-se-inunda-planta-de-vinas-cue",
+          "publishedAt": "2026-12-30T14:08:17.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-22-at-173151.jpeg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "ANDE y ESSAP activan plan de contingencia ante riesgo de inundación en subestación",
+          "url": "https://www.telefuturo.com.py/ande-y-essap-activan-plan-de-contingencia-ante-riesgo-de-inundacion-en-subestacion",
+          "publishedAt": "2026-12-30T14:06:38.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "ANDE y ESSAP activan planes de contingencia ante una mayor crecida del río Paraguay",
+          "url": "https://elnacional.com.py/politica/ande-essap-activan-planes-contingencia-una-mayor-crecida-rio-paraguay-n117504",
+          "publishedAt": "2026-12-30T12:00:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b326b5f32222.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Crecida amenaza servicios básicos: la Ande y Essap refuerzan medidas",
+          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/30/crecida-amenaza-servicios-basicos-la-ande-y-essap-refuerzan-medidas",
+          "publishedAt": "2026-12-30T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hd3cvO-QgVT5RyxhmOkdNol9s3w=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M3UTF3VSZRFPTDYKTRJEVPP6OU.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Río Paraguay podría alcanzar los 9,50 m en Asunción en los primeros días de enero",
+          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/29/audio-rio-paraguay-podria-alcanzar-los-950-m-en-asuncion-en-los-primeros-dias-de-enero",
+          "publishedAt": "2026-12-30T00:44:09.000Z",
+          "image": "https://www.abc.com.py/resizer/2jvqIXSnwMFtITYQ0dgjcSfjpOU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/V4VCSASDUFG6LAEYYG5EOANXUY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: ANDE asegura que Viñas Cué tendrá luz aunque el río deje fuera de servicio la subestación Puerto Botánico",
+          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/29/audio-ande-asegura-que-vinas-cue-tendra-luz-aunque-el-rio-deje-fuera-de-servicio-la-subestacion-puerto-botanico",
+          "publishedAt": "2026-12-30T00:26:20.000Z",
+          "image": "https://www.abc.com.py/resizer/eo0XxTIEhYHg8nfAiJ8eYMJrKh0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SENHJW76LJBFRNEBO6WFWNUYXA.jfif"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Dos procesados por caso Ueno Bank tenían celulares iPhone en sus celdas",
+          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/29/audio-dos-procesados-por-caso-ueno-bank-tenian-celulares-iphone-en-sus-celdas",
+          "publishedAt": "2026-12-30T00:22:19.000Z",
+          "image": "https://www.abc.com.py/resizer/6DCJUJrsKPsXWHP1eLzsGIVTx_0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/Z6PMJMLSEZA3DPQ42SOMUM3LFY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Río Paraguay podría alcanzar los 9,50 m en Asunción en los primeros días de enero",
+          "url": "https://www.abc.com.py/clima/2026/12/29/rio-paraguay-podria-alcanzar-los-950-m-en-asuncion-en-los-primeros-dias-de-enero",
+          "publishedAt": "2026-12-29T23:41:37.000Z",
+          "image": "https://www.abc.com.py/resizer/Z4F8grJxjKpZR6uGIWblVqT18iM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/YKBTUK7LUZEINPCC5VUCVWUXR4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Caso Ueno: hallan celulares en poder de exdirectivos durante requisa",
+          "url": "https://www.lanacion.com.py/pais/2026/12/29/caso-ueno-hallan-celulares-en-poder-de-exdirectivos-durante-requisa",
+          "publishedAt": "2026-12-29T23:08:41.000Z",
+          "image": "https://www.lanacion.com.py/resizer/uNxZ2IkTdxqP44JXQaSs5Q4KgI0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZRLA434NTBBAXPHPX76CREFAOE.jpeg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Incautan celulares iPhone de dos procesados por el caso Ueno Bank en sus celdas",
+          "url": "https://www.adndigital.com.py/incautan-celulares-iphone-de-dos-procesados-por-el-caso-ueno-bank-en-sus-celdas",
+          "publishedAt": "2026-12-29T21:46:55.000Z",
+          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-29-at-184605.jpeg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Ande y Essap activan plan de contingencia y coordinan acciones ante la crecida del río",
+          "url": "https://www.lanacion.com.py/negocios/2026/12/29/ande-y-essap-activan-plan-de-contingencia-y-coordinan-acciones-ante-la-crecida-del-rio",
+          "publishedAt": "2026-12-29T20:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/UsLhY_oQlq_QvpvPoKZaoO-1Adg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OXRCEWBACJCKVOHDDGNSRG45VE.jpeg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Incautan celulares a dos procesados por el caso ueno bank",
+          "url": "https://elnacional.com.py/nacionales/incautan-celulares-dos-procesados-caso-ueno-bank-n117495",
+          "publishedAt": "2026-12-29T19:17:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b34076c5567d.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/NVATDPNIBBCTVCW7MGHU6W7UF4.jpg?auth=175de05a5422083d03b7b8fd9e983c357bb85361aeda1cf689b0eb51671096e4&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/30/el-operativo-de-la-essap-en-las-inundaciones-elevan-equipos-y-preparan-200-banos-para-albergues"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T23:07:17.156Z",
+      "updatedSlot": "tarde",
+      "score": 20.74
     },
     {
       "id": "ev-0nmfa87",
@@ -348,131 +501,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T19:37:19.630Z",
       "updatedSlot": "tarde",
-      "score": 20.97
-    },
-    {
-      "id": "ev-1n21sfk",
-      "title": "ANDE y ESSAP activan planes de contingencia ante una mayor crecida del río Paraguay",
-      "summary": "Ambas instituciones preparan alternativas para garantizar el suministro de electricidad y agua potable ante un eventual aumento del nivel del río. La Administración Nacional de Electricidad (ANDE) y la Empresa de Servicios Sanitarios del Paraguay (ESSAP) activaron planes de contingencia ante la incesante crecida del río Paraguay, que amenaza con inundar la subestación eléctrica de Puerto Botánico en Asunción.",
-      "keyPoints": [
-        "Ambas instituciones preparan alternativas para garantizar el suministro de electricidad y agua potable ante un eventual aumento del nivel del río.",
-        "La Administración Nacional de Electricidad (ANDE) y la Empresa de Servicios Sanitarios del Paraguay (ESSAP) activaron planes de contingencia ante la incesante crecida del río Paraguay, que amenaza con inundar la subestación eléctrica de Puerto Botánico…",
-        "Aguas circundan estación Botánico que provee servicio a vastas zonas y es clave para funcionamiento de planta de Viñas Cue.",
-        "La crecida permanente del río hace que se tema que la planta de tratamiento de la Essap en Viñas Cué quede bajo agua, lo que implicaría que Asunción y el Área Metropolitana carezcan del servicio de…"
-      ],
-      "category": "economia",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "ANDE promete evitar que Asunción quede sin agua si se inunda planta de Viñas Cué",
-          "url": "https://www.adndigital.com.py/ande-promete-evitar-que-asuncion-quede-sin-agua-si-se-inunda-planta-de-vinas-cue",
-          "publishedAt": "2026-12-30T14:08:17.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-22-at-173151.jpeg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "ANDE y ESSAP activan plan de contingencia ante riesgo de inundación en subestación",
-          "url": "https://www.telefuturo.com.py/ande-y-essap-activan-plan-de-contingencia-ante-riesgo-de-inundacion-en-subestacion",
-          "publishedAt": "2026-12-30T14:06:38.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "ANDE y ESSAP activan planes de contingencia ante una mayor crecida del río Paraguay",
-          "url": "https://elnacional.com.py/politica/ande-essap-activan-planes-contingencia-una-mayor-crecida-rio-paraguay-n117504",
-          "publishedAt": "2026-12-30T12:00:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b326b5f32222.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Crecida amenaza servicios básicos: la Ande y Essap refuerzan medidas",
-          "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/30/crecida-amenaza-servicios-basicos-la-ande-y-essap-refuerzan-medidas",
-          "publishedAt": "2026-12-30T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/hd3cvO-QgVT5RyxhmOkdNol9s3w=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/M3UTF3VSZRFPTDYKTRJEVPP6OU.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Río Paraguay podría alcanzar los 9,50 m en Asunción en los primeros días de enero",
-          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/29/audio-rio-paraguay-podria-alcanzar-los-950-m-en-asuncion-en-los-primeros-dias-de-enero",
-          "publishedAt": "2026-12-30T00:44:09.000Z",
-          "image": "https://www.abc.com.py/resizer/2jvqIXSnwMFtITYQ0dgjcSfjpOU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/V4VCSASDUFG6LAEYYG5EOANXUY.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: ANDE asegura que Viñas Cué tendrá luz aunque el río deje fuera de servicio la subestación Puerto Botánico",
-          "url": "https://www.abc.com.py/730am/ancho-perfil/2026/12/29/audio-ande-asegura-que-vinas-cue-tendra-luz-aunque-el-rio-deje-fuera-de-servicio-la-subestacion-puerto-botanico",
-          "publishedAt": "2026-12-30T00:26:20.000Z",
-          "image": "https://www.abc.com.py/resizer/eo0XxTIEhYHg8nfAiJ8eYMJrKh0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/SENHJW76LJBFRNEBO6WFWNUYXA.jfif"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "AUDIO: Dos procesados por caso Ueno Bank tenían celulares iPhone en sus celdas",
-          "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/29/audio-dos-procesados-por-caso-ueno-bank-tenian-celulares-iphone-en-sus-celdas",
-          "publishedAt": "2026-12-30T00:22:19.000Z",
-          "image": "https://www.abc.com.py/resizer/6DCJUJrsKPsXWHP1eLzsGIVTx_0=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/Z6PMJMLSEZA3DPQ42SOMUM3LFY.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Río Paraguay podría alcanzar los 9,50 m en Asunción en los primeros días de enero",
-          "url": "https://www.abc.com.py/clima/2026/12/29/rio-paraguay-podria-alcanzar-los-950-m-en-asuncion-en-los-primeros-dias-de-enero",
-          "publishedAt": "2026-12-29T23:41:37.000Z",
-          "image": "https://www.abc.com.py/resizer/Z4F8grJxjKpZR6uGIWblVqT18iM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/YKBTUK7LUZEINPCC5VUCVWUXR4.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Caso Ueno: hallan celulares en poder de exdirectivos durante requisa",
-          "url": "https://www.lanacion.com.py/pais/2026/12/29/caso-ueno-hallan-celulares-en-poder-de-exdirectivos-durante-requisa",
-          "publishedAt": "2026-12-29T23:08:41.000Z",
-          "image": "https://www.lanacion.com.py/resizer/uNxZ2IkTdxqP44JXQaSs5Q4KgI0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZRLA434NTBBAXPHPX76CREFAOE.jpeg"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Incautan celulares iPhone de dos procesados por el caso Ueno Bank en sus celdas",
-          "url": "https://www.adndigital.com.py/incautan-celulares-iphone-de-dos-procesados-por-el-caso-ueno-bank-en-sus-celdas",
-          "publishedAt": "2026-12-29T21:46:55.000Z",
-          "image": "https://adnpy.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/whatsapp-image-2026-12-29-at-184605.jpeg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Ande y Essap activan plan de contingencia y coordinan acciones ante la crecida del río",
-          "url": "https://www.lanacion.com.py/negocios/2026/12/29/ande-y-essap-activan-plan-de-contingencia-y-coordinan-acciones-ante-la-crecida-del-rio",
-          "publishedAt": "2026-12-29T20:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/UsLhY_oQlq_QvpvPoKZaoO-1Adg=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OXRCEWBACJCKVOHDDGNSRG45VE.jpeg"
-        },
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Incautan celulares a dos procesados por el caso ueno bank",
-          "url": "https://elnacional.com.py/nacionales/incautan-celulares-dos-procesados-caso-ueno-bank-n117495",
-          "publishedAt": "2026-12-29T19:17:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b34076c5567d.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/12/6b326b5f32222.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/ande-essap-activan-planes-contingencia-una-mayor-crecida-rio-paraguay-n117504"
-      },
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T15:57:31.763Z",
-      "updatedSlot": "tarde",
-      "score": 20.54
+      "score": 20.68
     },
     {
       "id": "ev-12xrg9k",
@@ -555,7 +584,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 17.41
+      "score": 17.12
     },
     {
       "id": "ev-1u676tf",
@@ -639,17 +668,17 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 16.29
+      "score": 16
     },
     {
       "id": "ev-0uudqcs",
-      "title": "Trump afirma que mantiene “conversaciones extremadamente buenas” con Cuba",
-      "summary": "Trump aseguró que Rubio dialoga con representantes cubanos, mientras La Habana negó negociaciones y crecen las críticas al ataque. El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país.",
+      "title": "El papa llama a un \"diálogo constructivo\" entre EEUU y Cuba",
+      "summary": "El presidente estadounidense, Donald Trump, afirmó el martes que Estados Unidos mantenía unas \"conversaciones extremadamente buenas\" con Cuba tras haber bombardeado el puerto de La Habana, mientras que la mayor parte de la comunidad internacional ha instado a Washington a abstenerse de realizar cualquier nueva agresión.",
       "keyPoints": [
-        "Trump aseguró que Rubio dialoga con representantes cubanos, mientras La Habana negó negociaciones y crecen las críticas al ataque.",
-        "El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país.",
         "El presidente estadounidense, Donald Trump, afirmó el martes que Estados Unidos mantenía unas \"conversaciones extremadamente buenas\" con Cuba tras haber bombardeado el puerto de La Habana, mientras que la mayor parte de la comunidad internacional ha…",
-        "«Es más urgente que nunca que las autoridades de los Estados Unidos de América y de Cuba entablen un diálogo sincero y constructivo para evitar cualquier iniciativa que pueda agravar aún más las difíciles condiciones de…"
+        "\"No hay en estos momentos negociación, ni proceso de diálogo estructurado entre Cuba y EEUU\", afirmó el viceministro de Relaciones Exteriores cubano Carlos Fernández de Cossío, en la red social X.",
+        "«Es más urgente que nunca que las autoridades de los Estados Unidos de América y de Cuba entablen un diálogo sincero y constructivo para evitar cualquier iniciativa que pueda agravar aún más las difíciles condiciones de…",
+        "Trump aseguró que Rubio dialoga con representantes cubanos, mientras La Habana negó negociaciones y crecen las críticas al ataque."
       ],
       "category": "internacional",
       "scope": "internacional",
@@ -657,6 +686,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El Gobierno de Cuba asegura que en estos momentos no hay una negociación con EEUU",
+          "url": "https://www.abc.com.py/internacionales/2026/12/30/el-gobierno-de-cuba-asegura-que-en-estos-momentos-no-hay-una-negociacion-con-eeuu",
+          "publishedAt": "2026-12-30T22:45:07.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
         {
           "sourceId": "adn",
           "sourceName": "ADN Digital",
@@ -755,15 +792,15 @@
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/PZL6PXBJYZFPRKCC4HTI4SQVF4.jpg?auth=a0cd26b515b5d8474c5207609d11fd6d854ca2c7b2e916e72e7a35835de22573&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/mundo/2026/12/30/trump-afirma-que-mantiene-conversaciones-extremadamente-buenas-con-cuba"
+        "url": "https://statics.elnacional.com.py/2026/12/6b3504c6e9c59.jpg",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/mundo/el-papa-llama-dialogo-constructivo-eeuu-cuba-n117517"
       },
       "firstSeenAt": "2026-12-30T03:27:02.261Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-30T19:37:19.630Z",
+      "updatedAt": "2026-12-30T23:07:17.156Z",
       "updatedSlot": "tarde",
-      "score": 15.31
+      "score": 15.47
     },
     {
       "id": "ev-05fvnci",
@@ -831,7 +868,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 14.67
+      "score": 14.38
     },
     {
       "id": "ev-0n8rwl9",
@@ -906,7 +943,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 14.53
+      "score": 14.23
     },
     {
       "id": "ev-1cnmn0p",
@@ -974,7 +1011,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T12:07:22.112Z",
       "updatedSlot": "manana",
-      "score": 14.28
+      "score": 13.99
     },
     {
       "id": "ev-0fi865l",
@@ -1024,7 +1061,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 13.65
+      "score": 13.35
     },
     {
       "id": "ev-0h1nfs1",
@@ -1074,7 +1111,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T15:57:31.763Z",
       "updatedSlot": "tarde",
-      "score": 13.55
+      "score": 13.25
     },
     {
       "id": "ev-07bibio",
@@ -1150,7 +1187,56 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T12:07:22.112Z",
       "updatedSlot": "manana",
-      "score": 11.23
+      "score": 10.94
+    },
+    {
+      "id": "ev-18yzxy3",
+      "title": "Tormentas y vientos: “Estamos muy vulnerables”, indica DMH",
+      "summary": "Este miércoles, el titular de la DMH , Eduardo Mingo , advirtió que las intensas lluvias acumuladas y vientos están impactando fuertemente en varios departamentos del país. Las condiciones incluso se extenderían hasta mañana en algunos puntos del país, incluyendo Asunción.",
+      "keyPoints": [
+        "Este miércoles, el titular de la DMH , Eduardo Mingo , advirtió que las intensas lluvias acumuladas y vientos están impactando fuertemente en varios departamentos del país."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Tormentas y vientos: “Estamos muy vulnerables”, indica DMH",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/tormentas-y-vientos-estamos-muy-vulnerables-indica-dmh",
+          "publishedAt": "2026-12-30T21:49:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Hv84vu3I-serwqGCnbpAyQyFdBw=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/R2LOWVB56JFTFP6ZJZ2IC3EGJY.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Meteorología anuncia lluvias y ráfagas de vientos en torno a los 90 km/h para este miércoles y jueves",
+          "url": "https://www.ultimahora.com/meteorologia-anuncia-lluvias-y-rafagas-de-vientos-en-torno-a-los-90-km-h-para-este-miercoles-y-jueves",
+          "publishedAt": "2026-12-30T01:34:07.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "DMH anuncia tormentas de hasta 150 mm y vientos de 90 km/h desde el miércoles",
+          "url": "https://www.abc.com.py/clima/2026/12/29/dmh-anuncia-tormentas-de-hasta-150-mm-y-vientos-de-90-kmh-desde-el-miercoles",
+          "publishedAt": "2026-12-30T00:55:52.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/R2LOWVB56JFTFP6ZJZ2IC3EGJY.jpg?auth=825856ef1b6ac35ac5d5c14e62cfa31413f1f1162c02207364fec572345df857&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/30/tormentas-y-vientos-estamos-muy-vulnerables-indica-dmh"
+      },
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T23:07:17.156Z",
+      "updatedSlot": "tarde",
+      "score": 10.89
     },
     {
       "id": "ev-0t0t0tz",
@@ -1239,7 +1325,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
     },
     {
       "id": "ev-0max3dl",
@@ -1281,7 +1367,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.62
+      "score": 8.33
     },
     {
       "id": "ev-1yvbk82",
@@ -1323,45 +1409,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.62
-    },
-    {
-      "id": "ev-18yzxy3",
-      "title": "DMH anuncia tormentas de hasta 150 mm y vientos de 90 km/h desde el miércoles",
-      "summary": "La Dirección de Meteorología e Hidrología (DMH) emitió este martes a las 21:00 , un boletín especial ante el desarrollo de un sistema de tormentas que afectará a distintos sectores del territorio nacional entre el miércoles 30 y el jueves 31 .",
-      "keyPoints": [
-        "La Dirección de Meteorología e Hidrología (DMH) emitió este martes a las 21:00 , un boletín especial ante el desarrollo de un sistema de tormentas que afectará a distintos sectores del territorio nacional entre el miércoles…",
-        "La Dirección de Meteorología e Hidrología emitió un aviso especial en el cual anuncia lluvias y ráfagas de vientos en torno a los 90 km/h o superiores para este miércoles y jueves en varias zonas del…"
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Meteorología anuncia lluvias y ráfagas de vientos en torno a los 90 km/h para este miércoles y jueves",
-          "url": "https://www.ultimahora.com/meteorologia-anuncia-lluvias-y-rafagas-de-vientos-en-torno-a-los-90-km-h-para-este-miercoles-y-jueves",
-          "publishedAt": "2026-12-30T01:34:07.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "DMH anuncia tormentas de hasta 150 mm y vientos de 90 km/h desde el miércoles",
-          "url": "https://www.abc.com.py/clima/2026/12/29/dmh-anuncia-tormentas-de-hasta-150-mm-y-vientos-de-90-kmh-desde-el-miercoles",
-          "publishedAt": "2026-12-30T00:55:52.000Z",
-          "image": null
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T03:27:02.261Z",
-      "updatedSlot": "manana",
-      "score": 8.5
+      "score": 8.33
     },
     {
       "id": "ev-0nnr7yo",
@@ -1403,7 +1451,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.37
+      "score": 8.08
     },
     {
       "id": "ev-0o1llot",
@@ -1445,7 +1493,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.16
+      "score": 8
     },
     {
       "id": "ev-0b4azo1",
@@ -1487,7 +1535,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 8.13
+      "score": 8
     },
     {
       "id": "ev-1bqbepd",
@@ -1654,7 +1702,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T19:37:19.630Z",
       "updatedSlot": "tarde",
-      "score": 7.36
+      "score": 7.07
     },
     {
       "id": "ev-1onxrvt",
@@ -1696,7 +1744,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T12:07:22.112Z",
       "updatedSlot": "manana",
-      "score": 6.78
+      "score": 6.49
     },
     {
       "id": "ev-0zh6col",
@@ -1747,7 +1795,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 6.62
+      "score": 6.33
     },
     {
       "id": "ev-165qu5d",
@@ -1789,7 +1837,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-083bibl",
@@ -1830,7 +1878,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-130dbxz",
@@ -1872,7 +1920,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
     },
     {
       "id": "ev-1o2btmh",
@@ -1914,7 +1962,44 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 5.62
+      "score": 5.33
+    },
+    {
+      "id": "ev-19dx4o2",
+      "title": "Jueves, 31 de diciembre de 2026",
+      "summary": "Redacción Deportes. Las enmiendas al Reglamento sobre el Estatuto y la Transferencia de los Jugadores de la FIFA, que entran en vigor el 1 de enero de 2027, introducen medidas como sanciones para los clubes que induzcan a los jugadores a incumplir sus contratos, las condiciones para la contratación de menores y una indemnización mínima equivalente al valor residual del contrato que se incumpla.",
+      "keyPoints": [
+        "Redacción Deportes."
+      ],
+      "category": "deportes",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Jueves, 31 de diciembre de 2026",
+          "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/30/jueves-31-de-diciembre-de-2026",
+          "publishedAt": "2026-12-30T22:05:05.000Z",
+          "image": "https://www.abc.com.py/resizer/11H5TTAzbzXQ7OY2lxEgCrj_2Y8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3IJZ3QIUVJGC5BIWUT6Q526X6U.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Miércoles, 30 de diciembre de 2026",
+          "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/29/miercoles-30-de-diciembre-de-2026",
+          "publishedAt": "2026-12-29T22:05:08.000Z",
+          "image": "https://www.abc.com.py/resizer/11H5TTAzbzXQ7OY2lxEgCrj_2Y8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3IJZ3QIUVJGC5BIWUT6Q526X6U.jpg"
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2026-12-30T03:27:02.261Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-30T23:07:17.156Z",
+      "updatedSlot": "tarde",
+      "score": 4.41
     },
     {
       "id": "ev-02co1ct",
@@ -1947,7 +2032,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1vcjkb7",
@@ -1980,7 +2065,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-11vwgu6",
@@ -2013,7 +2098,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-0zp1ufw",
@@ -2046,7 +2131,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-0am6twp",
@@ -2079,7 +2164,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1jv0c1u",
@@ -2112,7 +2197,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-08rxr1u",
@@ -2145,7 +2230,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-15j6cxi",
@@ -2178,7 +2263,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-1ulrz85",
@@ -2211,7 +2296,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.62
+      "score": 4.33
     },
     {
       "id": "ev-0g731ti",
@@ -2233,35 +2318,6 @@
           "url": "https://www.abc.com.py/deportes/basquetbol/2026/12/29/114-99-los-capitanes-suman-su-segundo-triunfo-consecutivo-ante-valley-suns",
           "publishedAt": "2026-12-30T01:40:16.000Z",
           "image": "https://www.abc.com.py/resizer/MSReKceIWzfEWcof7aGys0hjJaM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NLHNVBY3DFBRVGPI5ZQB4TVTVU.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2026-12-30T03:27:02.261Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-30T03:27:02.261Z",
-      "updatedSlot": "manana",
-      "score": 4.5
-    },
-    {
-      "id": "ev-19dx4o2",
-      "title": "Miércoles, 30 de diciembre de 2026",
-      "summary": "Redacción deportes. El italiano Lorenzo Musetti y el serbio Novak Djokovic se enfrentan este miércoles en la final del torneo de exhibición Six Kings Slam, que se juega en Riad, mientras que el español Carlos Alcaraz y el alemán Alexander Zverev, números tres y uno de la clasificación mundial, juegan por el tercer puesto.",
-      "keyPoints": [
-        "Redacción deportes."
-      ],
-      "category": "deportes",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Miércoles, 30 de diciembre de 2026",
-          "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/29/miercoles-30-de-diciembre-de-2026",
-          "publishedAt": "2026-12-29T22:05:08.000Z",
-          "image": "https://www.abc.com.py/resizer/11H5TTAzbzXQ7OY2lxEgCrj_2Y8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3IJZ3QIUVJGC5BIWUT6Q526X6U.jpg"
         }
       ],
       "image": null,
@@ -2302,7 +2358,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.18
+      "score": 4
     },
     {
       "id": "ev-1vggi4e",
@@ -2335,7 +2391,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.07
+      "score": 4
     },
     {
       "id": "ev-0qrkfrx",
@@ -2368,7 +2424,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 4.02
+      "score": 4
     },
     {
       "id": "ev-1kuiz1t",
@@ -2500,7 +2556,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.12
+      "score": 1.83
     },
     {
       "id": "ev-0jjd1ym",
@@ -2533,7 +2589,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.12
+      "score": 1.83
     },
     {
       "id": "ev-0v4ncjw",
@@ -2562,7 +2618,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-30T03:27:02.261Z",
       "updatedSlot": "manana",
-      "score": 2.11
+      "score": 1.82
     }
   ],
   "runs": [
@@ -2600,6 +2656,13 @@
       "added": 0,
       "updated": 4,
       "candidates": 9
+    },
+    {
+      "slot": "tarde",
+      "at": "2026-12-30T23:07:17.156Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 12
     }
   ]
 }
