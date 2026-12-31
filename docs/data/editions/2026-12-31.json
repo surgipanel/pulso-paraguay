@@ -1,11 +1,193 @@
 {
   "date": "2026-12-31",
   "timezone": "America/Asuncion",
-  "generatedAt": "2026-12-31T08:07:19.421Z",
-  "aiMode": "ia",
-  "model": "claude-haiku-5-5",
+  "generatedAt": "2026-12-31T12:07:17.846Z",
+  "aiMode": "extractivo",
+  "model": null,
   "maxEvents": 50,
   "events": [
+    {
+      "id": "ev-0dx0mz5",
+      "title": "Alliana prohíbe por decreto que militares sometan a civiles a pruebas de polígrafo",
+      "summary": "El presidente de la República, Pedro Alliana, informó que esta tarde ha firmado el Decreto N.º 7421, mediante el cual se prohíbe al personal militar realizar pruebas de polígrafo a personas civiles. A través de sus redes sociales, sostuvo que el respeto a la dignidad y los derechos de las personas debe prevalecer por encima de cualquier otra consideración.",
+      "keyPoints": [
+        "El presidente de la República, Pedro Alliana, informó que esta tarde ha firmado el Decreto N.º 7421, mediante el cual se prohíbe al personal militar realizar pruebas de polígrafo a personas civiles.",
+        "El presidente de la República, Pedro Alliana, oficializó la prohibición de que integrantes de las Fuerzas Armadas sometan a ciudadanos civiles a exámenes de polígrafo, una práctica que desató un escándalo durante la administración de Santiago…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Fiscal sostiene que las imputaciones contra Peña están respaldadas con pruebas",
+          "url": "https://www.lanacion.com.py/politica/2026/12/31/fiscal-sostiene-que-las-imputaciones-contra-pena-estan-respaldadas-con-pruebas",
+          "publishedAt": "2026-12-31T11:42:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/nOY_5MOc6VVR7w5gQ4kKzAtfvKU=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/YZ736TD57VFM7CDONRIOEYPESU.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Tras escándalo que salpica a Peña, Alliana prohíbe a militares usar el polígrafo en civiles",
+          "url": "https://elnacional.com.py/politica/tras-escandalo-salpica-pena-alliana-prohibe-militares-usar-poligrafo-civiles-n117562",
+          "publishedAt": "2026-12-31T09:45:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b33e8ca35a18.jpg"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Abren otra investigación penal contra Santiago Peña por hechos detectados en el caso del polígrafo",
+          "url": "https://www.adndigital.com.py/abren-otra-investigacion-penal-contra-santiago-pena-por-hechos-detectados-en-el-caso-del-poligrafo",
+          "publishedAt": "2026-12-31T00:32:29.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El presidente paraguayo prohíbe a militares el uso del polígrafo con personas civiles",
+          "url": "https://www.abc.com.py/internacionales/2026/12/30/el-presidente-paraguayo-prohibe-a-militares-el-uso-del-poligrafo-con-personas-civiles",
+          "publishedAt": "2026-12-30T23:20:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alliana prohíbe por decreto que militares sometan a civiles a pruebas de polígrafo",
+          "url": "https://www.lanacion.com.py/politica/2026/12/30/alliana-prohibe-por-decreto-que-militares-sometan-a-civiles-a-pruebas-de-poligrafo",
+          "publishedAt": "2026-12-30T23:08:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/2Fs_bmxG8VhDPBtB0lMgUNq1G1s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZHXPDLAVFFF2FEAGK4Y6GH6YQQ.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Ejecutivo prohíbe a los militares a utilizar el polígrafo a civiles",
+          "url": "https://www.abc.com.py/politica/2026/12/30/ejecutivo-prohibe-a-los-militares-a-utilizar-el-poligrafo-a-civiles",
+          "publishedAt": "2026-12-30T22:10:55.000Z",
+          "image": "https://www.abc.com.py/resizer/KmKxhzuaCVoEHRctrvIuqerfl7M=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/FCJEWBONVFGARAVOAQQLOTOVGE.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Fiscalía abre nueva causa penal tras hallazgos en investigación contra Peña",
+          "url": "https://elnacional.com.py/politica/fiscalia-abre-nueva-causa-penal-tras-hallazgos-investigacion-pena-n117554",
+          "publishedAt": "2026-12-30T20:25:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/11/6afd8e824fca0.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Luz Candado querella a Peña y cuatro militares por uso del polígrafo",
+          "url": "https://elnacional.com.py/politica/luz-candado-querella-pena-cuatro-militares-uso-poligrafo-n117540",
+          "publishedAt": "2026-12-30T19:30:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/12/6b22b501f399b.webp"
+        },
+        {
+          "sourceId": "adn",
+          "sourceName": "ADN Digital",
+          "title": "Admiten querella contra Santiago Peña y cuatro imputados por el caso del polígrafo",
+          "url": "https://www.adndigital.com.py/admiten-querella-contra-santiago-pena-y-cuatro-imputados-por-el-caso-del-poligrafo",
+          "publishedAt": "2026-12-30T17:54:13.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ZHXPDLAVFFF2FEAGK4Y6GH6YQQ.jpg?auth=ffe7f47ecae58c0777bfacd5e89ed1745ed001d593955e1cc110db39d483b266&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/30/alliana-prohibe-por-decreto-que-militares-sometan-a-civiles-a-pruebas-de-poligrafo"
+      },
+      "firstSeenAt": "2026-12-31T03:38:18.747Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-31T12:07:17.846Z",
+      "updatedSlot": "manana",
+      "score": 17.96
+    },
+    {
+      "id": "ev-1f4on8x",
+      "title": "2026: el año en que el río superó su récord histórico",
+      "summary": "El 2026 quedará grabado en la memoria como el año en que el nivel del río Paraguay superó su máxima histórica ubicándose ayer en 9,33 metros, más de 30 centímetros más que el récord anterior de 1983, cuando alcanzó 9,01 metros.",
+      "keyPoints": [
+        "El 2026 quedará grabado en la memoria como el año en que el nivel del río Paraguay superó su máxima histórica ubicándose ayer en 9,33 metros, más de 30 centímetros más que el récord anterior de…",
+        "La crecida del río Paraguay no da tregua en la capital en el último día del año.",
+        "abccolor · 31 12 2026 LPM - Ing.",
+        "La localidad argentina registra una altura de 9,66 metros, a solo 40 centímetros de la marca histórica de 1983."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Alberdi supera la marca histórica: El río Paraguay sube a 10,97 metros y pobladores aún se niegan a evacuar",
+          "url": "https://www.ultimahora.com/alberdi-supera-la-marca-historica-el-rio-paraguay-sube-a-10-97-metros-y-pobladores-aun-se-niegan-a-evacuar",
+          "publishedAt": "2026-12-31T11:23:35.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "El río Paraguay llega a 9,39 metros en Asunción en el amanecer del último día del 2026",
+          "url": "https://www.abc.com.py/nacionales/2026/12/31/el-rio-paraguay-llega-a-939-metros-en-asuncion-en-el-amanecer-del-ultimo-dia-del-2026",
+          "publishedAt": "2026-12-31T10:55:22.000Z",
+          "image": "https://www.abc.com.py/resizer/ngH2grO11u6q_InAKh0wtVAvXCw=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/IPK7RWUICJCSZJR3THKXSRQU4M.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Río Paraguay en Asunción amaneció en 9,39 metros",
+          "url": "https://www.abc.com.py/730am/la-primera-manana/2026/12/31/audio-rio-paraguay-en-asuncion-amanecio-en-939-metros",
+          "publishedAt": "2026-12-31T10:51:23.000Z",
+          "image": "https://www.abc.com.py/resizer/Ant3-Fpznz9HevtvMQSscIgOs00=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/CUZCSGBWQFBMDEL5WUDP2LU6LE.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "AUDIO: Estiman que 30.000 pasajeros pasarán por la Estación de Buses de Asunción durante Año Nuevo",
+          "url": "https://www.abc.com.py/730am/la-primera-manana/2026/12/31/audio-estiman-que-30000-pasajeros-pasaran-por-la-estacion-de-buses-de-asuncion-durante-ano-nuevo",
+          "publishedAt": "2026-12-31T09:58:10.000Z",
+          "image": "https://www.abc.com.py/resizer/AArUFOgTpntbYNk3gk6dWmC3n-c=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/ROXNELXULBGYFFWTMRET4S6I6I.jfif"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "2026: el año en que el río superó su récord histórico",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico",
+          "publishedAt": "2026-12-31T03:02:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/3NJQtVQnhtqcLdkbboxFP2_LwcY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2BZJEYH3BBKNP7TEBDGG2SYSY.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Río Paraguay se mantiene en 9,33 metros, pero subió 3 cm en 24 horas",
+          "url": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas",
+          "publishedAt": "2026-12-30T22:55:03.000Z",
+          "image": "https://www.abc.com.py/resizer/wppwJewp_15EMNw1ph5J9jxIsw8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2RAQMVML2NGCLPUNOAZXX4MG6U.jpg"
+        },
+        {
+          "sourceId": "telefuturo",
+          "sourceName": "Telefuturo",
+          "title": "Clorinda en alerta: el río Paraguay se acerca a su récord histórico",
+          "url": "https://www.telefuturo.com.py/clorinda-en-alerta-el-rio-paraguay-se-acerca-a-su-record-historico",
+          "publishedAt": "2026-12-30T20:02:45.000Z",
+          "image": null
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/O2BZJEYH3BBKNP7TEBDGG2SYSY.jpg?auth=983384c954a06383e2bcf3887a70b4c7bdb29f3e4bccf6586c13503601daad5e&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico"
+      },
+      "firstSeenAt": "2026-12-31T03:38:18.747Z",
+      "firstSlot": "manana",
+      "updatedAt": "2026-12-31T12:07:17.846Z",
+      "updatedSlot": "manana",
+      "score": 17.94
+    },
     {
       "id": "ev-0r67lgj",
       "title": "Gobierno pedirá orden judicial para evacuar a niños de Alberdi si es necesario",
@@ -72,91 +254,97 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 17.58
+      "score": 17.25
     },
     {
-      "id": "ev-0dx0mz5",
-      "title": "El presidente paraguayo prohíbe a militares el uso del polígrafo con personas civiles",
-      "summary": "\"El respeto a la dignidad y a los derechos de las personas debe estar por encima de cualquier otra consideración\", argumentó el gobernante al comunicar en sus redes sociales que rubricó el decreto número 742. La medida se dio a conocer después de que la Fiscalía imputó, el pasado 23 de diciembre, a Peña dentro de una causa abierta luego de que Luz Candado, exempleada del servicio doméstico de la residencia presidencial, presentó en noviembre último una denuncia por el \"supuesto sometimiento irregular de cuatro personas a pruebas poligráficas\".",
+      "id": "ev-1rwpije",
+      "title": "ANDE repuso 52 alimentadores pero varias ciudades siguen sin electricidad",
+      "summary": "El temporal de este miércoles volvió a dejar a miles de hogares pendientes de la Administración Nacional de Electricidad (Ande) . A las 23:00, la empresa había normalizado 52 de los 62 alimentadores de 23.000 voltios que quedaron fuera de servicio.",
       "keyPoints": [
-        "\"El respeto a la dignidad y a los derechos de las personas debe estar por encima de cualquier otra consideración\", argumentó el gobernante al comunicar en sus redes sociales que rubricó el decreto número 742.",
-        "Hoy, el Gobierno dispuso la prohibición sobre que las Fuerzas Armadas realicen pruebas de detección de mentiras mediante polígrafos a civiles.",
-        "La exfuncionaria de la residencia presidencial, su esposo y su hijo se sumaron a la causa por presunta coacción y coacción grave.",
-        "El presidente de la República, Pedro Alliana, informó que esta tarde ha firmado el Decreto N.º 7421, mediante el cual se prohíbe al personal militar realizar pruebas de polígrafo a personas civiles."
+        "El temporal de este miércoles volvió a dejar a miles de hogares pendientes de la Administración Nacional de Electricidad (Ande) .",
+        "De esta forma mantienen el código rojo con cuadrillas adicionales desplegadas en Asunción y Central."
       ],
-      "category": "politica",
+      "category": "pais",
       "scope": "paraguay",
       "expiresAt": null,
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
         {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Abren otra investigación penal contra Santiago Peña por hechos detectados en el caso del polígrafo",
-          "url": "https://www.adndigital.com.py/abren-otra-investigacion-penal-contra-santiago-pena-por-hechos-detectados-en-el-caso-del-poligrafo",
-          "publishedAt": "2026-12-31T00:32:29.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "El presidente paraguayo prohíbe a militares el uso del polígrafo con personas civiles",
-          "url": "https://www.abc.com.py/internacionales/2026/12/30/el-presidente-paraguayo-prohibe-a-militares-el-uso-del-poligrafo-con-personas-civiles",
-          "publishedAt": "2026-12-30T23:20:09.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
-          "title": "Alliana prohíbe por decreto que militares sometan a civiles a pruebas de polígrafo",
-          "url": "https://www.lanacion.com.py/politica/2026/12/30/alliana-prohibe-por-decreto-que-militares-sometan-a-civiles-a-pruebas-de-poligrafo",
-          "publishedAt": "2026-12-30T23:08:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/2Fs_bmxG8VhDPBtB0lMgUNq1G1s=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZHXPDLAVFFF2FEAGK4Y6GH6YQQ.jpg"
+          "title": "Ande ya repuso el 84 % de los alimentadores afectados por el temporal en Asunción y Central",
+          "url": "https://www.lanacion.com.py/pais/2026/12/31/ande-ya-repuso-el-84-de-los-alimentadores-afectados-por-el-temporal-en-asuncion-y-central",
+          "publishedAt": "2026-12-31T11:14:37.000Z",
+          "image": "https://www.lanacion.com.py/resizer/7EMupA1aRJT-awQHA9ucpEWRHv4=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/5BYLAVXWRRCDBLK2ZRVTAICTJA.jpg"
         },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
-          "title": "Ejecutivo prohíbe a los militares a utilizar el polígrafo a civiles",
-          "url": "https://www.abc.com.py/politica/2026/12/30/ejecutivo-prohibe-a-los-militares-a-utilizar-el-poligrafo-a-civiles",
-          "publishedAt": "2026-12-30T22:10:55.000Z",
-          "image": "https://www.abc.com.py/resizer/KmKxhzuaCVoEHRctrvIuqerfl7M=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/FCJEWBONVFGARAVOAQQLOTOVGE.jpg"
+          "title": "ANDE repuso 52 de 62 alimentadores afectados",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/ande-repuso-52-de-62-alimentadores-afectados",
+          "publishedAt": "2026-12-31T02:59:52.000Z",
+          "image": "https://www.abc.com.py/resizer/2C3JbiHt5X_XyycDs3OHcq7eJNQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/GRYBHJ7HABEYXADVPAQUGVVUJE.jpg"
         },
         {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Fiscalía abre nueva causa penal tras hallazgos en investigación contra Peña",
-          "url": "https://elnacional.com.py/politica/fiscalia-abre-nueva-causa-penal-tras-hallazgos-investigacion-pena-n117554",
-          "publishedAt": "2026-12-30T20:25:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/11/6afd8e824fca0.jpg"
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Restablecen 20 de los 44 alimentadores afectados y prosiguen las tareas de despeje de calles en Alto Paraná",
+          "url": "https://www.abc.com.py/este/2026/12/30/restablecen-20-de-los-44-alimentadores-afectados-y-prosiguen-las-tareas-de-despeje-de-calles-en-alto-parana",
+          "publishedAt": "2026-12-31T01:47:43.000Z",
+          "image": "https://www.abc.com.py/resizer/sumSWmUGb1StoERzr_cNDrgpLSc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NTRHSYM4VRAY7OFVOZXSMKUPOE.jpg"
         },
         {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Luz Candado querella a Peña y cuatro militares por uso del polígrafo",
-          "url": "https://elnacional.com.py/politica/luz-candado-querella-pena-cuatro-militares-uso-poligrafo-n117540",
-          "publishedAt": "2026-12-30T19:30:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/12/6b22b501f399b.webp"
-        },
-        {
-          "sourceId": "adn",
-          "sourceName": "ADN Digital",
-          "title": "Admiten querella contra Santiago Peña y cuatro imputados por el caso del polígrafo",
-          "url": "https://www.adndigital.com.py/admiten-querella-contra-santiago-pena-y-cuatro-imputados-por-el-caso-del-poligrafo",
-          "publishedAt": "2026-12-30T17:54:13.000Z",
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Video: Tormenta golpea con furia a Ciudad del Este y Foz de Yguazú",
+          "url": "https://www.ultimahora.com/video-tormenta-golpea-con-furia-a-ciudad-del-este-y-foz-de-yguazu",
+          "publishedAt": "2026-12-31T01:21:30.000Z",
           "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Video: puesto de Aduana en Foz de Iguazú quedó severamente dañado tras fuerte temporal",
+          "url": "https://www.abc.com.py/internacionales/2026/12/30/video-puesto-de-aduana-en-foz-de-iguazu-quedo-severamente-danado-tras-fuerte-temporal",
+          "publishedAt": "2026-12-31T01:07:38.000Z",
+          "image": "https://www.abc.com.py/resizer/NSxQ4xokcDdL9mXAvzhVlbvJpPU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/5LYHHGHIHJHITBWPICZVHZHUOM.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "ANDE reporta que 62 alimentados de 23.000 voltios quedaron fuera de servicio tras tormenta",
+          "url": "https://www.ultimahora.com/ande-reporta-que-62-alimentados-de-23-000-voltios-quedaron-fuera-de-servicio-tras-tormenta",
+          "publishedAt": "2026-12-31T00:28:01.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "ANDE mantiene su Código Rojo y reporta 62 alimentadores afectados tras tormenta de esta tarde",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/ande-mantiene-su-codigo-rojo-y-reporta-62-alimentadores-afectados-tras-tormenta-de-esta-tarde",
+          "publishedAt": "2026-12-31T00:13:47.000Z",
+          "image": "https://www.abc.com.py/resizer/OIsGA9YVX8NlyFkoOnPZfPAKCTM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/P7XIKKJUXVDJBJSL4Q45YBCRKU.jfif"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "“Llueven” reclamos a la ANDE por cortes de luz en Asunción y área metropolitana",
+          "url": "https://www.abc.com.py/nacionales/2026/12/30/llueven-reclamos-a-la-ande-por-cortes-de-luz-en-asuncion-y-area-metropolitana",
+          "publishedAt": "2026-12-30T23:36:29.000Z",
+          "image": "https://www.abc.com.py/resizer/Bm933kFZliSXl8392gEf4wSI14k=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3JF5S4IAGBG3PFTVBOBDUTZUP4.jpg"
         }
       ],
       "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ZHXPDLAVFFF2FEAGK4Y6GH6YQQ.jpg?auth=ffe7f47ecae58c0777bfacd5e89ed1745ed001d593955e1cc110db39d483b266&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2026/12/30/alliana-prohibe-por-decreto-que-militares-sometan-a-civiles-a-pruebas-de-poligrafo"
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/GRYBHJ7HABEYXADVPAQUGVVUJE.jpg?auth=5bfa805fb275154f3770a2de15095c4a189e94d9ff18106e9017b2e8739ceda2&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/30/ande-repuso-52-de-62-alimentadores-afectados"
       },
       "firstSeenAt": "2026-12-31T03:38:18.747Z",
       "firstSlot": "manana",
-      "updatedAt": "2026-12-31T03:38:18.747Z",
+      "updatedAt": "2026-12-31T12:07:17.846Z",
       "updatedSlot": "manana",
-      "score": 17.37
+      "score": 14.93
     },
     {
       "id": "ev-1p3ckor",
@@ -216,7 +404,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 14.95
+      "score": 14.61
     },
     {
       "id": "ev-1fomrgf",
@@ -276,7 +464,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 14.58
+      "score": 14.24
     },
     {
       "id": "ev-1msiak7",
@@ -336,7 +524,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 14.34
+      "score": 14
     },
     {
       "id": "ev-0lfcgib",
@@ -396,58 +584,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 13.92
-    },
-    {
-      "id": "ev-1f4on8x",
-      "title": "2026: el año en que el río superó su récord histórico",
-      "summary": "El 2026 quedará grabado en la memoria como el año en que el nivel del río Paraguay superó su máxima histórica ubicándose ayer en 9,33 metros, más de 30 centímetros más que el récord anterior de 1983, cuando alcanzó 9,01 metros.",
-      "keyPoints": [
-        "El 2026 quedará grabado en la memoria como el año en que el nivel del río Paraguay superó su máxima histórica ubicándose ayer en 9,33 metros, más de 30 centímetros más que el récord anterior de…",
-        "La localidad argentina registra una altura de 9,66 metros, a solo 40 centímetros de la marca histórica de 1983.",
-        "La Administración Nacional de Navegación y Puertos (ANNP) informó que el río Paraguay se mantuvo estable en 9,33 metros en el Puerto de Asunción , según el reporte de las 16:00 ."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "2026: el año en que el río superó su récord histórico",
-          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico",
-          "publishedAt": "2026-12-31T03:02:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/3NJQtVQnhtqcLdkbboxFP2_LwcY=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/O2BZJEYH3BBKNP7TEBDGG2SYSY.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Río Paraguay se mantiene en 9,33 metros, pero subió 3 cm en 24 horas",
-          "url": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas",
-          "publishedAt": "2026-12-30T22:55:03.000Z",
-          "image": "https://www.abc.com.py/resizer/wppwJewp_15EMNw1ph5J9jxIsw8=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/2RAQMVML2NGCLPUNOAZXX4MG6U.jpg"
-        },
-        {
-          "sourceId": "telefuturo",
-          "sourceName": "Telefuturo",
-          "title": "Clorinda en alerta: el río Paraguay se acerca a su récord histórico",
-          "url": "https://www.telefuturo.com.py/clorinda-en-alerta-el-rio-paraguay-se-acerca-a-su-record-historico",
-          "publishedAt": "2026-12-30T20:02:45.000Z",
-          "image": null
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/O2BZJEYH3BBKNP7TEBDGG2SYSY.jpg?auth=983384c954a06383e2bcf3887a70b4c7bdb29f3e4bccf6586c13503601daad5e&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico"
-      },
-      "firstSeenAt": "2026-12-31T03:38:18.747Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-31T03:38:18.747Z",
-      "updatedSlot": "manana",
-      "score": 13.58
+      "score": 13.59
     },
     {
       "id": "ev-1wsirn4",
@@ -498,91 +635,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 12.9
-    },
-    {
-      "id": "ev-1rwpije",
-      "title": "ANDE mantiene su Código Rojo y reporta 62 alimentadores afectados tras tormenta de esta tarde",
-      "summary": "La Administración Nacional de Electricidad (ANDE) informó este miércoles que mantiene el Código Rojo de su Plan de Contingencia tras una nueva tormenta que azotó Asunción y el área metropolitana entre las 15:50 y las 19:05 . Según informó, el temporal, que registró ráfagas de viento de hasta 70 km/h , dejó fuera de servicio 62 alimentadores de 23.000 voltios .",
-      "keyPoints": [
-        "La Administración Nacional de Electricidad (ANDE) informó este miércoles que mantiene el Código Rojo de su Plan de Contingencia tras una nueva tormenta que azotó Asunción y el área metropolitana entre las 15:50 y las 19:05…",
-        "El temporal de este miércoles volvió a dejar a miles de hogares pendientes de la Administración Nacional de Electricidad (Ande) .",
-        "La Administración Nacional de Electricidad (ANDE) informa que mantiene el código rojo de contingencia e intensifica los trabajos para restablecer el suministro eléctrico tras la tormenta, la cual dejó fuera de servicio 62 alimentadores de 23.000…",
-        "La Administración Nacional de Electricidad (ANDE) , que también integra el equipo interinstitucional, informó que 44 alimentadores de 23.000 voltios quedaron fuera de servicio en Ato Paraná."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "ANDE repuso 52 de 62 alimentadores afectados",
-          "url": "https://www.abc.com.py/nacionales/2026/12/30/ande-repuso-52-de-62-alimentadores-afectados",
-          "publishedAt": "2026-12-31T02:59:52.000Z",
-          "image": "https://www.abc.com.py/resizer/2C3JbiHt5X_XyycDs3OHcq7eJNQ=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/GRYBHJ7HABEYXADVPAQUGVVUJE.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Restablecen 20 de los 44 alimentadores afectados y prosiguen las tareas de despeje de calles en Alto Paraná",
-          "url": "https://www.abc.com.py/este/2026/12/30/restablecen-20-de-los-44-alimentadores-afectados-y-prosiguen-las-tareas-de-despeje-de-calles-en-alto-parana",
-          "publishedAt": "2026-12-31T01:47:43.000Z",
-          "image": "https://www.abc.com.py/resizer/sumSWmUGb1StoERzr_cNDrgpLSc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/NTRHSYM4VRAY7OFVOZXSMKUPOE.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Video: Tormenta golpea con furia a Ciudad del Este y Foz de Yguazú",
-          "url": "https://www.ultimahora.com/video-tormenta-golpea-con-furia-a-ciudad-del-este-y-foz-de-yguazu",
-          "publishedAt": "2026-12-31T01:21:30.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Video: puesto de Aduana en Foz de Iguazú quedó severamente dañado tras fuerte temporal",
-          "url": "https://www.abc.com.py/internacionales/2026/12/30/video-puesto-de-aduana-en-foz-de-iguazu-quedo-severamente-danado-tras-fuerte-temporal",
-          "publishedAt": "2026-12-31T01:07:38.000Z",
-          "image": "https://www.abc.com.py/resizer/NSxQ4xokcDdL9mXAvzhVlbvJpPU=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/5LYHHGHIHJHITBWPICZVHZHUOM.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "ANDE reporta que 62 alimentados de 23.000 voltios quedaron fuera de servicio tras tormenta",
-          "url": "https://www.ultimahora.com/ande-reporta-que-62-alimentados-de-23-000-voltios-quedaron-fuera-de-servicio-tras-tormenta",
-          "publishedAt": "2026-12-31T00:28:01.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "ANDE mantiene su Código Rojo y reporta 62 alimentadores afectados tras tormenta de esta tarde",
-          "url": "https://www.abc.com.py/nacionales/2026/12/30/ande-mantiene-su-codigo-rojo-y-reporta-62-alimentadores-afectados-tras-tormenta-de-esta-tarde",
-          "publishedAt": "2026-12-31T00:13:47.000Z",
-          "image": "https://www.abc.com.py/resizer/OIsGA9YVX8NlyFkoOnPZfPAKCTM=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/P7XIKKJUXVDJBJSL4Q45YBCRKU.jfif"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "“Llueven” reclamos a la ANDE por cortes de luz en Asunción y área metropolitana",
-          "url": "https://www.abc.com.py/nacionales/2026/12/30/llueven-reclamos-a-la-ande-por-cortes-de-luz-en-asuncion-y-area-metropolitana",
-          "publishedAt": "2026-12-30T23:36:29.000Z",
-          "image": "https://www.abc.com.py/resizer/Bm933kFZliSXl8392gEf4wSI14k=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3JF5S4IAGBG3PFTVBOBDUTZUP4.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/P7XIKKJUXVDJBJSL4Q45YBCRKU.jfif?auth=8a42d09c307e33c86497f6bf7c88da4e54258fbf96d31d1ff5f5d0cfbc7cff6f&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/nacionales/2026/12/30/ande-mantiene-su-codigo-rojo-y-reporta-62-alimentadores-afectados-tras-tormenta-de-esta-tarde"
-      },
-      "firstSeenAt": "2026-12-31T03:38:18.747Z",
-      "firstSlot": "manana",
-      "updatedAt": "2026-12-31T03:38:18.747Z",
-      "updatedSlot": "manana",
-      "score": 11.57
+      "score": 12.57
     },
     {
       "id": "ev-044xo9f",
@@ -633,7 +686,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 10.61
+      "score": 10.27
     },
     {
       "id": "ev-1g6btqt",
@@ -684,7 +737,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 10.43
+      "score": 10.09
     },
     {
       "id": "ev-08mxhzi",
@@ -735,7 +788,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 10.38
+      "score": 10.05
     },
     {
       "id": "ev-0juzajr",
@@ -777,7 +830,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.58
+      "score": 9.25
     },
     {
       "id": "ev-1hwyzb5",
@@ -819,7 +872,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.49
+      "score": 9.15
     },
     {
       "id": "ev-0g6aio9",
@@ -861,7 +914,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.36
+      "score": 9.02
     },
     {
       "id": "ev-1gfs77x",
@@ -903,7 +956,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.35
+      "score": 9.01
     },
     {
       "id": "ev-19lxiod",
@@ -945,7 +998,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.26
+      "score": 8.93
     },
     {
       "id": "ev-0qa1693",
@@ -987,7 +1040,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.15
+      "score": 8.82
     },
     {
       "id": "ev-10ue15v",
@@ -1029,7 +1082,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.09
+      "score": 8.76
     },
     {
       "id": "ev-1om3stw",
@@ -1071,7 +1124,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 9.02
+      "score": 8.69
     },
     {
       "id": "ev-1ymvuue",
@@ -1113,7 +1166,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 8.89
+      "score": 8.56
     },
     {
       "id": "ev-13mun7f",
@@ -1155,7 +1208,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 8.77
+      "score": 8.44
     },
     {
       "id": "ev-1lwd4xp",
@@ -1197,7 +1250,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 8.73
+      "score": 8.4
     },
     {
       "id": "ev-0xwv3l8",
@@ -1239,7 +1292,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 6.59
+      "score": 6.25
     },
     {
       "id": "ev-0jk7v1z",
@@ -1272,7 +1325,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.6
+      "score": 5.27
     },
     {
       "id": "ev-0k75zs3",
@@ -1305,7 +1358,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0b2pxqt",
@@ -1338,7 +1391,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-15c6ds4",
@@ -1371,7 +1424,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1b9swwj",
@@ -1404,7 +1457,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0ehxuqj",
@@ -1437,7 +1490,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1r7np4u",
@@ -1470,7 +1523,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1idl917",
@@ -1503,7 +1556,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-13u3ug9",
@@ -1536,7 +1589,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0v0k1a4",
@@ -1569,7 +1622,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0mcgfzf",
@@ -1602,7 +1655,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1r99h13",
@@ -1631,7 +1684,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-0t1qqhc",
@@ -1664,7 +1717,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-1kzb9ur",
@@ -1697,7 +1750,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-00zi6jg",
@@ -1730,7 +1783,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.58
+      "score": 5.24
     },
     {
       "id": "ev-15lehsf",
@@ -1772,7 +1825,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.55
+      "score": 5.21
     },
     {
       "id": "ev-0m13agd",
@@ -1801,7 +1854,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.41
+      "score": 5.07
     },
     {
       "id": "ev-0q3cqo0",
@@ -1830,7 +1883,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.38
+      "score": 5.05
     },
     {
       "id": "ev-1es0bc4",
@@ -1863,7 +1916,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.37
+      "score": 5.04
     },
     {
       "id": "ev-11ow6of",
@@ -1896,7 +1949,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.33
+      "score": 5
     },
     {
       "id": "ev-092o9kg",
@@ -1942,7 +1995,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.07
+      "score": 4.74
     },
     {
       "id": "ev-1q7gbp6",
@@ -1989,7 +2042,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 5.03
+      "score": 4.7
     },
     {
       "id": "ev-0yxotuh",
@@ -2036,7 +2089,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 4.93
+      "score": 4.59
     },
     {
       "id": "ev-02os572",
@@ -2069,7 +2122,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 4.76
+      "score": 4.42
     },
     {
       "id": "ev-13h93cc",
@@ -2102,7 +2155,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 4.47
+      "score": 4.14
     },
     {
       "id": "ev-0nvqof5",
@@ -2135,7 +2188,7 @@
       "firstSlot": "manana",
       "updatedAt": "2026-12-31T03:38:18.747Z",
       "updatedSlot": "manana",
-      "score": 2.1
+      "score": 1.77
     }
   ],
   "runs": [
@@ -2152,6 +2205,13 @@
       "added": 0,
       "updated": 0,
       "candidates": 0
+    },
+    {
+      "slot": "manana",
+      "at": "2026-12-31T12:07:17.846Z",
+      "added": 0,
+      "updated": 4,
+      "candidates": 8
     }
   ]
 }
