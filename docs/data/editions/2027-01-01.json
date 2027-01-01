@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "timezone": "America/Asuncion",
-  "generatedAt": "2027-01-01T19:37:13.098Z",
+  "generatedAt": "2027-01-01T23:07:14.277Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -95,7 +95,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T19:37:13.098Z",
       "updatedSlot": "tarde",
-      "score": 20.72
+      "score": 20.43
     },
     {
       "id": "ev-04qwcc8",
@@ -171,7 +171,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T19:37:13.098Z",
       "updatedSlot": "tarde",
-      "score": 20.53
+      "score": 20.24
     },
     {
       "id": "ev-0m1jn60",
@@ -238,7 +238,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T19:37:13.098Z",
       "updatedSlot": "tarde",
-      "score": 17.81
+      "score": 17.52
     },
     {
       "id": "ev-0t31bvy",
@@ -322,7 +322,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T16:07:12.719Z",
       "updatedSlot": "tarde",
-      "score": 17.69
+      "score": 17.39
     },
     {
       "id": "ev-0wlqyy7",
@@ -450,7 +450,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T16:07:12.719Z",
       "updatedSlot": "tarde",
-      "score": 12.03
+      "score": 11.74
     },
     {
       "id": "ev-0ewk5gu",
@@ -501,48 +501,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 9.59
-    },
-    {
-      "id": "ev-1sv4tpd",
-      "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
-      "summary": "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro de Relaciones Exteriores israelí, Yair Lapid.",
-      "keyPoints": [
-        "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
-          "url": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627",
-          "publishedAt": "2027-01-01T10:26:00.000Z",
-          "image": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Paraguay e Israel reafirman alianza política, comercial y cooperación",
-          "url": "https://www.abc.com.py/politica/2026/12/31/paraguay-e-israel-reafirman-alianza-politica-comercial-y-cooperacion",
-          "publishedAt": "2026-12-31T20:30:14.000Z",
-          "image": "https://www.abc.com.py/resizer/n0SbnSdnEdiVlBzYPnlAE_pUKTE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3CTAXQXPCNEVXI6BUDOESMKEC4.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627"
-      },
-      "firstSeenAt": "2027-01-01T03:43:50.526Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-01T12:07:11.434Z",
-      "updatedSlot": "manana",
-      "score": 9.23
+      "score": 9.5
     },
     {
       "id": "ev-0khc63y",
@@ -596,6 +555,47 @@
       "score": 9
     },
     {
+      "id": "ev-1sv4tpd",
+      "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
+      "summary": "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro de Relaciones Exteriores israelí, Yair Lapid.",
+      "keyPoints": [
+        "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
+          "url": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627",
+          "publishedAt": "2027-01-01T10:26:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Paraguay e Israel reafirman alianza política, comercial y cooperación",
+          "url": "https://www.abc.com.py/politica/2026/12/31/paraguay-e-israel-reafirman-alianza-politica-comercial-y-cooperacion",
+          "publishedAt": "2026-12-31T20:30:14.000Z",
+          "image": "https://www.abc.com.py/resizer/n0SbnSdnEdiVlBzYPnlAE_pUKTE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3CTAXQXPCNEVXI6BUDOESMKEC4.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627"
+      },
+      "firstSeenAt": "2027-01-01T03:43:50.526Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-01T12:07:11.434Z",
+      "updatedSlot": "manana",
+      "score": 8.94
+    },
+    {
       "id": "ev-13enakn",
       "title": "Clausuran la ciclovía de San Bernardino por la crecida del lago",
       "summary": "La ciclovía de San Bernardino, departamento de Cordillera, fue clausurada temporalmente debido a la crecida del lago Ypacaraí , ocasionada por las abundantes precipitaciones registradas en los últimos días. Las lluvias provocaron un importante aumento del nivel del lago, cuyas aguas avanzaron sobre sectores de la zona, afectando el espacio utilizado habitualmente por pobladores y visitantes para realizar caminatas, ejercicios y otras actividades recreativas.",
@@ -635,7 +635,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.46
+      "score": 8.17
     },
     {
       "id": "ev-1cf2q3u",
@@ -677,7 +677,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.12
+      "score": 8
     },
     {
       "id": "ev-18jjfe6",
@@ -719,7 +719,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.01
+      "score": 8
     },
     {
       "id": "ev-1rltm07",
@@ -937,7 +937,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T16:07:12.719Z",
       "updatedSlot": "tarde",
-      "score": 7.51
+      "score": 7.22
     },
     {
       "id": "ev-0y1ma2y",
@@ -975,7 +975,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T08:07:13.209Z",
       "updatedSlot": "manana",
-      "score": 5.8
+      "score": 5.51
     },
     {
       "id": "ev-08mjzls",
@@ -1017,7 +1017,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.22
+      "score": 5
     },
     {
       "id": "ev-0e87t6v",
@@ -1059,7 +1059,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.12
+      "score": 5
     },
     {
       "id": "ev-1u9o36y",
@@ -1101,7 +1101,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.02
+      "score": 5
     },
     {
       "id": "ev-03ajf3b",
@@ -1134,7 +1134,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.45
+      "score": 4.15
     },
     {
       "id": "ev-0o0k9jg",
@@ -1163,7 +1163,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.41
+      "score": 4.12
     },
     {
       "id": "ev-149t2uy",
@@ -1196,7 +1196,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.35
+      "score": 4.05
     },
     {
       "id": "ev-04nv0hy",
@@ -1229,7 +1229,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.34
+      "score": 4.05
     },
     {
       "id": "ev-0n0chhi",
@@ -1262,7 +1262,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.3
+      "score": 4
     },
     {
       "id": "ev-0em46am",
@@ -1291,7 +1291,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.28
+      "score": 4
     },
     {
       "id": "ev-10155a7",
@@ -1324,7 +1324,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.26
+      "score": 4
     },
     {
       "id": "ev-1owh3ww",
@@ -1357,7 +1357,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.24
+      "score": 4
     },
     {
       "id": "ev-1c6ru1t",
@@ -1390,7 +1390,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.21
+      "score": 4
     },
     {
       "id": "ev-0o8fgeo",
@@ -1423,7 +1423,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.2
+      "score": 4
     },
     {
       "id": "ev-1oghbyn",
@@ -1456,7 +1456,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.18
+      "score": 4
     },
     {
       "id": "ev-1g9uglh",
@@ -1489,7 +1489,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.16
+      "score": 4
     },
     {
       "id": "ev-09cxfu6",
@@ -1522,7 +1522,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.15
+      "score": 4
     },
     {
       "id": "ev-03qperw",
@@ -1555,7 +1555,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.12
+      "score": 4
     },
     {
       "id": "ev-1ou3rhi",
@@ -1588,7 +1588,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-1i9zmfm",
@@ -1617,7 +1617,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-0vx920i",
@@ -1646,7 +1646,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-1hypam2",
@@ -1679,7 +1679,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.11
+      "score": 4
     },
     {
       "id": "ev-0tfhtuh",
@@ -1712,7 +1712,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.05
+      "score": 4
     },
     {
       "id": "ev-0p069w3",
@@ -1745,7 +1745,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.04
+      "score": 4
     },
     {
       "id": "ev-13pcu23",
@@ -1778,7 +1778,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.03
+      "score": 4
     },
     {
       "id": "ev-1gjdg1f",
@@ -1811,7 +1811,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.01
+      "score": 4
     },
     {
       "id": "ev-1go95hd",
@@ -1981,7 +1981,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 2.66
+      "score": 2.5
     },
     {
       "id": "ev-1opltfl",
@@ -2019,7 +2019,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 2.59
+      "score": 2.5
     },
     {
       "id": "ev-0u9wend",
@@ -2048,7 +2048,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 2.14
+      "score": 1.85
     }
   ],
   "runs": [
@@ -2085,6 +2085,13 @@
       "at": "2027-01-01T19:37:13.098Z",
       "added": 0,
       "updated": 3,
+      "candidates": 3
+    },
+    {
+      "slot": "tarde",
+      "at": "2027-01-01T23:07:14.277Z",
+      "added": 0,
+      "updated": 0,
       "candidates": 3
     }
   ]
