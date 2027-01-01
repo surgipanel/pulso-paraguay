@@ -1,5 +1,36 @@
 [
   {
+    "startedAt": "2027-01-01T19:37:13.098Z",
+    "finishedAt": "2027-01-01T19:38:47.874Z",
+    "edition": "2027-01-01",
+    "slot": "tarde",
+    "ok": true,
+    "error": null,
+    "aiMode": "ia",
+    "model": "claude-haiku-5-5",
+    "articles": 201,
+    "clusters": 167,
+    "candidates": 3,
+    "added": 0,
+    "updated": 3,
+    "eventsTotal": 50,
+    "sourcesOk": 6,
+    "sourcesTotal": 11,
+    "ai": {
+      "mode": "ia",
+      "aiCalls": 0,
+      "aiErrors": [
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicGBuV6CyDXBijToEti7\"}"
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "fallbacks": 3
+    },
+    "forced": false
+  },
+  {
     "startedAt": "2027-01-01T16:07:12.719Z",
     "finishedAt": "2027-01-01T16:08:48.988Z",
     "edition": "2027-01-01",
@@ -2599,37 +2630,6 @@
       "cacheReadTokens": 0,
       "cacheWriteTokens": 0,
       "fallbacks": 11
-    },
-    "forced": false
-  },
-  {
-    "startedAt": "2026-12-19T12:07:32.244Z",
-    "finishedAt": "2026-12-19T12:09:08.783Z",
-    "edition": "2026-12-19",
-    "slot": "manana",
-    "ok": true,
-    "error": null,
-    "aiMode": "ia",
-    "model": "claude-haiku-5-5",
-    "articles": 292,
-    "clusters": 258,
-    "candidates": 5,
-    "added": 0,
-    "updated": 4,
-    "eventsTotal": 50,
-    "sourcesOk": 9,
-    "sourcesTotal": 11,
-    "ai": {
-      "mode": "ia",
-      "aiCalls": 0,
-      "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiB4PF8qtNDyk3b3rpYBW\"}"
-      ],
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheReadTokens": 0,
-      "cacheWriteTokens": 0,
-      "fallbacks": 5
     },
     "forced": false
   }
