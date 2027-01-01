@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "timezone": "America/Asuncion",
-  "generatedAt": "2027-01-01T08:07:13.209Z",
+  "generatedAt": "2027-01-01T12:07:11.434Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -80,16 +80,16 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 20.03
+      "score": 19.7
     },
     {
       "id": "ev-0t31bvy",
       "title": "Controlan incendio en el Mercado, confirma la Municipalidad de Asunción",
-      "summary": "La Municipalidad de Asunción informó en redes sociales que el incendio en un local del Mercado 4 fue controlado. El siniestro se dio a conocer pasadas las 19:00 de este jueves 31 de diciembre, último día de 2026. La Municipalidad de Asunción informó que el incendio que afectó una parte del Mercado 4 este jueves fue controlado.",
+      "summary": "La Municipalidad de Asunción informó en redes sociales que el incendio en un local del Mercado 4 fue controlado. El siniestro se dio a conocer pasadas las 19:00 de este jueves 31 de diciembre, último día de 2026. Un incendio de gran magnitud afecta al Mercado 4, de Asunción, este jueves, provocando una gran humareda.",
       "keyPoints": [
         "La Municipalidad de Asunción informó en redes sociales que el incendio en un local del Mercado 4 fue controlado.",
+        "Un incendio de gran magnitud afecta al Mercado 4, de Asunción, este jueves, provocando una gran humareda.",
         "La Municipalidad de Asunción informó que el incendio que afectó una parte del Mercado 4 este jueves fue controlado.",
-        "Ni en sus últimas horas el 2026 deja de sorprender, ya que ahora se reporta un incendio en el Mercado, con todo el riesgo que ello conlleva.",
         "El Mercado 4 de Asunción fue afectado por un incendio en la tarde de este jueves."
       ],
       "category": "pais",
@@ -98,6 +98,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Bomberos controlan incendio de considerable magnitud en el Mercado 4",
+          "url": "https://elnacional.com.py/nacionales/bomberos-controlan-incendio-considerable-magnitud-mercado-4-n117626",
+          "publishedAt": "2027-01-01T10:11:00.000Z",
+          "image": "https://statics.elnacional.com.py/2027/01/6b377cdf84788.jpg"
+        },
         {
           "sourceId": "lanacion",
           "sourceName": "La Nación",
@@ -146,9 +154,9 @@
       },
       "firstSeenAt": "2027-01-01T03:43:50.526Z",
       "firstSlot": "manana",
-      "updatedAt": "2027-01-01T03:43:50.526Z",
+      "updatedAt": "2027-01-01T12:07:11.434Z",
       "updatedSlot": "manana",
-      "score": 14.37
+      "score": 17.84
     },
     {
       "id": "ev-0wlqyy7",
@@ -208,7 +216,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 13.66
+      "score": 13.32
     },
     {
       "id": "ev-0ewk5gu",
@@ -259,7 +267,48 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 10.55
+      "score": 10.21
+    },
+    {
+      "id": "ev-1sv4tpd",
+      "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
+      "summary": "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro de Relaciones Exteriores israelí, Yair Lapid.",
+      "keyPoints": [
+        "Los gobiernos de Paraguay e Israel ratificaron su intención de profundizar las relaciones diplomáticas, económicas y comerciales, en el marco de una conversación telefónica mantenida entre el canciller nacional, Rubén Ramírez Lezcano, y el nuevo ministro…"
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Paraguay e Israel ratifican alianza y proyectan ampliar cooperación",
+          "url": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627",
+          "publishedAt": "2027-01-01T10:26:00.000Z",
+          "image": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Paraguay e Israel reafirman alianza política, comercial y cooperación",
+          "url": "https://www.abc.com.py/politica/2026/12/31/paraguay-e-israel-reafirman-alianza-politica-comercial-y-cooperacion",
+          "publishedAt": "2026-12-31T20:30:14.000Z",
+          "image": "https://www.abc.com.py/resizer/n0SbnSdnEdiVlBzYPnlAE_pUKTE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3CTAXQXPCNEVXI6BUDOESMKEC4.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://statics.elnacional.com.py/2026/05/6a05ff740d743.png",
+        "credit": "El Nacional",
+        "articleUrl": "https://elnacional.com.py/politica/paraguay-e-israel-ratifican-alianza-proyectan-ampliar-cooperacion-n117627"
+      },
+      "firstSeenAt": "2027-01-01T03:43:50.526Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-01T12:07:11.434Z",
+      "updatedSlot": "manana",
+      "score": 9.86
     },
     {
       "id": "ev-0khc63y",
@@ -310,7 +359,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 9.7
+      "score": 9.37
     },
     {
       "id": "ev-13enakn",
@@ -352,7 +401,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 9.42
+      "score": 9.09
     },
     {
       "id": "ev-04qwcc8",
@@ -394,7 +443,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T08:07:13.209Z",
       "updatedSlot": "manana",
-      "score": 9.17
+      "score": 8.84
     },
     {
       "id": "ev-1cf2q3u",
@@ -436,7 +485,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 9.08
+      "score": 8.75
     },
     {
       "id": "ev-0m1jn60",
@@ -478,7 +527,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 9.05
+      "score": 8.72
     },
     {
       "id": "ev-18jjfe6",
@@ -520,7 +569,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.97
+      "score": 8.64
     },
     {
       "id": "ev-1rltm07",
@@ -562,7 +611,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.48
+      "score": 8.14
     },
     {
       "id": "ev-0lwwkm7",
@@ -604,7 +653,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.45
+      "score": 8.12
     },
     {
       "id": "ev-10k6881",
@@ -646,7 +695,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.32
+      "score": 8
     },
     {
       "id": "ev-08nq6cd",
@@ -688,7 +737,49 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 8.18
+      "score": 8
+    },
+    {
+      "id": "ev-0chkk2a",
+      "title": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
+      "summary": "En el comienzo de la cena de Nochevieja, en Mar-a-Lago (Florida), Trump no quiso dar detalles de nuevas acciones militares en Cuba , después del bombardeo del día 28 en La Habana, pero aseguró que “todas las opciones están abiertas”, al responder acerca de si Washington puede “liberar” la isla sin tropas sobre el terreno.",
+      "keyPoints": [
+        "En el comienzo de la cena de Nochevieja, en Mar-a-Lago (Florida), Trump no quiso dar detalles de nuevas acciones militares en Cuba , después del bombardeo del día 28 en La Habana, pero aseguró que “todas…",
+        "Como preludio al 2027, en el último día del año viejo, el presidente Donald Trump que espera que la familia Castro deje Cuba, refiriéndose a un asunto crítico para el futuro del país días después de…"
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Trump dice que espera que los Castro dejen Cuba",
+          "url": "https://www.lanacion.com.py/mundo/2027/01/01/trump-dice-que-espera-que-los-castro-dejen-cuba",
+          "publishedAt": "2027-01-01T11:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/MZsjfD1XN11CpvhdBn8_jICJato=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/RXH4BQAL45BNNGY57SRHQNCIXI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-dice-que-en-cuba-todas-las-opciones-estan-abiertas-y-los-castro-se-iran",
+          "publishedAt": "2027-01-01T03:05:10.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/LNFZ2J4NHBDY3KMMJG2R3SJQOQ.jpg?auth=0b180abea432d54dbfc463bbdcb860f2290383789b32cc7fea352cd47d421a28&width=1200",
+        "credit": "ABC Color",
+        "articleUrl": "https://www.abc.com.py/internacionales/2027/01/01/trump-dice-que-en-cuba-todas-las-opciones-estan-abiertas-y-los-castro-se-iran"
+      },
+      "firstSeenAt": "2027-01-01T03:43:50.526Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-01T12:07:11.434Z",
+      "updatedSlot": "manana",
+      "score": 7.45
     },
     {
       "id": "ev-0y1ma2y",
@@ -726,7 +817,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T08:07:13.209Z",
       "updatedSlot": "manana",
-      "score": 6.76
+      "score": 6.43
     },
     {
       "id": "ev-08mjzls",
@@ -768,7 +859,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 6.18
+      "score": 5.85
     },
     {
       "id": "ev-1c9drj4",
@@ -810,7 +901,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 6.11
+      "score": 5.78
     },
     {
       "id": "ev-0e87t6v",
@@ -852,7 +943,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 6.08
+      "score": 5.75
     },
     {
       "id": "ev-1u9o36y",
@@ -894,7 +985,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.64
     },
     {
       "id": "ev-03ajf3b",
@@ -927,7 +1018,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.4
+      "score": 5.07
     },
     {
       "id": "ev-0o0k9jg",
@@ -956,7 +1047,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.37
+      "score": 5.04
     },
     {
       "id": "ev-149t2uy",
@@ -989,7 +1080,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.97
     },
     {
       "id": "ev-04nv0hy",
@@ -1022,7 +1113,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.96
     },
     {
       "id": "ev-0n0chhi",
@@ -1055,7 +1146,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.25
+      "score": 4.92
     },
     {
       "id": "ev-0em46am",
@@ -1084,7 +1175,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.24
+      "score": 4.91
     },
     {
       "id": "ev-10155a7",
@@ -1117,7 +1208,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.22
+      "score": 4.89
     },
     {
       "id": "ev-1owh3ww",
@@ -1150,7 +1241,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.2
+      "score": 4.87
     },
     {
       "id": "ev-1c6ru1t",
@@ -1183,7 +1274,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.16
+      "score": 4.83
     },
     {
       "id": "ev-0o8fgeo",
@@ -1216,7 +1307,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.16
+      "score": 4.83
     },
     {
       "id": "ev-1oghbyn",
@@ -1249,7 +1340,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.14
+      "score": 4.8
     },
     {
       "id": "ev-1g9uglh",
@@ -1282,7 +1373,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.12
+      "score": 4.79
     },
     {
       "id": "ev-09cxfu6",
@@ -1315,7 +1406,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.11
+      "score": 4.77
     },
     {
       "id": "ev-03qperw",
@@ -1348,7 +1439,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.08
+      "score": 4.75
     },
     {
       "id": "ev-1ou3rhi",
@@ -1381,7 +1472,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.07
+      "score": 4.74
     },
     {
       "id": "ev-0vx920i",
@@ -1410,7 +1501,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.07
+      "score": 4.74
     },
     {
       "id": "ev-1i9zmfm",
@@ -1439,7 +1530,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.07
+      "score": 4.74
     },
     {
       "id": "ev-1hypam2",
@@ -1472,40 +1563,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5.06
-    },
-    {
-      "id": "ev-1sv4tpd",
-      "title": "Paraguay e Israel reafirman alianza política, comercial y cooperación",
-      "summary": "El ministro de Relaciones Exteriores de Paraguay, Rubén Ramírez Lezcano , mantuvo ayer una comunicación telefónica con su nuevo homólogo del Estado de Israel , Yair Lapid, ocasión en la que “reafirmaron los estrechos vínculos de amistad y cooperación entre ambos países”.",
-      "keyPoints": [
-        "El ministro de Relaciones Exteriores de Paraguay, Rubén Ramírez Lezcano , mantuvo ayer una comunicación telefónica con su nuevo homólogo del Estado de Israel , Yair Lapid, ocasión en la que “reafirmaron los estrechos vínculos de…"
-      ],
-      "category": "politica",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Paraguay e Israel reafirman alianza política, comercial y cooperación",
-          "url": "https://www.abc.com.py/politica/2026/12/31/paraguay-e-israel-reafirman-alianza-politica-comercial-y-cooperacion",
-          "publishedAt": "2026-12-31T20:30:14.000Z",
-          "image": "https://www.abc.com.py/resizer/n0SbnSdnEdiVlBzYPnlAE_pUKTE=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/3CTAXQXPCNEVXI6BUDOESMKEC4.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://abccolor-abccolor-prod.web.arc-cdn.net/resizer/v2/3CTAXQXPCNEVXI6BUDOESMKEC4.jpg?auth=990ac09cb02732c2653162d2a2f3e9f4911c9f50d072efeffd9c0f68f42f676c&width=1200",
-        "credit": "ABC Color",
-        "articleUrl": "https://www.abc.com.py/politica/2026/12/31/paraguay-e-israel-reafirman-alianza-politica-comercial-y-cooperacion"
-      },
-      "firstSeenAt": "2027-01-01T03:43:50.526Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-01T03:43:50.526Z",
-      "updatedSlot": "manana",
-      "score": 5.03
+      "score": 4.73
     },
     {
       "id": "ev-0tfhtuh",
@@ -1538,7 +1596,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5
+      "score": 4.67
     },
     {
       "id": "ev-0p069w3",
@@ -1571,7 +1629,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 5
+      "score": 4.66
     },
     {
       "id": "ev-13pcu23",
@@ -1604,7 +1662,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.99
+      "score": 4.66
     },
     {
       "id": "ev-1gjdg1f",
@@ -1637,7 +1695,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.97
+      "score": 4.64
     },
     {
       "id": "ev-1go95hd",
@@ -1670,7 +1728,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.89
+      "score": 4.56
     },
     {
       "id": "ev-0mdxzmp",
@@ -1703,7 +1761,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.61
+      "score": 4.28
     },
     {
       "id": "ev-08iwxp5",
@@ -1736,7 +1794,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.53
+      "score": 4.2
     },
     {
       "id": "ev-14imvee",
@@ -1769,7 +1827,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 4.18
+      "score": 4
     },
     {
       "id": "ev-0x515qs",
@@ -1807,7 +1865,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 3.62
+      "score": 3.29
     },
     {
       "id": "ev-1opltfl",
@@ -1845,7 +1903,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 3.55
+      "score": 3.22
     },
     {
       "id": "ev-0u9wend",
@@ -1874,36 +1932,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-01T03:43:50.526Z",
       "updatedSlot": "manana",
-      "score": 3.1
-    },
-    {
-      "id": "ev-0chkk2a",
-      "title": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
-      "summary": "En el comienzo de la cena de Nochevieja, en Mar-a-Lago (Florida), Trump no quiso dar detalles de nuevas acciones militares en Cuba, después del bombardeo del día 28 en La Habana, pero aseguró que \"todas las opciones están abiertas\", al responder acerca de si Washington puede \"liberar\" la isla sin tropas sobre el terreno.",
-      "keyPoints": [
-        "En el comienzo de la cena de Nochevieja, en Mar-a-Lago (Florida), Trump no quiso dar detalles de nuevas acciones militares en Cuba, después del bombardeo del día 28 en La Habana, pero aseguró que \"todas las…"
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Trump dice que en Cuba \"todas las opciones están abiertas\" y los Castro se irán",
-          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-dice-que-en-cuba-todas-las-opciones-estan-abiertas-y-los-castro-se-iran",
-          "publishedAt": "2027-01-01T03:05:10.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2027-01-01T03:43:50.526Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-01T03:43:50.526Z",
-      "updatedSlot": "manana",
-      "score": 3.08
+      "score": 2.77
     }
   ],
   "runs": [
@@ -1920,6 +1949,13 @@
       "added": 0,
       "updated": 2,
       "candidates": 3
+    },
+    {
+      "slot": "manana",
+      "at": "2027-01-01T12:07:11.434Z",
+      "added": 0,
+      "updated": 3,
+      "candidates": 5
     }
   ]
 }
