@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T23:07:14.236Z",
+  "checkedAt": "2027-01-01T03:43:50.526Z",
   "timezone": "America/Asuncion",
   "sources": [
     {
@@ -15,10 +15,10 @@
       "items": 100,
       "freshItems": 100,
       "undated": 0,
-      "newestAt": "2026-12-31T23:00:12.000Z",
-      "ms": 570,
+      "newestAt": "2027-01-01T03:20:06.000Z",
+      "ms": 503,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "lanacion",
@@ -31,12 +31,12 @@
       "status": "ok",
       "httpStatus": 200,
       "items": 100,
-      "freshItems": 96,
+      "freshItems": 60,
       "undated": 0,
-      "newestAt": "2026-12-31T22:54:34.000Z",
-      "ms": 676,
+      "newestAt": "2027-01-01T00:35:58.000Z",
+      "ms": 387,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "ultimahora",
@@ -48,13 +48,13 @@
       "note": "No publica RSS; se usa su sitemap de noticias (título + fecha) y la descripción pública de cada nota.",
       "status": "ok",
       "httpStatus": 200,
-      "items": 208,
-      "freshItems": 94,
+      "items": 179,
+      "freshItems": 84,
       "undated": 0,
-      "newestAt": "2026-12-31T21:00:00.000Z",
-      "ms": 93203,
+      "newestAt": "2026-12-31T23:52:32.000Z",
+      "ms": 94289,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "elnacional",
@@ -63,16 +63,16 @@
       "kind": "rss",
       "url": "https://elnacional.com.py/feed/",
       "region": "nacional",
-      "note": "El feed devuelve notas antiguas; no se usa como información del día.",
-      "status": "stale",
+      "note": "",
+      "status": "ok",
       "httpStatus": 200,
       "items": 65,
-      "freshItems": 32,
+      "freshItems": 33,
       "undated": 0,
-      "newestAt": "2027-01-03T10:00:00.000Z",
-      "ms": 784,
+      "newestAt": "2026-12-31T23:00:00.000Z",
+      "ms": 499,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "adn",
@@ -88,9 +88,9 @@
       "freshItems": 10,
       "undated": 0,
       "newestAt": "2026-12-31T15:23:17.000Z",
-      "ms": 16447,
+      "ms": 16836,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "npy",
@@ -106,9 +106,9 @@
       "freshItems": 5,
       "undated": 0,
       "newestAt": "2026-12-31T14:49:43.000Z",
-      "ms": 42720,
+      "ms": 42355,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "telefuturo",
@@ -124,9 +124,9 @@
       "freshItems": 1,
       "undated": 0,
       "newestAt": "2026-12-31T15:06:46.000Z",
-      "ms": 1492,
+      "ms": 1441,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "vanguardia",
@@ -142,9 +142,9 @@
       "freshItems": 1,
       "undated": 0,
       "newestAt": "2026-12-31T11:12:37.000Z",
-      "ms": 13421,
+      "ms": 8583,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "hoy",
@@ -160,9 +160,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": null,
-      "ms": 1199,
+      "ms": 1265,
       "error": "HTTP 403",
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "ip",
@@ -178,9 +178,9 @@
       "freshItems": 0,
       "undated": 0,
       "newestAt": "2026-11-02T17:15:12.000Z",
-      "ms": 2249,
+      "ms": 2440,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     },
     {
       "id": "5dias",
@@ -196,9 +196,9 @@
       "freshItems": 24,
       "undated": 0,
       "newestAt": "2026-12-31T14:14:00.000Z",
-      "ms": 23861,
+      "ms": 23983,
       "error": null,
-      "checkedAt": "2026-12-31T23:07:14.236Z"
+      "checkedAt": "2027-01-01T03:43:50.526Z"
     }
   ]
 }
