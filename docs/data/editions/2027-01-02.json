@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "timezone": "America/Asuncion",
-  "generatedAt": "2027-01-02T03:19:24.995Z",
+  "generatedAt": "2027-01-02T08:07:11.066Z",
   "aiMode": "extractivo",
   "model": null,
   "maxEvents": 50,
@@ -9,12 +9,12 @@
     {
       "id": "ev-1m603pp",
       "title": "El río Paraguay marca otro récord histórico en Asunción al llegar a los 9,41 metros",
-      "summary": "El cauce ya supera por 40 centímetros el récord de 1983. Miles de hogares permanecen fuera de sus viviendas y la asistencia continúa en distintos puntos del país. Las proyecciones hidrológicas anticipan que el cauce seguirá aumentando en Asunción durante los primeros días de enero, mientras la emergencia se extiende a otras localidades ribereñas.",
+      "summary": "El cauce ya supera por 40 centímetros el récord de 1983. De acuerdo con las estimaciones de técnicos hidrólogos y del Centro de Operaciones de Emergencia (COE), el nivel del cauce podría alcanzar este sábado los 10 metros y posteriormente llegar a una altura de entre 10,05 y 10,06 metros, e incluso superar esa proyección, dependiendo del comportamiento de la creciente.",
       "keyPoints": [
         "El cauce ya supera por 40 centímetros el récord de 1983.",
+        "De acuerdo con las estimaciones de técnicos hidrólogos y del Centro de Operaciones de Emergencia (COE), el nivel del cauce podría alcanzar este sábado los 10 metros y posteriormente llegar a una altura de entre 10,05…",
         "Miles de hogares permanecen fuera de sus viviendas y la asistencia continúa en distintos puntos del país.",
-        "El nivel de las aguas alcanzó los 9,41 metros en Asunción, mientras que en Alberdi ya supera los 11 metros.",
-        "De acuerdo con las estimaciones de técnicos hidrólogos y del Centro de Operaciones de Emergencia (COE), el nivel del cauce podría alcanzar este sábado los 10 metros y posteriormente llegar a una altura de entre 10,05…"
+        "El Paraguay arrancó el año con un nuevo récord en altura en el puerto de la capital y ya superó por 40 cm el nivel de 1983."
       ],
       "category": "pais",
       "scope": "paraguay",
@@ -22,6 +22,14 @@
       "summaryKind": "extractivo",
       "model": null,
       "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "El río sigue subiendo en Asunción y llega a 9,41 metros",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/el-rio-sigue-subiendo-en-asuncion-y-llega-a-941-metros",
+          "publishedAt": "2027-01-02T04:07:20.000Z",
+          "image": "https://www.lanacion.com.py/resizer/dLTGq4r6Wwp2jRKJ-dK__QyldlI=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/FUFCLLISHJDRNJCJODIGY3VGF4.jpg"
+        },
         {
           "sourceId": "abc",
           "sourceName": "ABC Color",
@@ -70,9 +78,77 @@
       },
       "firstSeenAt": "2027-01-02T03:19:24.995Z",
       "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
       "updatedSlot": "manana",
-      "score": 20.94
+      "score": 20.67
+    },
+    {
+      "id": "ev-13bhrw1",
+      "title": "Alberdi: Justicia ordena evacuación inmediata para proteger a menores",
+      "summary": "Alrededor de 4.800 personas tienen que dejar la zona tras una medida cautelar dictada ayer. El juzgado intima a progenitores y tutores responsables del cuidado de niños y adolescentes a evacuar de manera inmediata. La medida cautelar de urgencia obliga a los responsables de niños y adolescentes a abandonar las zonas consideradas de grave riesgo.",
+      "keyPoints": [
+        "Alrededor de 4.800 personas tienen que dejar la zona tras una medida cautelar dictada ayer.",
+        "El juzgado intima a progenitores y tutores responsables del cuidado de niños y adolescentes a evacuar de manera inmediata.",
+        "La medida cautelar de urgencia obliga a los responsables de niños y adolescentes a abandonar las zonas consideradas de grave riesgo.",
+        "Los habitantes de la ciudad de Alberdi, Ñeembucú salieron a las calles este viernes para rechazar la orden judicial de evacuación de familias con niños y adolescentes."
+      ],
+      "category": "politica",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alberdi: Justicia ordena evacuación inmediata para proteger a menores",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/alberdi-justicia-ordena-evacuacion-inmediata-para-proteger-a-menores",
+          "publishedAt": "2027-01-02T04:12:11.000Z",
+          "image": "https://www.lanacion.com.py/resizer/pSA9qf5ps47PVV5kR81kREd20Fo=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/MZFAE4GNORE4BGL5EIUIMHJZB4.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Pobladores de Alberdi protestan en rechazo de orden judicial para evacuación",
+          "url": "https://www.lanacion.com.py/politica/2027/01/01/pobladores-de-alberdi-protestan-en-rechazo-de-orden-judicial-para-evacuacion",
+          "publishedAt": "2027-01-02T00:07:02.000Z",
+          "image": "https://www.lanacion.com.py/resizer/0zS_0Vjiytn_eovBaR4HZyKlTag=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BNYXNHATRBFWHDFZPBGQOP6RFM.png"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Video: pobladores de Alberdi, en pie de guerra contra orden de evacuar con niños",
+          "url": "https://www.abc.com.py/nacionales/2027/01/01/video-pobladores-de-alberdi-en-pie-de-guerra-contra-orden-de-evacuar-con-ninos",
+          "publishedAt": "2027-01-01T21:07:15.000Z",
+          "image": "https://www.abc.com.py/resizer/xT-M2AV07h8_B4PKnRYUWcv__Bc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/IB6KY5F47NFKHAXFD5XJ7ZBN5E.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Alberdi: Justicia ordena evacuación inmediata de unas 4.800 personas para proteger a menores",
+          "url": "https://www.lanacion.com.py/pais/2027/01/01/alberdi-justicia-ordena-evacuacion-inmediata-de-unas-4800-personas-para-proteger-a-menores",
+          "publishedAt": "2027-01-01T17:44:32.000Z",
+          "image": "https://www.lanacion.com.py/resizer/mVE-n6ZT02idNamh0_4HmmvUhW8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NKXU7JRZLRHC7BJC47KZ2JNGDA.jpeg"
+        },
+        {
+          "sourceId": "5dias",
+          "sourceName": "5Días",
+          "title": "Por orden judicial, disponen la evacuación inmediata de familias en Alberdi",
+          "url": "https://5dias.com.py/article/por-orden-judicial-disponen-la-evacuacin-inmediata-de-familias-en-alberdi",
+          "publishedAt": "2027-01-01T14:15:00.000Z",
+          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/EVACUACION_ALBERDI_20270101_141550.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/MZFAE4GNORE4BGL5EIUIMHJZB4.jpg?auth=1c848d92d4005ec16727ac009acaa91ad980597a4c8bc5d944ac198d05429f37&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/alberdi-justicia-ordena-evacuacion-inmediata-para-proteger-a-menores"
+      },
+      "firstSeenAt": "2027-01-02T03:19:24.995Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
+      "updatedSlot": "manana",
+      "score": 14.67
     },
     {
       "id": "ev-01bmzlc",
@@ -132,67 +208,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 14.98
-    },
-    {
-      "id": "ev-13bhrw1",
-      "title": "Pobladores de Alberdi protestan en rechazo de orden judicial para evacuación",
-      "summary": "Los habitantes de la ciudad de Alberdi, Ñeembucú salieron a las calles este viernes para rechazar la orden judicial de evacuación de familias con niños y adolescentes. La movilización se realizó frente a la Fiscalía zonal, con quema de neumáticos y bajo la consigna “Con los niños no”.",
-      "keyPoints": [
-        "Los habitantes de la ciudad de Alberdi, Ñeembucú salieron a las calles este viernes para rechazar la orden judicial de evacuación de familias con niños y adolescentes.",
-        "La medida cautelar de urgencia obliga a los responsables de niños y adolescentes a abandonar las zonas consideradas de grave riesgo.",
-        "Pobladores de Alberdi , departamento de Ñeembucú , se movilizan este viernes 1 de enero de 2027 frente a la Fiscalía zonal en rechazo a la resolución judicial que obliga a evacuar a las familias con…",
-        "El juzgado intima a progenitores y tutores responsables del cuidado de niños y adolescentes a evacuar de manera inmediata."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Pobladores de Alberdi protestan en rechazo de orden judicial para evacuación",
-          "url": "https://www.lanacion.com.py/politica/2027/01/01/pobladores-de-alberdi-protestan-en-rechazo-de-orden-judicial-para-evacuacion",
-          "publishedAt": "2027-01-02T00:07:02.000Z",
-          "image": "https://www.lanacion.com.py/resizer/0zS_0Vjiytn_eovBaR4HZyKlTag=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/BNYXNHATRBFWHDFZPBGQOP6RFM.png"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Video: pobladores de Alberdi, en pie de guerra contra orden de evacuar con niños",
-          "url": "https://www.abc.com.py/nacionales/2027/01/01/video-pobladores-de-alberdi-en-pie-de-guerra-contra-orden-de-evacuar-con-ninos",
-          "publishedAt": "2027-01-01T21:07:15.000Z",
-          "image": "https://www.abc.com.py/resizer/xT-M2AV07h8_B4PKnRYUWcv__Bc=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/IB6KY5F47NFKHAXFD5XJ7ZBN5E.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Alberdi: Justicia ordena evacuación inmediata de unas 4.800 personas para proteger a menores",
-          "url": "https://www.lanacion.com.py/pais/2027/01/01/alberdi-justicia-ordena-evacuacion-inmediata-de-unas-4800-personas-para-proteger-a-menores",
-          "publishedAt": "2027-01-01T17:44:32.000Z",
-          "image": "https://www.lanacion.com.py/resizer/mVE-n6ZT02idNamh0_4HmmvUhW8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/NKXU7JRZLRHC7BJC47KZ2JNGDA.jpeg"
-        },
-        {
-          "sourceId": "5dias",
-          "sourceName": "5Días",
-          "title": "Por orden judicial, disponen la evacuación inmediata de familias en Alberdi",
-          "url": "https://5dias.com.py/article/por-orden-judicial-disponen-la-evacuacin-inmediata-de-familias-en-alberdi",
-          "publishedAt": "2027-01-01T14:15:00.000Z",
-          "image": "https://webmagazine.5dias.com.py//static/img_cms5d/uploads/EVACUACION_ALBERDI_20270101_141550.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/BNYXNHATRBFWHDFZPBGQOP6RFM.png?auth=56c2d517d8df180f3c63d1f34c7fccf727673e9d717e503f763a11cc13af20b3&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/politica/2027/01/01/pobladores-de-alberdi-protestan-en-rechazo-de-orden-judicial-para-evacuacion"
-      },
-      "firstSeenAt": "2027-01-02T03:19:24.995Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
-      "updatedSlot": "manana",
-      "score": 14.73
+      "score": 14.58
     },
     {
       "id": "ev-1jf6kte",
@@ -243,7 +259,220 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 13.58
+      "score": 13.18
+    },
+    {
+      "id": "ev-1r4nc5e",
+      "title": "A las 00:01 nació la primera bebé del año en el IPS de Ciudad del Este",
+      "summary": "La niña llegó al mundo mediante parto vaginal y pesó de 2.900 gramos al nacer. En coincidencia con la llegada del 2027, una niña se convirtió en la primera bebé del año en nacer en el Hospital Materno Infantil San Pablo de Asunción.",
+      "keyPoints": [
+        "La niña llegó al mundo mediante parto vaginal y pesó de 2.900 gramos al nacer.",
+        "En coincidencia con la llegada del 2027, una niña se convirtió en la primera bebé del año en nacer en el Hospital Materno Infantil San Pablo de Asunción.",
+        "Una niña en buenas condiciones de salud nació en el hospital de IPS en Ciudad del Este."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "A las 00:01 de ayer llegó la primer bebé del año",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/a-las-0001-de-ayer-llego-la-primer-bebe-del-ano",
+          "publishedAt": "2027-01-02T04:00:41.000Z",
+          "image": "https://www.lanacion.com.py/resizer/l0uYyY2lSWX5ItJUVagqhmPrwEw=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6QOIPHBPMRCVDCDH6CZRD6BM3A.jpg"
+        },
+        {
+          "sourceId": "elnacional",
+          "sourceName": "El Nacional",
+          "title": "Con las campanadas del 2027 nació la primera bebé en el Hospital San Pablo",
+          "url": "https://elnacional.com.py/nacionales/con-campanadas-2027-nacio-primera-bebe-hospital-san-pablo-n117629",
+          "publishedAt": "2027-01-01T14:51:00.000Z",
+          "image": "https://statics.elnacional.com.py/2027/01/6b37bdec99f76.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "A las 00:01 nació la primera bebé del año en el IPS de Ciudad del Este",
+          "url": "https://www.lanacion.com.py/pais/2027/01/01/a-las-0001-nacio-la-primera-bebe-del-ano-en-el-ips-de-ciudad-del-este",
+          "publishedAt": "2027-01-01T12:15:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/hBvuSfKMaJblfhsx421ygjZDxJQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6CQ4FLKKLNHVXJIU6V4KZQDQNA.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/6CQ4FLKKLNHVXJIU6V4KZQDQNA.jpg?auth=2f018c886443b722bf9a5803f45eefda67fcbceca4b5a57be0f657d93498983a&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais/2027/01/01/a-las-0001-nacio-la-primera-bebe-del-ano-en-el-ips-de-ciudad-del-este"
+      },
+      "firstSeenAt": "2027-01-02T03:19:24.995Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
+      "updatedSlot": "manana",
+      "score": 10.66
+    },
+    {
+      "id": "ev-1ekgl4j",
+      "title": "Policías recibieron el año con noble gesto",
+      "summary": "Los uniformados compartieron la cena de Año Nuevo con familias indígenas en Coronel Oviedo El objetivo de los uniformados es de brindar contención y cercanía en una fecha especial.",
+      "keyPoints": [
+        "Los uniformados compartieron la cena de Año Nuevo con familias indígenas en Coronel Oviedo",
+        "El objetivo de los uniformados es de brindar contención y cercanía en una fecha especial."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Policías recibieron el año con noble gesto",
+          "url": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/policias-recibieron-el-ano-con-noble-gesto",
+          "publishedAt": "2027-01-02T03:57:29.000Z",
+          "image": "https://www.lanacion.com.py/resizer/irWB5SufcUNfqsQcgxpfZY6oONA=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/UZJNRB4DFBDPTHCPKOJB7N6DTA.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Policías decidieron compartir la cena de Nochevieja con indígenas en Coronel Oviedo",
+          "url": "https://www.ultimahora.com/policias-decidieron-compartir-la-cena-de-noche-vieja-con-indigenas-en-coronel-oviedo",
+          "publishedAt": "2027-01-01T22:22:16.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Noble gesto: policías compartieron cena de Año Nuevo con familias indígenas en Coronel Oviedo",
+          "url": "https://www.lanacion.com.py/pais/2027/01/01/noble-gesto-policias-compartieron-cena-de-ano-nuevo-con-familias-indigenas-en-coronel-oviedo",
+          "publishedAt": "2027-01-01T16:30:00.000Z",
+          "image": "https://www.lanacion.com.py/resizer/X_CqvVIIdVqCwCOnhKDjEgfsum0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OSBZKP327FAAHOIJM7LGHKKEII.png"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/UZJNRB4DFBDPTHCPKOJB7N6DTA.jpg?auth=55fdfcd50fb893849b66007ff41b770ed5543d0ff8632481d5b16ca0cbe47259&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/policias-recibieron-el-ano-con-noble-gesto"
+      },
+      "firstSeenAt": "2027-01-02T03:19:24.995Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
+      "updatedSlot": "manana",
+      "score": 10.65
+    },
+    {
+      "id": "ev-0k9wzo7",
+      "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
+      "summary": "\"Esta tarde, Estados Unidos atacó a la República Islámica de Irán en un ataque con misiles, aéreo y con drones, como pocas veces se ha visto en la era militar moderna\", señaló el mandatario en un comunicado publicado en su red social, Truth Social.",
+      "keyPoints": [
+        "\"Esta tarde, Estados Unidos atacó a la República Islámica de Irán en un ataque con misiles, aéreo y con drones, como pocas veces se ha visto en la era militar moderna\", señaló el mandatario en un…",
+        "El presidente de Estados Unidos, Donald Trump, confirmó este viernes que su país lanzó una ofensiva \"con misiles, aérea y con drones\" contra Irán y advirtió a Teherán de que, si ataca instalaciones energéticas de la…",
+        "\"Los comandantes de las distintas fuerzas y unidades de la Guardia Revolucionaria están lanzando intensos y contundentes ataques con misiles y drones contra objetivos del enemigo estadounidense-sionista en la primera oleada de la operación Fath al…",
+        "A las 7:00 hora local (5:00 GMT), las Fuerzas Armadas israelíes dieron cuenta de esta nueva ola de ataques, que se produce en el marco del reinicio de la ofensiva junto con Estados Unidos contra Irán."
+      ],
+      "category": "internacional",
+      "scope": "internacional",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Macron pide medidas de seguridad para los franceses en O.Medio con el nuevo ataque a Irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/02/macron-pide-medidas-de-seguridad-para-los-franceses-en-omedio-con-el-nuevo-ataque-a-iran",
+          "publishedAt": "2027-01-02T07:15:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Israel lanza una nueva oleada de ataques contra misiles y sistemas de defensa de Irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/02/israel-lanza-una-nueva-oleada-de-ataques-contra-misiles-y-sistemas-de-defensa-de-iran",
+          "publishedAt": "2027-01-02T05:35:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "EE.UU. e Israel atacan de nuevo a Irán, que responde con represalias en Oriente Medio",
+          "url": "https://www.abc.com.py/internacionales/2027/01/02/eeuu-e-israel-atacan-de-nuevo-a-iran-que-responde-con-represalias-en-oriente-medio",
+          "publishedAt": "2027-01-02T05:15:14.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Irán dice que destruyó la sede de Defensa israelí y atacó bases de EEUU en cuatro países",
+          "url": "https://www.abc.com.py/internacionales/2027/01/02/iran-dice-que-destruyo-la-sede-de-defensa-israeli-y-ataco-bases-de-eeuu-en-cuatro-paises",
+          "publishedAt": "2027-01-02T04:25:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Irán afirma haber atacado objetivos de EE.UU. en la región y dos bases en Israel",
+          "url": "https://www.abc.com.py/internacionales/2027/01/02/iran-afirma-haber-atacado-objetivos-de-eeuu-en-la-region-y-dos-bases-en-israel",
+          "publishedAt": "2027-01-02T03:35:08.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Irán lanza primera oleada de ataques con misiles y drones contra objetivos de EEUU-Israel",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/iran-lanza-primera-oleada-de-ataques-con-misiles-y-drones-contra-objetivos-de-eeuu-israel",
+          "publishedAt": "2027-01-02T02:15:08.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Trump convoca rueda de prensa en Mar-a-Lago para detallar el \"exitoso\" ataque contra Irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-convoca-rueda-de-prensa-en-mar-a-lago-para-detallar-el-exitoso-ataque-contra-iran",
+          "publishedAt": "2027-01-02T02:15:05.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "ultimahora",
+          "sourceName": "Última Hora",
+          "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
+          "url": "https://www.ultimahora.com/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran",
+          "publishedAt": "2027-01-02T00:12:03.000Z",
+          "image": null
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Israel intentó asesinar al líder supremo de Irán, Mojtaba Jameneí, según Axios",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/israel-intento-asesinar-al-lider-supremo-de-iran-mojtaba-jamenei-segun-axios",
+          "publishedAt": "2027-01-02T00:05:09.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran",
+          "publishedAt": "2027-01-02T00:00:15.000Z",
+          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
+        },
+        {
+          "sourceId": "abc",
+          "sourceName": "ABC Color",
+          "title": "Donald Trump confirma nuevo ataque “como rara vez se ha visto” contra Irán",
+          "url": "https://www.abc.com.py/internacionales/2027/01/01/donald-trump-confirma-nuevo-ataque-como-rara-vez-se-ha-visto-contra-iran",
+          "publishedAt": "2027-01-01T23:56:34.000Z",
+          "image": null
+        }
+      ],
+      "image": null,
+      "firstSeenAt": "2027-01-02T03:19:24.995Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
+      "updatedSlot": "manana",
+      "score": 9.43
     },
     {
       "id": "ev-0ghijvy",
@@ -285,7 +514,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 9.67
+      "score": 9.27
     },
     {
       "id": "ev-1x1fe5x",
@@ -327,49 +556,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 9.62
-    },
-    {
-      "id": "ev-1ekgl4j",
-      "title": "Policías decidieron compartir la cena de Nochevieja con indígenas en Coronel Oviedo",
-      "summary": "Personal policial decidió compartir una cena especial con un grupo de indígenas que se encuentran apostados frente a la Iglesia Catedral Virgen del Rosario, en Coronel Oviedo, Departamento de Caaguazú. Madres y niños disfrutaron de un lechón a la parrilla.",
-      "keyPoints": [
-        "Personal policial decidió compartir una cena especial con un grupo de indígenas que se encuentran apostados frente a la Iglesia Catedral Virgen del Rosario, en Coronel Oviedo, Departamento de Caaguazú.",
-        "El objetivo de los uniformados es de brindar contención y cercanía en una fecha especial."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Policías decidieron compartir la cena de Nochevieja con indígenas en Coronel Oviedo",
-          "url": "https://www.ultimahora.com/policias-decidieron-compartir-la-cena-de-noche-vieja-con-indigenas-en-coronel-oviedo",
-          "publishedAt": "2027-01-01T22:22:16.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Noble gesto: policías compartieron cena de Año Nuevo con familias indígenas en Coronel Oviedo",
-          "url": "https://www.lanacion.com.py/pais/2027/01/01/noble-gesto-policias-compartieron-cena-de-ano-nuevo-con-familias-indigenas-en-coronel-oviedo",
-          "publishedAt": "2027-01-01T16:30:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/X_CqvVIIdVqCwCOnhKDjEgfsum0=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/OSBZKP327FAAHOIJM7LGHKKEII.png"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/OSBZKP327FAAHOIJM7LGHKKEII.png?auth=ef407c9e52edb33da0b532c9580c2592357ff8db8a382c9325ec73d63913c468&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/pais/2027/01/01/noble-gesto-policias-compartieron-cena-de-ano-nuevo-con-familias-indigenas-en-coronel-oviedo"
-      },
-      "firstSeenAt": "2027-01-02T03:19:24.995Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
-      "updatedSlot": "manana",
-      "score": 9.59
+      "score": 9.22
     },
     {
       "id": "ev-14f6gfn",
@@ -411,7 +598,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 9.54
+      "score": 9.14
     },
     {
       "id": "ev-164ftu7",
@@ -453,63 +640,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 9.5
-    },
-    {
-      "id": "ev-0k9wzo7",
-      "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
-      "summary": "\"Esta tarde, Estados Unidos atacó a la República Islámica de Irán en un ataque con misiles, aéreo y con drones, como pocas veces se ha visto en la era militar moderna\", señaló el mandatario en un comunicado publicado en su red social, Truth Social.",
-      "keyPoints": [
-        "\"Esta tarde, Estados Unidos atacó a la República Islámica de Irán en un ataque con misiles, aéreo y con drones, como pocas veces se ha visto en la era militar moderna\", señaló el mandatario en un…",
-        "El presidente de Estados Unidos, Donald Trump, confirmó este viernes que su país lanzó una ofensiva \"con misiles, aérea y con drones\" contra Irán y advirtió a Teherán de que, si ataca instalaciones energéticas de la…",
-        "El Presidente de Estados Unidos, Donald Trump, confirmó un nuevo ataque a la república islámica de Irán a través de un comunicado oficial en sus cuentas de redes sociales.",
-        "A través de su plataforma, Truth Social, Trump informó que asistirá al encuentro junto al jefe del Estado Mayor Conjunto, el general Dan Caine; el secretario de Guerra, Pete Hegseth; el director de la CIA, John…"
-      ],
-      "category": "internacional",
-      "scope": "internacional",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Trump convoca rueda de prensa en Mar-a-Lago para detallar el \"exitoso\" ataque contra Irán",
-          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-convoca-rueda-de-prensa-en-mar-a-lago-para-detallar-el-exitoso-ataque-contra-iran",
-          "publishedAt": "2027-01-02T02:15:05.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "ultimahora",
-          "sourceName": "Última Hora",
-          "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
-          "url": "https://www.ultimahora.com/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran",
-          "publishedAt": "2027-01-02T00:12:03.000Z",
-          "image": null
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
-          "url": "https://www.abc.com.py/internacionales/2027/01/01/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran",
-          "publishedAt": "2027-01-02T00:00:15.000Z",
-          "image": "https://www.abc.com.py/resizer/Vray45Ja6Zg2GOtClINwc6G0K9Y=/cloudfront-us-east-1.images.arcpublishing.com/abccolor/MOAP76XDJFEHLLTLQPIEIIZQZI.jpg"
-        },
-        {
-          "sourceId": "abc",
-          "sourceName": "ABC Color",
-          "title": "Donald Trump confirma nuevo ataque “como rara vez se ha visto” contra Irán",
-          "url": "https://www.abc.com.py/internacionales/2027/01/01/donald-trump-confirma-nuevo-ataque-como-rara-vez-se-ha-visto-contra-iran",
-          "publishedAt": "2027-01-01T23:56:34.000Z",
-          "image": null
-        }
-      ],
-      "image": null,
-      "firstSeenAt": "2027-01-02T03:19:24.995Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
-      "updatedSlot": "manana",
-      "score": 9.41
+      "score": 9.1
     },
     {
       "id": "ev-17bxzmw",
@@ -551,7 +682,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 9.04
+      "score": 8.64
     },
     {
       "id": "ev-0ola5v3",
@@ -593,49 +724,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 8.99
-    },
-    {
-      "id": "ev-1r4nc5e",
-      "title": "Con las campanadas del 2027 nació la primera bebé en el Hospital San Pablo",
-      "summary": "En coincidencia con la llegada del 2027, una niña se convirtió en la primera bebé del año en nacer en el Hospital Materno Infantil San Pablo de Asunción. El alumbramiento se produjo exactamente a las 00:00 de este viernes 1 de enero.",
-      "keyPoints": [
-        "En coincidencia con la llegada del 2027, una niña se convirtió en la primera bebé del año en nacer en el Hospital Materno Infantil San Pablo de Asunción.",
-        "La niña llegó al mundo mediante parto vaginal y pesó de 2.900 gramos al nacer."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "elnacional",
-          "sourceName": "El Nacional",
-          "title": "Con las campanadas del 2027 nació la primera bebé en el Hospital San Pablo",
-          "url": "https://elnacional.com.py/nacionales/con-campanadas-2027-nacio-primera-bebe-hospital-san-pablo-n117629",
-          "publishedAt": "2027-01-01T14:51:00.000Z",
-          "image": "https://statics.elnacional.com.py/2027/01/6b37bdec99f76.jpg"
-        },
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "A las 00:01 nació la primera bebé del año en el IPS de Ciudad del Este",
-          "url": "https://www.lanacion.com.py/pais/2027/01/01/a-las-0001-nacio-la-primera-bebe-del-ano-en-el-ips-de-ciudad-del-este",
-          "publishedAt": "2027-01-01T12:15:00.000Z",
-          "image": "https://www.lanacion.com.py/resizer/hBvuSfKMaJblfhsx421ygjZDxJQ=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/6CQ4FLKKLNHVXJIU6V4KZQDQNA.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://statics.elnacional.com.py/2027/01/6b37bdec99f76.jpg",
-        "credit": "El Nacional",
-        "articleUrl": "https://elnacional.com.py/nacionales/con-campanadas-2027-nacio-primera-bebe-hospital-san-pablo-n117629"
-      },
-      "firstSeenAt": "2027-01-02T03:19:24.995Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
-      "updatedSlot": "manana",
-      "score": 8.96
+      "score": 8.59
     },
     {
       "id": "ev-0q70uyz",
@@ -673,7 +762,49 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 7.06
+      "score": 6.66
+    },
+    {
+      "id": "ev-0f4859a",
+      "title": "¡Año Nuevo y nuevas figuras!",
+      "summary": "El plantel gumarelo tiene previsto viajar el lunes a Minga Guazú para los trabajos más exigentes de la pretemporada. Viaje a Minga Guazú será el lunes. Refuerzos serán oficializados a vuelta de pretemporada.",
+      "keyPoints": [
+        "El plantel gumarelo tiene previsto viajar el lunes a Minga Guazú para los trabajos más exigentes de la pretemporada.",
+        "Viaje a Minga Guazú será el lunes."
+      ],
+      "category": "pais",
+      "scope": "paraguay",
+      "expiresAt": null,
+      "summaryKind": "extractivo",
+      "model": null,
+      "sources": [
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "¡Año Nuevo y nuevas figuras!",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2027/01/02/ano-nuevo-y-nuevas-figuras",
+          "publishedAt": "2027-01-02T03:32:50.000Z",
+          "image": "https://www.lanacion.com.py/resizer/sU_ShjGI-lrZ0oE87JQ5D_Bqis8=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/GCL2X7IYSRDWXM5N5TZSQ5OLPU.jpg"
+        },
+        {
+          "sourceId": "lanacion",
+          "sourceName": "La Nación",
+          "title": "Los Romero están felices de volver",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2027/01/02/los-romero-estan-felices-de-volver",
+          "publishedAt": "2027-01-02T03:14:48.000Z",
+          "image": "https://www.lanacion.com.py/resizer/Rg1sA74hUrz5y_LjaAg02kxUM2E=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZYXV6URUERDLRHYJTP2QYDLNS4.jpg"
+        }
+      ],
+      "image": {
+        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/GCL2X7IYSRDWXM5N5TZSQ5OLPU.jpg?auth=e0b2104d3bdee53fd1844db813b4e934433f3bc4e9aceebaae3cd3ee689fa957&width=1200",
+        "credit": "La Nación",
+        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2027/01/02/ano-nuevo-y-nuevas-figuras"
+      },
+      "firstSeenAt": "2027-01-02T03:19:24.995Z",
+      "firstSlot": "manana",
+      "updatedAt": "2027-01-02T08:07:11.066Z",
+      "updatedSlot": "manana",
+      "score": 6.62
     },
     {
       "id": "ev-0l3polh",
@@ -715,7 +846,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-1qep815",
@@ -757,7 +888,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-1oz25te",
@@ -799,7 +930,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-0vuupyo",
@@ -841,7 +972,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-02mzp5s",
@@ -883,7 +1014,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-1gtsog1",
@@ -925,7 +1056,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-1tat152",
@@ -967,7 +1098,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-0rchnhh",
@@ -1009,7 +1140,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.98
+      "score": 6.58
     },
     {
       "id": "ev-0be5ks8",
@@ -1047,40 +1178,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 6.8
-    },
-    {
-      "id": "ev-0f4859a",
-      "title": "Los Romero están felices de volver",
-      "summary": "Viaje a Minga Guazú será el lunes. Refuerzos serán oficializados a vuelta de pretemporada.",
-      "keyPoints": [
-        "Viaje a Minga Guazú será el lunes."
-      ],
-      "category": "pais",
-      "scope": "paraguay",
-      "expiresAt": null,
-      "summaryKind": "extractivo",
-      "model": null,
-      "sources": [
-        {
-          "sourceId": "lanacion",
-          "sourceName": "La Nación",
-          "title": "Los Romero están felices de volver",
-          "url": "https://www.lanacion.com.py/futboledicion-impresa/2027/01/02/los-romero-estan-felices-de-volver",
-          "publishedAt": "2027-01-02T03:14:48.000Z",
-          "image": "https://www.lanacion.com.py/resizer/Rg1sA74hUrz5y_LjaAg02kxUM2E=/cloudfront-us-east-1.images.arcpublishing.com/lanacionpy/ZYXV6URUERDLRHYJTP2QYDLNS4.jpg"
-        }
-      ],
-      "image": {
-        "url": "https://lanacionpy-lanacionpy-prod.web.arc-cdn.net/resizer/v2/ZYXV6URUERDLRHYJTP2QYDLNS4.jpg?auth=ba647b4eb61aa742c561ac8a2cb31a78e21ab09ee8b0e83f88fb11e3c15445ed&width=1200",
-        "credit": "La Nación",
-        "articleUrl": "https://www.lanacion.com.py/futboledicion-impresa/2027/01/02/los-romero-estan-felices-de-volver"
-      },
-      "firstSeenAt": "2027-01-02T03:19:24.995Z",
-      "firstSlot": "manana",
-      "updatedAt": "2027-01-02T03:19:24.995Z",
-      "updatedSlot": "manana",
-      "score": 5.99
+      "score": 6.4
     },
     {
       "id": "ev-0f4jc64",
@@ -1113,7 +1211,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.99
+      "score": 5.59
     },
     {
       "id": "ev-1ncyz9z",
@@ -1146,7 +1244,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-1tud84v",
@@ -1179,7 +1277,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-0i8wd2d",
@@ -1212,7 +1310,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-066wefk",
@@ -1245,7 +1343,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-0cdf2ud",
@@ -1278,7 +1376,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-10p8lc0",
@@ -1307,7 +1405,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-16lfewn",
@@ -1336,7 +1434,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-0nsruby",
@@ -1369,7 +1467,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.98
+      "score": 5.58
     },
     {
       "id": "ev-0mrq9uc",
@@ -1402,7 +1500,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.72
+      "score": 5.32
     },
     {
       "id": "ev-0sqlrix",
@@ -1435,7 +1533,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.72
+      "score": 5.32
     },
     {
       "id": "ev-0nv0q8b",
@@ -1468,7 +1566,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.57
+      "score": 5.17
     },
     {
       "id": "ev-1ga6dkk",
@@ -1501,7 +1599,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.56
+      "score": 5.16
     },
     {
       "id": "ev-1wnl66u",
@@ -1534,7 +1632,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.46
+      "score": 5.06
     },
     {
       "id": "ev-0x2gcmq",
@@ -1580,7 +1678,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.45
+      "score": 5.05
     },
     {
       "id": "ev-0fzdrrk",
@@ -1609,7 +1707,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.44
+      "score": 5.04
     },
     {
       "id": "ev-0f54dmv",
@@ -1656,7 +1754,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.43
+      "score": 5.03
     },
     {
       "id": "ev-186k4b1",
@@ -1689,7 +1787,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.39
+      "score": 4.99
     },
     {
       "id": "ev-1egf1c5",
@@ -1718,7 +1816,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.31
+      "score": 4.91
     },
     {
       "id": "ev-0z2bpjm",
@@ -1747,7 +1845,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.31
+      "score": 4.91
     },
     {
       "id": "ev-091lf8f",
@@ -1780,7 +1878,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.3
+      "score": 4.9
     },
     {
       "id": "ev-0i66sh4",
@@ -1813,7 +1911,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 5.01
+      "score": 4.61
     },
     {
       "id": "ev-1cybuos",
@@ -1846,7 +1944,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 4.94
+      "score": 4.54
     },
     {
       "id": "ev-1d4rd3p",
@@ -1879,7 +1977,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 4.56
+      "score": 4.16
     },
     {
       "id": "ev-1f8wfzp",
@@ -1917,7 +2015,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 4.47
+      "score": 4.07
     },
     {
       "id": "ev-1kn9o84",
@@ -1955,7 +2053,7 @@
       "firstSlot": "manana",
       "updatedAt": "2027-01-02T03:19:24.995Z",
       "updatedSlot": "manana",
-      "score": 4.41
+      "score": 4.01
     }
   ],
   "runs": [
@@ -1965,6 +2063,13 @@
       "added": 50,
       "updated": 0,
       "candidates": 60
+    },
+    {
+      "slot": "manana",
+      "at": "2027-01-02T08:07:11.066Z",
+      "added": 0,
+      "updated": 6,
+      "candidates": 12
     }
   ]
 }

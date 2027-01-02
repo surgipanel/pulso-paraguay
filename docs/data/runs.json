@@ -1,5 +1,37 @@
 [
   {
+    "startedAt": "2027-01-02T08:07:11.066Z",
+    "finishedAt": "2027-01-02T08:08:48.100Z",
+    "edition": "2027-01-02",
+    "slot": "manana",
+    "ok": true,
+    "error": null,
+    "aiMode": "ia",
+    "model": "claude-haiku-5-5",
+    "articles": 238,
+    "clusters": 190,
+    "candidates": 12,
+    "added": 0,
+    "updated": 6,
+    "eventsTotal": 50,
+    "sourcesOk": 6,
+    "sourcesTotal": 11,
+    "ai": {
+      "mode": "ia",
+      "aiCalls": 0,
+      "aiErrors": [
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidFP2mq1yuars2SPMYDM\"}",
+        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidFP36RsJfGXXWx8XAoA\"}"
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "fallbacks": 12
+    },
+    "forced": false
+  },
+  {
     "startedAt": "2027-01-02T03:19:24.995Z",
     "finishedAt": "2027-01-02T03:21:07.411Z",
     "edition": "2027-01-02",
@@ -2605,38 +2637,6 @@
       "cacheReadTokens": 0,
       "cacheWriteTokens": 0,
       "fallbacks": 60
-    },
-    "forced": false
-  },
-  {
-    "startedAt": "2026-12-19T23:07:25.715Z",
-    "finishedAt": "2026-12-19T23:09:03.383Z",
-    "edition": "2026-12-19",
-    "slot": "tarde",
-    "ok": true,
-    "error": null,
-    "aiMode": "ia",
-    "model": "claude-haiku-5-5",
-    "articles": 259,
-    "clusters": 226,
-    "candidates": 7,
-    "added": 0,
-    "updated": 1,
-    "eventsTotal": 50,
-    "sourcesOk": 7,
-    "sourcesTotal": 11,
-    "ai": {
-      "mode": "ia",
-      "aiCalls": 0,
-      "aiErrors": [
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBvhtG5KzDFFMSWpcpJ6\"}",
-        "API 401: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBvhteeSX9ttG3pLKCYX\"}"
-      ],
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheReadTokens": 0,
-      "cacheWriteTokens": 0,
-      "fallbacks": 7
     },
     "forced": false
   }
